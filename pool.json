@@ -1,4 +1,325 @@
 {
-  "articles": [],
-  "updated_at": "2026-11-28T23:27:35.959623+00:00"
+  "articles": [
+    {
+      "entry_id": "a1fbb05cf0c784f1357f99b973dbe49e",
+      "title": "GitHub - egoist/kero: A cross-platform native terminal app optimized for agents · GitHub",
+      "link": "https://github.com/egoist/kero",
+      "summary": "コーディングエージェント用ターミナル実装。Ghosttyベース。Linux, macOS, Windows対応。ウィンドウを閉じても小さなdaemonとして動き続けるのでバックグラウンドで動かしておくことができると。",
+      "published": "29 Nov 2026 04:43 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b65ebe49ed0dbd9b853991354f025e72",
+      "title": "Muse の VM は約2時間で入れ替わる（実測と対策） #Python - Qiita",
+      "link": "https://qiita.com/mryo0826/items/c05efd7ac228fe85ab44",
+      "summary": "わいわい",
+      "published": "29 Nov 2026 04:37 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d26196e373f1db5f2cdb2fe9c4260899",
+      "title": "[AWS] S3Vectorsは全文検索エンジンとしてOpenSearchの代わりになるのか？ #AWS - Qiita",
+      "link": "https://qiita.com/kikuziro/items/cd1389f6a1601494895f",
+      "summary": "完全な代替にはならないものの、小さく手軽に始めるならS3Vectorsで実装してみるのもアリと。",
+      "published": "29 Nov 2026 04:34 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3a2d26971640b8b58eb28952921d2052",
+      "title": "Geminiアプリでタスクを定期実行できる「Tasks」、日本など6カ国で無料提供を開始 ——米国では電話や買い物も代行可能に | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/gemini-app-tasks",
+      "summary": "Geminiアプリの「Tasks」を有料プランを契約していない人にも順次提供。ほう",
+      "published": "29 Nov 2026 04:17 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1a318ef88e0191a76228c9ea9245fb48",
+      "title": "pgjumbo: the free PostgreSQL client that shows its work",
+      "link": "https://pgjumbo.com/",
+      "summary": "PostgreSQLのGUIクライアント。Linux, macOS, Windows対応。無料だがオープンソースではない。",
+      "published": "29 Nov 2026 04:12 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8c4676272d1bfb17e94583cb50e36bfa",
+      "title": "Windows 11に遠隔ロック機能が追加へ。紛失PC対策に役立つ「Remote Lock」とは | ソフトアンテナ",
+      "link": "https://softantenna.com/blog/what-is-windows-11-remote-lock/",
+      "summary": "「一般ユーザー向けではない」残念。Apple製品であれば一般ユーザーでも遠隔ロックが可能なはずなので一般ユーザーでもできるようになってほしいが、Windowsでは難しいか。",
+      "published": "29 Nov 2026 04:04 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d3d9b511728a5ea85a46a3d6b2f51139",
+      "title": "GitHub - yuansong/pg_fastload: Parallel bulk loader and exporter for PostgreSQL, forked from pg_bulkload. 1 GiB CSV in 1.37 s (4.2× its serial path); the serial path alone beats upstream by 1.2×. · GitHub",
+      "link": "https://github.com/yuansong/pg_fastload",
+      "summary": "PostgreSQLで高速な並列バルクロードを実現するためのEXTENSION実装。純粋なCOPYよりも最大で6倍近く高速になる場合がある模様。",
+      "published": "29 Nov 2026 03:58 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1b14cf2dd65899c9f49a107334fd9270",
+      "title": "Personal Agent Protocol 1.0公開、ShopifyやMetaのMuseが対応 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/personal-agent-protocol",
+      "summary": "店側のメリットも大きいと思うので、国内のEC事業者やオークションサイトなども積極的に対応すると良いと思う。",
+      "published": "29 Nov 2026 03:13 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d8f58718778db66e3a8c95e154230a49",
+      "title": "もういい加減\"技術勉強会\"やめませんか？ #ポエム - Qiita",
+      "link": "https://qiita.com/kotowazaman/items/9ee7c475a475e7527b0e",
+      "summary": "タイトルから頭ごなしに否定するのは勿体無い。「どんな勉強会をすべきか」以降だけでも読むべし。",
+      "published": "29 Nov 2026 03:06 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "25df02568eb6ecd5193019c04b60657d",
+      "title": "Apple container で docker compose を動かす（DNS 名と SSH で簡単になった）",
+      "link": "https://zenn.dev/7kaji/articles/a9e056ced5f0c1",
+      "summary": "container本体のcompose対応はまだないが、以前よりも手順はかなり簡単になった。わいわい。",
+      "published": "29 Nov 2026 02:45 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4148763e90983a2acd7b5628085840f3",
+      "title": "GitHub - paul-nameless/agweb: A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view. · GitHub",
+      "link": "https://github.com/paul-nameless/agweb",
+      "summary": "AIエージェントによる操作を想定したWebKitベースのmacOS向けブラウザ実装。人間が部分的に操作することも可能でありつつフォーカスを奪わず複数稼働可能。Chromeベースよりリソース消費が少ない。良いのでは。",
+      "published": "29 Nov 2026 01:49 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a7bf15b028ea72d988183ae49c80a0fd",
+      "title": "SnipedByWiFi / terminactory · GitLab",
+      "link": "https://gitlab.com/snipedbywifi/terminactory",
+      "summary": "ターミナル版Factorioだ。Rust実装。Apache-2.0ライセンス。",
+      "published": "29 Nov 2026 01:15 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "468a41d1b3f251aaf8aedf82c4e72984",
+      "title": "現役組み込みエンジニアが、さくらのAI Engineでコーディング支援を試してみた ― AIは「組み込みのコード」をどこまで書けるのか | さくらのナレッジ",
+      "link": "https://knowledge.sakura.ad.jp/52068/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 現役組み込みエンジニアが、さくらのAI Engineでコーディング支援を試してみた ― AIは「組み込みのコード」をどこまで書けるのか",
+      "published": "29 Nov 2026 03:55 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "30d942a2ad35752876d6db1c16708c49",
+      "title": "その修正で本当に速くなったのか？k6とOpenTelemetryで確かめる性能改善",
+      "link": "https://zenn.dev/ymotongpoo/books/k6-otel-perf-review",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 その修正で本当に速くなったのか？k6とOpenTelemetryで確かめる性能改善",
+      "published": "29 Nov 2026 02:55 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ea4a48fd3a7b482e45fad249ea729b9b",
+      "title": "データを「出す」から「揃える」へ —— BigQuery MCPサーバーで変わったデータエンジニアの仕事 - YOUTRUST Tech Blog",
+      "link": "https://tech.youtrust.co.jp/entry/2026/11/20/170000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 データを「出す」から「揃える」へ —— BigQuery MCPサーバーで変わったデータエンジニアの仕事",
+      "published": "29 Nov 2026 01:55 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "48a2d6cd6de046e4c0f9da712071232c",
+      "title": "【SRE Kaigi 2027】チケット販売開始のお知らせ - SRE Kaigi スタッフブログ",
+      "link": "https://blog.srekaigi.net/entry/2026/11/21/100000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 【SRE Kaigi 2027】チケット販売開始のお知らせ",
+      "published": "28 Nov 2026 23:55 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f969f73e083bd1ca79af8f3271cacbcb",
+      "title": "Leaked Rosstat data reveals 500k Russian war dead",
+      "link": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+      "summary": "Article URL: https://en.zona.media/article/2026/11/23/rosstat_leaked Comments URL: https://news.ycombinator.com/item?id=50682862 Points: 124 # Comment...",
+      "published": "Sat, 28 Nov 2026 22:36:06 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "49dd66cd5806d279c6076f81e379db94",
+      "title": "PocketBase has moved off GitHub",
+      "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 248 # Comments: ...",
+      "published": "Sat, 28 Nov 2026 22:12:15 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "046699d5377fbbf63d92e9c2142d299c",
+      "title": "The importance of understanding what the fuck is going on",
+      "link": "https://blog.jsbarretto.com/post/understanding",
+      "summary": "Article URL: https://blog.jsbarretto.com/post/understanding Comments URL: https://news.ycombinator.com/item?id=50682381 Points: 212 # Comments: 135",
+      "published": "Sat, 28 Nov 2026 21:41:36 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f31ef9b43ca80c3183eb857b5f092563",
+      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "link": "https://github.com/RiccardoSottini/AffrescoUI",
+      "summary": "Article URL: https://github.com/RiccardoSottini/AffrescoUI Comments URL: https://news.ycombinator.com/item?id=50677861 Points: 118 # Comments: 88",
+      "published": "Sat, 28 Nov 2026 14:09:39 +0000",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "530e5cff7ad49c8b8e092b35325e80c7",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "link": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "summary": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました」 という無邪気なAIからの報告が表示さ...",
+      "published": "2026-11-28T23:03:37Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e1bff5fe1315122a5c11bbb318e5ab99",
+      "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
+      "link": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+      "summary": "",
+      "published": "2026-11-29T02:00:25Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8a060b464fd4d484a21bed8c8b566be8",
+      "title": "リファクタリング再入門 - AI時代の価値考察",
+      "link": "https://speakerdeck.com/nagise/2026-jjug-ccc-fall",
+      "summary": "JJUG CCC 2026 Fall, Room A&B 13:15 - 14:00 セッション資料",
+      "published": "2026-11-28T05:40:29Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d27452c218d3a99727ad6e3a74ae5c47",
+      "title": "Google Antigravity で耐久性の高いエージェント システムを構築する方法: 指示からループまで | Google Cloud 公式ブログ",
+      "link": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-build-durable-agentic-systems-with-google-antigravity-from-instructions-to-loops",
+      "summary": "※この投稿は米国時間 2026 年 11 月 18 日に、Google Cloud blog に投稿されたものの抄訳です。 ここ数か月、エージェント ループに関する議論が活発化しているのを目の当たりにしてきました。私にとって、現実は次のようにシンプルです。それは、プロンプト エンジニアリングが個々の...",
+      "published": "2026-11-28T00:22:45Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "577f79b05f81a84d661dd5d87b3d5d47",
+      "title": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？ ひろぎんHDが直面した企業文化の壁",
+      "link": "https://www.itmedia.co.jp/business/articles/2611/27/news018.html",
+      "summary": "ChatGPTは6割使うのに、なぜ内製AIは「みんな使わない」のか？ ひろぎんHDが直面した企業文化の壁（1/3 ページ） ボタンを押せば、融資稟議に使用する書面の下書きが出てくる――広島銀行を中核とする金融グループ、ひろぎんホールディングス（HD）は生成AIを使ったこの仕組みを内製し、2025年9...",
+      "published": "2026-11-27T02:33:46Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a4924e25c578d9b41886e3cc47e3ffc4",
+      "title": "GitHub - benoitpetit/xsh: Twitter/X CLI without API keys. xsh is a command-line interface for Twitter/X that works with cookie-based authentication. No developer account, no API keys, no rate limit headaches. Just log in with your browser and go.",
+      "link": "https://github.com/benoitpetit/xsh",
+      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You...",
+      "published": "2026-11-28T23:16:43Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3c068d2377c23eba3275e71db293621e",
+      "title": "すべてのものはパッチである / YAPC::Tokyo2026",
+      "link": "https://speakerdeck.com/fujiwara3/yapc-tokyo2026",
+      "summary": "YAPC::Tokyo 2026 Day1 Keynote",
+      "published": "2026-11-29T00:53:27Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3ef331af01179a05da57cc481b64f81e",
+      "title": "アングラ・自由・非検閲プライバシー関連や情報収集のリンク・メモ集｜モロホスト厨",
+      "link": "https://note.com/molohostchu/n/n009e357ba1fa",
+      "summary": "※有料のものに関してはエアプなので注意 アングラサイト・コミュニティや非規制サイト同士でも、まったく異なる目的や考えで行動している。 そのためブラックなものからクリーンなもので玉石混合である。 共通していることの多い目的の表現の自由やプライバシーを共通の目的とし、共に協力し合っている アングラ情報の...",
+      "published": "2026-11-28T15:06:48Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3c8f7878950ca919854947065455040e",
+      "title": "ESP32の横長液晶を4種のレトロ調の置き時計にするソフト「Phosphor」 - FabScene（ファブシーン）",
+      "link": "https://fabscene.com/new/make/phosphor-waveshare-esp32-s3-touch-lcd-3-49-retro-desk-clock-firmware/",
+      "summary": "横長の液晶を載せたESP32のボードを、時計やネットラジオ、ゲームを備えた卓上の小物に変えるソフトが「Phosphor」として公開された。作ったのはMelih Koray氏で、机に置く画面が欲しくてボードを買い、ソフト一式を書いたという。2026年11月20日に最初のバージョンをGitHubで公開し...",
+      "published": "2026-11-28T09:45:57Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b9742fe8b12481c9e8e9760a60281693",
+      "title": "あけおめLINE 傾向とその対策",
+      "link": "https://speakerdeck.com/nasa9084/yapc-tokyo-2026",
+      "summary": "@ YAPC::Tokyo 2026",
+      "published": "2026-11-28T03:01:07Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "756039711c0bc59611b9156cb9cffe1f",
+      "title": "GitHub - melihkoray/phosphor: Retro VFD-style desk gadget for the Waveshare ESP32-S3-Touch-LCD-3.49: clock, weather, internet radio, focus timer, pixel scenes. Browser installer.",
+      "link": "https://github.com/melihkoray/phosphor",
+      "summary": "Phosphor turns the Waveshare ESP32-S3-Touch-LCD-3.49, a 640×172 bar display, into a retro desk gadget: a clock, weather, internet radio, timers, pixel...",
+      "published": "2026-11-28T09:48:21Z",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "23a8a9fd6a089c5aad3634369f04c4bd",
+      "title": "集約したCloudWatch Alarmの通知にNameタグを出すならAWS Configから取ろう",
+      "link": "https://dev.classmethod.jp/articles/centralized-cloudwatch-alarm-notification-name-tag/",
+      "summary": "CloudWatch AlarmのMetrics Insightsのクエリで、GROUP BYにNameタグを足すと通知にNameタグを出せます。ただ、タグが1つもないリソースは発火しませんでした。クエリではタグを使わず、Step FunctionsからAWS ConfigにNameタグを問い合わせ...",
+      "published": "Sun, 29 Nov 2026 02:39:43 GMT",
+      "fetched_at": "2026-11-29T04:50:40.819714+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    }
+  ],
+  "updated_at": "2026-11-29T04:50:40.819714+00:00"
 }

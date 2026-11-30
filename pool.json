@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "dbc47b79885303064039c34b28a07d30",
-      "title": "情報漏えいを公表しないリスクの要点整理 #Security - Qiita",
-      "link": "https://qiita.com/Maruo110/items/385b2c7ef5fbd074e6e2",
-      "summary": "この記事の「今のうちに決めておくこと」も含め、防災訓練のように情報漏洩訓練としてシミュレーションしておくと良さそうだと思いました。",
-      "published": "29 Nov 2026 13:19 +0000",
-      "fetched_at": "2026-11-29T14:49:29.480296+00:00",
-      "feed_name": "@matsuu (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "c0aa55dab4badd620033334b63553088",
       "title": "Just a moment...",
       "link": "https://medium.com/google-cloud/understanding-cpu-gpu-tpu-npu-and-xpu-a-practical-guide-to-ai-compute-bd75fa8c2505",
@@ -1659,7 +1649,607 @@
       "fetched_at": "2026-11-30T17:55:27.081475+00:00",
       "feed_name": "MusicTech",
       "category": "music"
+    },
+    {
+      "entry_id": "b6f3e5d85aa8028144faa52504ea24ad",
+      "title": "Writing a paper is no longer a signal",
+      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "summary": "Article URL: https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/ Comments URL: https://news.ycombinator.com/item?id=50706635 Poin...",
+      "published": "Mon, 30 Nov 2026 21:27:13 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f605b18eeab13d0644b1d7fbcd8fd609",
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "link": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "summary": "Article URL: https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html Comments URL: https://news.ycombi...",
+      "published": "Mon, 30 Nov 2026 20:35:08 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6fe4d8f1e646b2816c90ff8b371664c4",
+      "title": "CrowdGPT – A Collaboratively Trained AI",
+      "link": "https://www.crowdgpt.net/",
+      "summary": "Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 232 # Comments: 89",
+      "published": "Mon, 30 Nov 2026 19:48:01 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "eafd1d8508536c87afd9068432148af4",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal",
+      "link": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+      "summary": "Article URL: https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal Comments URL: https://news.ycombinat...",
+      "published": "Mon, 30 Nov 2026 19:40:15 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ab696dece79849e7173c43cde7961545",
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "link": "https://scottaaronson.blog/?p=10405",
+      "summary": "Article URL: https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com/item?id=50704958 Points: 135 # Comments: 2",
+      "published": "Mon, 30 Nov 2026 19:38:04 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "63daa341edb03ddcc4c2360b64485ea8",
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "summary": "Article URL: https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/ Comments URL: https://news.ycombinator...",
+      "published": "Mon, 30 Nov 2026 19:15:22 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "153ce18ecff6205f7d725322fba6931a",
+      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "link": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "summary": "Article URL: https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da Comments URL: https:...",
+      "published": "Mon, 30 Nov 2026 18:56:37 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "64cd7d51cafebba24ca7487453ecb977",
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "summary": "Article URL: https://piyh.github.io/transistor-history-vs-flagship-devices/ Comments URL: https://news.ycombinator.com/item?id=50703799 Points: 289 # ...",
+      "published": "Mon, 30 Nov 2026 18:28:15 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bb2a55fbb0b4113077623134ae86ea9b",
+      "title": "No WiFi on British Airways today: SSL certificate expired",
+      "link": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "summary": "Article URL: https://twitter.com/andrewjscott/status/2127358922671497266 Comments URL: https://news.ycombinator.com/item?id=50703573 Points: 177 # Com...",
+      "published": "Mon, 30 Nov 2026 18:13:02 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1df46e90a259c6c98bc43de0df9b98d7",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "link": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "summary": "Article URL: https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ Comments URL: https://news.ycombi...",
+      "published": "Mon, 30 Nov 2026 18:11:45 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a81b734354da832d197911690a5963a2",
+      "title": "A Visual Guide to Agent Harnesses",
+      "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+      "summary": "Article URL: https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses Comments URL: https://news.ycombinator.com/item?id=5070217...",
+      "published": "Mon, 30 Nov 2026 16:45:17 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e4a7f9b634ed1065b7e952237888fe40",
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "link": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "summary": "Article URL: https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud Comments URL: https://news.ycombinator.com/item?id=50701430 Point...",
+      "published": "Mon, 30 Nov 2026 15:52:05 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c4213704f9d9c180eca98dc6fb92f549",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "link": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "summary": "See also https://www.theguardian.com/technology/2026/nov/30/anthropic...https://scottaaronson.blog/?p=10405 Comments URL: https://news.ycombinator.com...",
+      "published": "Mon, 30 Nov 2026 15:41:36 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "089b3e7102f5d9bc7775123b155da239",
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "link": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "summary": "Article URL: https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html Comments URL: https://news.ycombinator.com/item?id=50701050 ...",
+      "published": "Mon, 30 Nov 2026 15:30:16 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "465b7be7275579a8d71d2e5a91ab3451",
+      "title": "AI is now smarter than me",
+      "link": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html Comments URL: https://news.ycombinator.com/item?id=506...",
+      "published": "Mon, 30 Nov 2026 12:56:40 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "543b466ed1d1df49c623f287da0d0c5e",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "summary": "Today, AWS announced the general availability of AWS Interconnect - last mile with AT&T. You can now connect your data center, branch office, or coloc...",
+      "published": "Mon, 30 Nov 2026 19:30:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "293957d1f5429b4970860a0ce129852d",
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+      "summary": "Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, Amazon Managed Workflows for Apache Airflow Serverless (MWAA Serverless),...",
+      "published": "Sun, 29 Nov 2026 18:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "58478c643ce077332b7cbc350b4c2f4f",
+      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables at up to 80% lower cost",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-direct-streaming-ingestion/",
+      "summary": "Amazon S3 Tables now support direct streaming ingestion, so you can write rows directly to Apache Iceberg tables with a single API call. With the new ...",
+      "published": "Sun, 29 Nov 2026 17:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "d8ff39bc981ff64b6e58512ee3b5d520",
+      "title": "AWS Transform for mainframe introduces a modernization build agent (preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-mainframe-build-agent/",
+      "summary": "AWS Transform for mainframe now includes, in preview, a modernization build agent that builds the modernized application from approved requirements. P...",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "7d7e93f3a60488ca0e2e3bf522a2bb5c",
+      "title": "Amazon Transcribe Turbo: more accurate transcripts and natural turn-taking for voice agents, now in public preview",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
+      "summary": "Amazon Transcribe Turbo, our next-generation speech-to-text model, is now in public preview in US East (Ohio) for batch and streaming. Turbo improves ...",
+      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "cceeea80f513d6374496dbe41bc58f29",
+      "title": "Amazon SageMaker HyperPod now supports managed observability and user management extensions for Slurm clusters",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-hyperpod-extensions/",
+      "summary": "Amazon SageMaker HyperPod now supports managed cluster extensions for Slurm clusters. You can install, configure, update, and remove managed features ...",
+      "published": "Mon, 23 Nov 2026 20:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "25c7ee147d182cbe0c20685d12ab088d",
+      "title": "Amazon CloudFront Announces HTTP/2 Support for Connections to Origins",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/01/amazon-cloudfront-http2-origins/",
+      "summary": "Amazon CloudFront now supports HTTP/2 connections to custom origins and VPC origins. HTTP/2 lets CloudFront send many requests over fewer connections ...",
+      "published": "Mon, 23 Nov 2026 17:00:00 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "0d9be1f57bacc0a9c7dc07f9ff6a6195",
+      "title": "［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表",
+      "link": "https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html",
+      "summary": "Amazon Web Servicesは、AIネイティブなOffice製品群として、ワードプロセッサの「Quick Docs」、スプレッドシートの「Quick Sheets」、プレゼンテーションツールの「Quick Slides」を発表しました。 これらは企業向けAIエージェントとして以前から提供さ...",
+      "published": "2026-11-30T17:30:58Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "64db93227390b49531f8911d05a71db3",
+      "title": "Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003579/",
+      "summary": "米Googleは11月29日（現地時間）、Googleアカウントの不正利用を検知する自動システムの改善に取り組んでいると、公式Xアカウントで発表した。誤検知によってアカウントが停止された場合に、ユーザー自身がSMS認証で復旧できるケースを30日から大幅に拡大する。 発端は、28日のあるエンジニアの投...",
+      "published": "2026-11-30T22:30:54Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e14460536000fb64b896ef982caf5e07",
+      "title": "非エンジニアがAI推進プロジェクトに参加したら多重下請けを抱えるSIerになってしまった話",
+      "link": "https://anond.hatelabo.jp/20261130214506",
+      "summary": "雑貨メーカーで商品企画をしている非エンジニアです。 社内でAI活用を推進するプロジェクトみたいなものがあって、それに参加することになった。AIを使って仕事を楽にしましょう、いろいろやってみましょう、みたいなセミナーをいくつも受けさせられて、最後に宿題が出た。バイブコーディングで何か作ってみましょう、...",
+      "published": "2026-11-30T12:45:17Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "00786f5cfa3f38cedd368fbca37dc78b",
+      "title": "[藤岡雅宣の「モバイル技術百景」] 5Gスマホでも電話は4G？ VoLTEからVoNRへの進化",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/fujioka/2160468.html",
+      "summary": "",
+      "published": "2026-11-30T17:25:02Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "72234ddbe8c96fe2652471bffa6f6164",
+      "title": "Cursor is now Grok Build",
+      "link": "https://grok.com/news/cursor-is-now-grok-build",
+      "summary": "",
+      "published": "2026-11-30T18:56:49Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f9582f0aaf7bcf98b20a7c73f77bf21a",
+      "title": "AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で",
+      "link": "https://www.itmedia.co.jp/news/article/2612/01/2000003577/",
+      "summary": "米Anthropicのダリオ・アモデイCEOは11月30日（現地時間）、個人サイトでエッセイ「We Must Pace the Frontier, Part 2」を公開した。同社が次期AIモデルの事前学習の開始を少なくとも6週間遅らせ、当初予定していた11月から2027年1月に延期したことを明らかに...",
+      "published": "2026-11-30T21:58:48Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1fb53e92327a0a58bc7a234866021e28",
+      "title": "作って学ぶ Void のしくみ",
+      "link": "https://zenn.dev/morinokami/books/how-void-works",
+      "summary": "Void は、Vite を土台にした Cloudflare Workers 向けのフルスタックフレームワークです。本書では、Void のコアとなるしくみだけをもつ小さなフレームワーク chibivoid を、手を動かしながらゼロから作り、Void の便利さの裏側で何が起きているのかについて学びます。",
+      "published": "2026-11-30T01:03:43Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5fb1c95bf6e2e2229740bb4eb84e86b4",
+      "title": "「ECDSA が破られた」は本当か：ePrint 2026/3020（決定的な準指数時間の離散対数アルゴリズム）を読む - Qiita",
+      "link": "https://qiita.com/satokan3/items/015dacd6e133c9f1327e",
+      "summary": "はじめに こんにちは！ GMOコネクトの執行役員CTO 菅野 哲（かんの さとる）でございます。 皆さん、日々AIに振り回されていますか？ さて、今回は、暗号好きとして見過ごせなかった論文を1本、じっくり読んだ話です。 2026年11月24日、IACR ePrint に \"A Determinist...",
+      "published": "2026-11-30T10:54:31Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "aaeffba773dffc1019e82648c2976935",
+      "title": "WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/unkernel-03",
+      "summary": "WebブラウザでLinuxが動作する「unkernel 0.3」リリース⁠⁠、USBやシリアルポート⁠⁠、Bluetoothをサポート OSS開発者のPooya Parsa氏は2026年11月30日、Webブラウザ上で操作するオープンソース[1]のLinux環境unkernelの新バージョン「unk...",
+      "published": "2026-11-30T08:13:28Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "04942fdcc94f4c1d793789ad1708813b",
+      "title": "Google Play、個人開発者の住所・電話番号も公開へ EU法対応で",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2160603.html",
+      "summary": "",
+      "published": "2026-11-30T12:40:40Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e953bcbabbf363551030341829cfed79",
+      "title": "「目的」って、そんなに重要ですか？",
+      "link": "https://blog.tinect.jp/?p=91634",
+      "summary": "「この取り組みの目的は何なんですか？」 仕事をしていると、わりと出てくる質問である。 純粋にその目的を確認したい場合にも使われるが、ぼくの肌感では、どちらかというと今やっていることに対する批判や問題点を追及するための質問として使われることが多い気がする。 目的が形骸化してしまって、ただそのことを「や...",
+      "published": "2026-11-30T01:16:00Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "22bcbcbfd0cccccff05b8025b0d18c9d",
+      "title": "イーロン・マスク「2027年はとんでもないことになる」…データセンター稼働遅延でAI企業に資金不足の恐れ（海外）（BUSINESS INSIDER JAPAN） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/d31a7c8d356d69b047497a975202f6e7097da065",
+      "summary": "イーロン・マスク氏は、データセンター建設の遅延によって、AI企業はより多くの資金が必要になる可能性があると警告した。（Apu Gomes/Getty Images）イーロン・マスク氏は、AIインフラの構築が2027年に深刻な逆風に直面しかねないと警告した。スペースXのCEOである同氏は、AI企業が「...",
+      "published": "2026-11-30T02:50:15Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "81079b09dcba83b1616652f9a0bdf4a1",
+      "title": "IIJ、メアドやパスワード最大30万件漏洩 システムに不正アクセス - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUC306FZ0Q6A131C2000000/",
+      "summary": "インターネットイニシアティブ（IIJ）は30日、ネット接続事業者（ISP）など向けに提供するメールシステムに不正アクセスがあったと発表した。最大30万9342件のメールアドレスとパスワードが漏洩した可能性がある。メール本文も流出した恐れがある。IIJが提供するサービス「ISP向けMailSaaSソリ...",
+      "published": "2026-11-30T11:31:54Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "23a93e9f81c3377d8f529b1c7d539234",
+      "title": "びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/",
+      "summary": "ハンバーグチェーン「びっくりドンキー」の公式Xアカウントは、ロボットが人間の代わりに調理する「ハンバーグロボットシステム」の実機映像を公開した。 映像では、ロボットアームがハンバーグを焼き、チーズをトッピングをして皿に盛り付ける作業風景を紹介。ロボットに単純作業を任せることで「人間は人にしかできな....",
+      "published": "2026-11-30T12:13:32Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "176fe998afe5a786ae2c0d9f23b49f54",
+      "title": "NHK文化センター、不正アクセスで受講者の氏名・住所など個人情報約121万人分漏えい、サイトは閉鎖中",
+      "link": "https://internet.watch.impress.co.jp/docs/news/2160435.html",
+      "summary": "",
+      "published": "2026-11-30T04:24:40Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "dcebe6a065c9e49d03ddcf0d90bee6fb",
+      "title": "株式会社エンジニアのミカタ｜倒産速報｜株式会社 帝国データバンク[TDB]",
+      "link": "https://www.tdb.co.jp/report/bankruptcy/flash/5278/",
+      "summary": "TDB企業コード:837055068 法人番号:4010101014200 東京都新宿区 SES（システムエンジニアリングサービス） SEの経歴詐称疑惑を告発されていた 事業停止、自己破産申請へ 負債13億7000万円TDB企業コード:837055068 ｜ 法人番号:4010101014200 ｜...",
+      "published": "2026-11-30T10:56:46Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "152f94f33075963676725a0cf44cb4b1",
+      "title": "武蔵野大学 不正アクセスで8200人余の個人情報漏えい | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261130de83645",
+      "summary": "東京の学校法人「武蔵野大学」は、ことし6月に確認された不正アクセスによって学生や生徒、教職員など8200人あまりの個人情報が漏えいしていたことを明らかにしました。 学校法人「武蔵野大学」によります…",
+      "published": "2026-11-30T06:12:25Z",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7ecdf9754d4c63e889b73dd1c81b4256",
+      "title": "Customer Showcase でディズニー・イマジニアリングのロボット試作機を観てきました #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-customer-showcase-imagineering/",
+      "summary": "ディズニー好きには行って欲しい",
+      "published": "Mon, 30 Nov 2026 23:24:02 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9fbea1cbfae4e9c15663148774f5e50f",
+      "title": "2026 年 11 月の AWS テクニカルサポートノートまとめ",
+      "link": "https://dev.classmethod.jp/articles/summary-of-aws-technical-support-notes-for-november-2026/",
+      "summary": "",
+      "published": "Mon, 30 Nov 2026 23:07:47 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "16eea7185494f99e360d4e541c9920fe",
+      "title": "CloudWatch でプロアクティブなインシデント検出のための Observations 機能が追加されました",
+      "link": "https://dev.classmethod.jp/articles/cloudwatch-observations/",
+      "summary": "テレメトリのパターンを学習してプロアクティブに異常を発見できるようになりました",
+      "published": "Mon, 30 Nov 2026 22:53:11 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "327e52ca94a672addc759a0b61dc9d9a",
+      "title": "【AWS re:Invent 2026】約800km離れたAWSデータセンターからロボットを動かす！RLWRLDのVLAモデル「RLDX」の展示を見てきた #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-rlwrld-rldx-vla-robot-demo/",
+      "summary": "AWS re:Invent 2026で、約800km離れたAWSデータセンターから動作する5本指ロボットの実機デモを見てきました。VLAモデルの仕組みや、量子化による推論高速化、大規模な学習基盤の構成について、現地取材とリサーチ内容をまとめます。",
+      "published": "Mon, 30 Nov 2026 22:35:40 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "81f58c3c91c3f7eb33b7c535c04de901",
+      "title": "AWS DevOps Agent のアクセスプロファイルで IAM Identity Center のグループごとに Web アプリの権限を制御してみた",
+      "link": "https://dev.classmethod.jp/articles/devops-agent-access-profiles-idc/",
+      "summary": "AWS DevOps Agent の新機能「アクセスプロファイル」を使って、ウェブアプリの権限をユーザーグループごとに分ける方法を検証してみました。admin・investigator・viewer の 3 段階に権限を分けた実例や、権限設計のポイントをお伝えします。",
+      "published": "Mon, 30 Nov 2026 22:23:37 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "efba7c38a6288972947b375fe29d151e",
+      "title": "[レポート]「How Hyundai Is Transforming Customer and Vehicle Experiences on AWS」に参加してきました #IND3336 #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/how-hyundai-is-transforming-customer-and-vehicle-experiences-on-aws/",
+      "summary": "派手な新技術ではなく、安定したサービスを着実に使って本番で成果を出す。re:Invent 2026で聞いたHyundai Motor Groupの事例から、実運用ならではの割り切りと設計判断を紹介します。",
+      "published": "Mon, 30 Nov 2026 22:15:05 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "55390941994a9053dcb33be835e95b62",
+      "title": "ALB を作成したら Elastic IP の一覧に身に覚えのない IP アドレスが表示される理由を教えてください",
+      "link": "https://dev.classmethod.jp/articles/tsnote-alb-elastic-ip-assigned-automatically/",
+      "summary": "ALB作成後にElastic IPが勝手に表示されるようになった理由と、それがクォータや料金に与える影響について、確認方法を含めて解説します。",
+      "published": "Mon, 30 Nov 2026 22:00:19 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "cca65f07543056a0088e372754b82fd1",
+      "title": "【レポート】 脆弱性を突いてから止める、コードから封じ込めまでの多層防御ワークショップ 「Exploit a software vulnerability, then stop it: From code to containment」に参加しました！#AWSreInvent #NET320",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-net320/",
+      "summary": "多層防御大事",
+      "published": "Mon, 30 Nov 2026 21:58:42 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "82bc6be75c81ca2de44849ec6efe02d3",
+      "title": "AWS Device Farm の新機能 Device Connect で、クラウドの実機とエミュレーターを手元の adb から操作してみた #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/aws-device-farm-new-features-reinvent-2026/",
+      "summary": "re:Invent 2026 で発表された AWS Device Farm の Device Connect を使い、クラウドの Android 実機とエミュレーターを手元の adb から操作してみました。",
+      "published": "Mon, 30 Nov 2026 21:54:02 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9f91c365fb9716afdf9c21ca2dfbc6aa",
+      "title": "Amazon ECR Publicでプレミアムコンテナコンテンツを利用できるようになりました",
+      "link": "https://dev.classmethod.jp/articles/ecr-public-premium-contents/",
+      "summary": "DHI の有料プランなどを ECR Public で簡単に扱えるようになりました",
+      "published": "Mon, 30 Nov 2026 21:45:31 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f7ef6319ac1edecc16da0cff50d98943",
+      "title": "[セッションレポート] re:Invent 2026で紹介された AWS CDK Blocks をざっくり解説",
+      "link": "https://dev.classmethod.jp/articles/aws-cdk-blocks-overview/",
+      "summary": "re:Invent 2026のセッションDVT316で紹介されたAWS CDK Blocksについて、CDK Constructとの違いやローカルで完結する仕組みをスライドと図でざっくり解説します。",
+      "published": "Mon, 30 Nov 2026 21:38:56 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b08d65792a44d5853c871078fc4e3cf9",
+      "title": "Kiro Galaxy Run は断念。代わりに物販で「10-key ghost macropad」を手に入れた #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-kiro-ghost-macropad/",
+      "summary": "re:Invent 2026 の Kiro Galaxy Run は長蛇の列で参加を断念しました。代わりに隣の物販コーナーで、10-key ghost macropad を購入。購入するとぬいぐるみももらえ、PC につなぐと様々な色に光ってクールでした。日々の Kiro 作業での使い道も、アイデアと...",
+      "published": "Mon, 30 Nov 2026 21:36:19 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "1f91da8ae72bd558e89e3e13f680bae2",
+      "title": "[アップデート] AWS上に自社の通信処理拠点を構築！Amazon EC2 at the edge #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/amazon-ec2-at-the-edge/",
+      "summary": "AWS re:Inventで発表された新サービス「Amazon EC2 at the edge」について紹介します。ネットワーク負荷の高いワークロード向けに設計されたこのサービスの特徴や、従来の通信処理拠点との違いについて解説していきます。",
+      "published": "Mon, 30 Nov 2026 21:32:26 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4d371381d363f7eda4091953d50d9092",
+      "title": "re:Invent 2026 Startup PlazaでPhysical AIの最前線を体験してきました！#AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent26-startup-plaza/",
+      "summary": "デモじゃない、もう現場のShow 学習、推論、運用のFlow 全部AWSで回してGo Physical AI最前線、Startup PlazaからReport",
+      "published": "Mon, 30 Nov 2026 21:30:20 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0351ae22b59cdd52d9784a5b35cffed0",
+      "title": "願いごとブースで AWS Marketplace の進化をお願いしてみた（2026年版） #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent-2026-wishing-booths/",
+      "summary": "re:Invent 2026の会場で見つけた「Wishing Booths」というアクティビティに参加してきました。願いよ、届け。",
+      "published": "Mon, 30 Nov 2026 20:32:32 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "20b59655712198d0b8fa2b3bc86edf07",
+      "title": "[レポート]「Accelerating physical AI with AWS for Startups」に参加してきました #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/accelerating-physicalai-with-aws-for-startups/",
+      "summary": "3社のスタートアップが、現場実装のリアルな課題とビジネスモデルについて話をしていました。",
+      "published": "Mon, 30 Nov 2026 19:10:37 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "ccd93c0d29b6e22881c15b7cfa1431cc",
+      "title": "【re:Invent 2026】Venetian から認定者ラウンジまでの行き方を写真で紹介します #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-certification-lounge/",
+      "summary": "今年はピンバッジがもらえます",
+      "published": "Mon, 30 Nov 2026 18:49:46 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "199a5a6f738ceb48a68443ccdb0a9aa0",
+      "title": "Venetian で Product Review して SWAG をもらおう！（2026年版） #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/product-review-swag-reinvent2026/",
+      "summary": "AWS re:Invent 2026 のProduct Reviewブースで、AWS製品をレビューしてSWAGをもらってきました！レビューの流れや対象製品、実際のアンケート内容を詳しく紹介します。",
+      "published": "Mon, 30 Nov 2026 17:59:12 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "2b9cf41ac4f0bb1debf4f3d03cc4ce54",
+      "title": "[アップデート] AWS Quick が仕事に影響する変化を見つけてフォローアップを準備するプロアクティブ機能をプレビュー公開しました",
+      "link": "https://dev.classmethod.jp/articles/20261130-aws-quick-proactive/",
+      "summary": "AWS Quick のプロアクティブ機能（Preview）が発表されました。メールや会議、チャット、ドキュメントの変化から自分の仕事に影響するものを見つけ、提案書の改訂などのフォローアップを依頼する前に準備します。急ぎの更新はスマートフォンに通知され、送信には承認が必要です。既存の Feed との違...",
+      "published": "Mon, 30 Nov 2026 17:58:59 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "be0bd4443676238c2046391afc9d3598",
+      "title": "[アップデート] AWS Quick でチームとエージェントが同じドキュメントを編集できる Quick Docs がプレビュー公開しました",
+      "link": "https://dev.classmethod.jp/articles/20261130-aws-quick-docs-preview/",
+      "summary": "AWS Quick の新機能 Quick Docs（プレビュー）を解説します。Quick が過去の仕事やビジネスデータから下書きを作り、チームでの共同編集、エージェントによるレビュー、コメントでの修正依頼までを 1 つのドキュメントで行えます。各変更には変更者と情報源が残ります。機能、申請手順、既存...",
+      "published": "Mon, 30 Nov 2026 17:58:55 GMT",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d0dd1fe38d23085802add663d1dcb1de",
+      "title": "The perfect modulators for Ableton Live, in the box or CV (with giveaway)",
+      "link": "https://cdm.link/modulators-plus/",
+      "summary": "What makes everything else you've got more interesting? Modulation, of course. Modulators Plus by Max for Cats became my favorite modulation (and step...",
+      "published": "Mon, 30 Nov 2026 21:48:41 +0000",
+      "fetched_at": "2026-11-30T23:27:05.364563+00:00",
+      "feed_name": "CDM Create Digital Music",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-11-30T17:55:27.081475+00:00"
+  "updated_at": "2026-11-30T23:27:05.364563+00:00"
 }

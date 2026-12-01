@@ -1769,7 +1769,87 @@
       "fetched_at": "2026-12-01T23:16:58.707953+00:00",
       "feed_name": "MusicTech",
       "category": "music"
+    },
+    {
+      "entry_id": "b724725fe56de42e29b8d6237a0e45e1",
+      "title": "Warren Buffett has died",
+      "link": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676",
+      "summary": "https://berkshirehathaway.com/dec0126.pdf Comments URL: https://news.ycombinator.com/item?id=50722372 Points: 252 # Comments: 1",
+      "published": "Tue, 01 Dec 2026 23:09:16 +0000",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7f2ed0b99ea6d5386b0db30e87891485",
+      "title": "Warren Buffett has died",
+      "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "https://berkshirehathaway.com/dec0126.pdfhttps://www.nbcnews.com/business/business-news/warren-buffet... Comments URL: https://news.ycombinator.com/it...",
+      "published": "Tue, 01 Dec 2026 23:04:12 +0000",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1dfa10daf8484095b809227bf114c471",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "summary": "AWS CloudFormation and AWS CDK now support 88 new AWS-managed proactive controls for data protection and business continuity. The controls help your d...",
+      "published": "Mon, 30 Nov 2026 06:00:00 GMT",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "76881cfc37aceb5a2888cc9390e0396a",
+      "title": "Announcing Amazon EC2 M9i instances (Preview)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-m9i-instances-preview/",
+      "summary": "Starting today, new general purpose Amazon Elastic Compute Cloud (Amazon EC2) M9i instances, powered by Intel Next-Gen Xeon processors (codenamed Diam...",
+      "published": "Sun, 29 Nov 2026 16:00:00 GMT",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "43512d99a1c825ac5bba229ec1b41139",
+      "title": "Amazon SageMaker AI now supports automatic cataloging of AI assets in AWS Glue Data Catalog",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/sagemaker-ai-asset-cataloging/",
+      "summary": "You can now discover, reuse, and trace your Amazon SageMaker AI models, feature groups, evaluators, and datasets alongside your data assets in AWS Glu...",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "6ddc55d6b6108d9fa03bb09bef486597",
+      "title": "NVIDIAがアメリカ国外のクラウド事業者に対してGPUの位置情報追跡を実施することを表明",
+      "link": "https://gigazine.net/news/20261201-nvidia-expand-security-program/",
+      "summary": "NVIDIAの製品が意図せずアメリカの敵対国に渡っている問題に対応するため、NVIDIAが国家安全保障および輸出規制順守プログラムの拡充を発表しました。密輸や転用を防ぐために位置情報を可視化する機能の搭載を義務付けるなど、より厳格なルールが敷かれます。 NVIDIA Announces Expand...",
+      "published": "2026-12-01T03:43:17Z",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1a83fff9e6d0cb3e6d7a8dbba79aa318",
+      "title": "【レポート】Lambdaランタイムの非推奨対応をAWS Transform continuous modernizationで継続的に片付けるワークショップ「Your runtime Is being deprecated. Your weekend isn't.」に参加しました！#AWSreInvent #DVT309",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-dvt309/",
+      "summary": "AWS re:Invent 2026のワークショップで、Lambda関数の大量のランタイム非推奨対応を自動化する「AWS Transform continuous modernization」を体験してきました！",
+      "published": "Tue, 01 Dec 2026 23:33:02 GMT",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "05e2fbcbcf5c6c35ee1d00a9ab3758c7",
+      "title": "[アップデート] Amazon Redshift Serverless に express configuration が追加され、設定なしで約 2 秒後にクエリを実行できるようになりました #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/20261201-redshift-serverless-express-configuration/",
+      "summary": "Amazon Redshift Serverless の express configuration なら、ワークグループや VPC を作らずに約 2 秒で SQL を実行できます。課金はクエリの実行中だけです。東京リージョンで Amazon S3 上の Parquet・CSV と Amazon S...",
+      "published": "Tue, 01 Dec 2026 23:33:01 GMT",
+      "fetched_at": "2026-12-01T23:41:08.412900+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-01T23:16:58.707953+00:00"
+  "updated_at": "2026-12-01T23:41:08.412900+00:00"
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Claude Code CLI (`claude`) と Cursor CLI (`agent`) への LLM 呼び出し。"""
+"""Claude Code CLI (`claude`)、Cursor CLI (`agent`)、Grok Bot CLI (`grok`) への LLM 呼び出し。"""
 
 import json
 import os
@@ -10,13 +10,15 @@ import tempfile
 from collections.abc import Callable
 
 _VALID_ROLES = ("select", "summarize")
-_VALID_PROVIDERS = ("claude", "cursor")
+_VALID_PROVIDERS = ("claude", "cursor", "grok")
 
 _DEFAULT_MODELS = {
     ("select", "claude"): "claude-sonnet-5",
     ("summarize", "claude"): "claude-haiku-4-5-20251001",
     ("select", "cursor"): "grok-4.7-high",
     ("summarize", "cursor"): "composer-2.5",
+    ("select", "grok"): "grok-4.7",
+    ("summarize", "grok"): "composer-2.5",
 }
 
 _MODEL_ENV = {
@@ -167,7 +169,9 @@ def resolve_provider(provider: str | None = None) -> str:
     if provider is not None:
         normalized = provider.strip().lower()
         if normalized not in _VALID_PROVIDERS:
-            raise ValueError(f"provider must be 'claude' or 'cursor', got {provider!r}")
+            raise ValueError(
+                f"provider must be 'claude', 'cursor', or 'grok', got {provider!r}"
+            )
         return normalized
 
     env = os.environ.get("DAILY_BRIEF_LLM")
@@ -175,7 +179,7 @@ def resolve_provider(provider: str | None = None) -> str:
         normalized = env.strip().lower()
         if normalized not in _VALID_PROVIDERS:
             raise ValueError(
-                f"DAILY_BRIEF_LLM must be 'claude' or 'cursor', got {env!r}"
+                f"DAILY_BRIEF_LLM must be 'claude', 'cursor', or 'grok', got {env!r}"
             )
         return normalized
 
@@ -183,9 +187,11 @@ def resolve_provider(provider: str | None = None) -> str:
         return "claude"
     if shutil.which("agent"):
         return "cursor"
+    if shutil.which("grok"):
+        return "grok"
     raise RuntimeError(
-        "Neither 'claude' nor 'agent' found on PATH. "
-        "Install Claude Code CLI (claude) or Cursor CLI (agent)."
+        "No LLM CLI found on PATH. "
+        "Install Claude Code CLI (claude), Cursor CLI (agent), or Grok Bot CLI (grok)."
     )
 
 
@@ -216,8 +222,15 @@ def call_llm(
 
     tmpdir = tempfile.mkdtemp()
     try:
-        cmd = _cursor_cmd(model, prompt, tmpdir)
-        return _invoke(cmd, "agent", run)
+        if resolved == "cursor":
+            cmd = _cursor_cmd(model, prompt, tmpdir)
+            binary = "agent"
+        elif resolved == "grok":
+            cmd = _grok_cmd(role, model, prompt, tmpdir)
+            binary = "grok"
+        else:
+            raise RuntimeError(f"unsupported provider: {resolved}")
+        return _invoke(cmd, binary, run)
     finally:
         try:
             shutil.rmtree(tmpdir)
@@ -263,6 +276,48 @@ def _cursor_cmd(model: str, prompt: str, workspace: str) -> list[str]:
     ]
 
 
+def _grok_cmd(role: str, model: str, prompt: str, cwd: str) -> list[str]:
+    cmd = [
+        "grok",
+        "-p",
+        prompt,
+        "-m",
+        model,
+        "--output-format",
+        "json",
+        "--cwd",
+        cwd,
+        "--max-turns",
+        "1",
+        "--no-subagents",
+        "--no-plan",
+        "--no-memory",
+        "--disable-web-search",
+        "--verbatim",
+        "--disallowed-tools",
+        "run_terminal_cmd,read_file,grep,write,search_replace,"
+        "web_search,web_fetch,task,Agent,Delete,StrReplace",
+    ]
+    if role == "select":
+        cmd.extend(["--effort", "high"])
+    return cmd
+
+
+def _grok_text(data: dict) -> str:
+    if data.get("type") == "error":
+        for key in ("message", "error", "text"):
+            detail = data.get(key)
+            if isinstance(detail, str) and detail:
+                raise RuntimeError(f"grok error: {detail}")
+        raise RuntimeError("grok error: unknown error")
+    if data.get("stopReason") != "end_turn":
+        raise RuntimeError(f"grok stopReason: {data.get('stopReason')!r}")
+    text = data.get("text")
+    if not isinstance(text, str):
+        raise RuntimeError("grok response missing text")
+    return text
+
+
 def _invoke(
     cmd: list[str], binary: str, run: Callable
 ) -> tuple[str, dict, float | None]:
@@ -275,9 +330,15 @@ def _invoke(
         data = json.loads(result.stdout)
     except json.JSONDecodeError as exc:
         raise RuntimeError(f"invalid JSON from {binary}") from exc
+    if not isinstance(data, dict):
+        raise RuntimeError(f"invalid JSON from {binary}")
 
-    if data.get("is_error"):
-        raise RuntimeError(f"{binary} error: {data.get('result')}")
+    if binary == "grok":
+        text = _grok_text(data)
+    else:
+        if data.get("is_error"):
+            raise RuntimeError(f"{binary} error: {data.get('result')}")
+        text = str(data["result"])
 
     raw_usage = data.get("usage")
     usage = normalize_usage(raw_usage if isinstance(raw_usage, dict) else None)
@@ -285,4 +346,4 @@ def _invoke(
     if cost_raw is None:
         cost_raw = data.get("cost_usd")
     cost = float(cost_raw) if cost_raw is not None else None
-    return str(data["result"]), usage, cost
+    return text, usage, cost

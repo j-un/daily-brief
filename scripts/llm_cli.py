@@ -276,6 +276,41 @@ def _cursor_cmd(model: str, prompt: str, workspace: str) -> list[str]:
     ]
 
 
+# composer-2.5 に残る SendToCall は CLI の denylist 名では外れない。
+# ツール呼び出しが 1 ステップを使うので、その結果のあと本文へ戻れるよう 2 にする。
+_GROK_DISALLOWED_TOOLS = ",".join(
+    [
+        "run_terminal_cmd",
+        "read_file",
+        "grep",
+        "write",
+        "search_replace",
+        "web_search",
+        "web_fetch",
+        "task",
+        "Agent",
+        "Delete",
+        "StrReplace",
+        "execute_tool_call",
+        "ask_question_tool_call",
+        "get_mcp_tools_tool_call",
+        "mcp_tool_call",
+        "glob_tool_call",
+        "send_to_agent_tool_call",
+        "ls_tool_call",
+        "update_todos_tool_call",
+        "create_goal_tool_call",
+        "update_goal_tool_call",
+        "generate_image_tool_call",
+        "generate_video_tool_call",
+        "send_feedback_tool_call",
+        "switch_mode_tool_call",
+        "x_search_tool_call",
+        "read_mcp_resource_tool_call",
+    ]
+)
+
+
 def _grok_cmd(role: str, model: str, prompt: str, cwd: str) -> list[str]:
     cmd = [
         "grok",
@@ -288,15 +323,14 @@ def _grok_cmd(role: str, model: str, prompt: str, cwd: str) -> list[str]:
         "--cwd",
         cwd,
         "--max-turns",
-        "1",
+        "2",
         "--no-subagents",
         "--no-plan",
         "--no-memory",
         "--disable-web-search",
         "--verbatim",
         "--disallowed-tools",
-        "run_terminal_cmd,read_file,grep,write,search_replace,"
-        "web_search,web_fetch,task,Agent,Delete,StrReplace",
+        _GROK_DISALLOWED_TOOLS,
     ]
     if role == "select":
         cmd.extend(["--effort", "high"])

@@ -141,6 +141,140 @@ class TestCallLlm:
         with pytest.raises(ValueError):
             call_llm("prompt", role="nope", provider="claude", run=FakeRun())
 
+    def test_grok_select_returns_text_and_builds_argv(self, monkeypatch):
+        monkeypatch.delenv("DAILY_BRIEF_SELECT_MODEL", raising=False)
+        payload = {
+            "text": "pong",
+            "stopReason": "end_turn",
+            "usage": {
+                "input_tokens": 3,
+                "output_tokens": 1,
+                "cache_read_input_tokens": 4,
+                "cache_creation_input_tokens": 5,
+                "reasoning_tokens": 9,
+            },
+        }
+        fake = FakeRun(stdout=json.dumps(payload))
+        text, usage, cost = call_llm(
+            "prompt", role="select", provider="grok", run=fake
+        )
+        assert text == "pong"
+        assert cost is None
+        assert usage == {
+            "input_tokens": 3,
+            "output_tokens": 1,
+            "cache_creation_input_tokens": 5,
+            "cache_read_input_tokens": 4,
+        }
+        argv = fake.cmd
+        assert argv[0] == "grok"
+        assert argv[argv.index("-p") + 1] == "prompt"
+        assert argv[argv.index("-m") + 1] == "grok-4.7"
+        assert argv[argv.index("--output-format") + 1] == "json"
+        assert argv[argv.index("--max-turns") + 1] == "1"
+        assert argv[argv.index("--cwd") + 1]
+        assert argv[argv.index("--disallowed-tools") + 1] == (
+            "run_terminal_cmd,read_file,grep,write,search_replace,"
+            "web_search,web_fetch,task,Agent,Delete,StrReplace"
+        )
+        for flag in (
+            "--no-subagents",
+            "--no-plan",
+            "--no-memory",
+            "--disable-web-search",
+            "--verbatim",
+        ):
+            assert flag in argv
+        assert argv[argv.index("--effort") + 1] == "high"
+        assert "--yolo" not in argv
+        assert "--no-auto-update" not in argv
+        assert "--always-approve" not in argv
+
+    def test_grok_summarize_omits_effort(self, monkeypatch):
+        monkeypatch.delenv("DAILY_BRIEF_SUMMARIZE_MODEL", raising=False)
+        payload = {
+            "text": "pong",
+            "stopReason": "end_turn",
+            "total_cost_usd": 0.5,
+        }
+        fake = FakeRun(stdout=json.dumps(payload))
+        text, usage, cost = call_llm(
+            "prompt", role="summarize", provider="grok", run=fake
+        )
+        assert text == "pong"
+        assert usage == {}
+        assert cost == 0.5
+        argv = fake.cmd
+        assert argv[argv.index("-m") + 1] == "composer-2.5"
+        assert "--effort" not in argv
+
+    def test_grok_model_env_overrides_default(self, monkeypatch):
+        monkeypatch.setenv("DAILY_BRIEF_SELECT_MODEL", "custom-grok")
+        fake = FakeRun(
+            stdout=json.dumps({"text": "ok", "stopReason": "end_turn"})
+        )
+        call_llm("prompt", role="select", provider="grok", run=fake)
+        assert fake.cmd[fake.cmd.index("-m") + 1] == "custom-grok"
+        assert fake.cmd[fake.cmd.index("--effort") + 1] == "high"
+
+    def test_grok_bad_stop_raises(self):
+        payload = {"text": "", "stopReason": "max_turn_requests"}
+        fake = FakeRun(stdout=json.dumps(payload))
+        with pytest.raises(RuntimeError, match="max_turn_requests"):
+            call_llm("prompt", role="summarize", provider="grok", run=fake)
+
+    def test_grok_type_error_raises_even_when_stop_is_end_turn(self):
+        payload = {
+            "type": "error",
+            "stopReason": "end_turn",
+            "text": "should not return",
+            "message": "Couldn't start session",
+        }
+        fake = FakeRun(stdout=json.dumps(payload))
+        with pytest.raises(RuntimeError, match="Couldn't start session"):
+            call_llm("prompt", role="summarize", provider="grok", run=fake)
+
+    def test_grok_missing_text_raises(self):
+        fake = FakeRun(stdout=json.dumps({"stopReason": "end_turn"}))
+        with pytest.raises(RuntimeError):
+            call_llm("prompt", role="summarize", provider="grok", run=fake)
+
+    def test_grok_nonzero_exit_raises(self):
+        fake = FakeRun(returncode=1, stderr="fail")
+        with pytest.raises(RuntimeError, match="exited with 1"):
+            call_llm("prompt", role="select", provider="grok", run=fake)
+
+    def test_autodetect_order_is_claude_agent_grok(self, monkeypatch):
+        monkeypatch.delenv("DAILY_BRIEF_LLM", raising=False)
+        present = {"claude", "agent", "grok"}
+
+        def which(name):
+            return f"/bin/{name}" if name in present else None
+
+        monkeypatch.setattr(llm_cli.shutil, "which", which)
+
+        claude = FakeRun(stdout=json.dumps({"result": "ok", "is_error": False}))
+        call_llm("prompt", role="summarize", provider=None, run=claude)
+        assert claude.cmd[0] == "claude"
+
+        present.remove("claude")
+        cursor = FakeRun(stdout=json.dumps({"result": "ok", "is_error": False}))
+        call_llm("prompt", role="summarize", provider=None, run=cursor)
+        assert cursor.cmd[0] == "agent"
+
+        present.remove("agent")
+        grok = FakeRun(
+            stdout=json.dumps({"text": "pong", "stopReason": "end_turn"})
+        )
+        call_llm("prompt", role="summarize", provider=None, run=grok)
+        assert grok.cmd[0] == "grok"
+
+    def test_autodetect_raises_when_no_cli(self, monkeypatch):
+        monkeypatch.delenv("DAILY_BRIEF_LLM", raising=False)
+        monkeypatch.setattr(llm_cli.shutil, "which", lambda name: None)
+        with pytest.raises(RuntimeError, match="grok"):
+            call_llm("prompt", role="select", provider=None, run=FakeRun())
+
 
 class TestNormalizeUsage:
     def test_cursor_camelcase(self):
@@ -228,14 +362,14 @@ class TestFormatUsage:
         assert "cache_read=50" in line
         assert "cache_read=50" in report
 
-    def test_claude_includes_cache_creation(self):
+    def test_non_cursor_includes_cache_creation(self):
         usage = {
             "input_tokens": 100,
             "output_tokens": 20,
             "cache_creation_input_tokens": 10,
             "cache_read_input_tokens": 50,
         }
-        for provider in ("claude", None):
+        for provider in ("claude", "grok", None):
             line = format_usage_line("Selection", usage, None, provider)
             report = format_usage_report("Selection", usage, None, provider)
             assert "cache_creation=10" in line

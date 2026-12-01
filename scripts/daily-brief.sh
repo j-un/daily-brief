@@ -11,25 +11,25 @@ while [[ $# -gt 0 ]]; do
     --local-dry-run) LOCAL_DRY_RUN=true; DRY_RUN=true; FORCE=true; shift ;;
     --llm)
       if [[ $# -lt 2 ]]; then
-        echo "Error: --llm requires a value (claude|cursor)"
+        echo "Error: --llm requires a value (claude|cursor|grok)"
         exit 1
       fi
       case "$2" in
-        claude|cursor) export DAILY_BRIEF_LLM="$2" ;;
-        *) echo "Invalid --llm value: $2 (valid: claude, cursor)"; exit 1 ;;
+        claude|cursor|grok) export DAILY_BRIEF_LLM="$2" ;;
+        *) echo "Invalid --llm value: $2 (valid: claude, cursor, grok)"; exit 1 ;;
       esac
       shift 2
       ;;
     -h|--help)
       cat <<EOF
-Usage: $0 [--force] [--dry-run] [--local-dry-run] [--llm claude|cursor]
+Usage: $0 [--force] [--dry-run] [--local-dry-run] [--llm claude|cursor|grok]
 
 Options:
   --force          同日のブリーフが既に存在しても再生成する
   --dry-run        fetch と push をスキップして brief 生成のみ行う（動作確認用）
   --local-dry-run  ローカルのコードで動作確認する（--dry-run + main クローン不要）
-  --llm claude|cursor  選定・要約に使う LLM CLI（claude または cursor）
-                       Claude Code CLI と Cursor CLI の両方が PATH にある場合は明示指定が必要
+  --llm claude|cursor|grok  選定・要約に使う LLM CLI（claude、cursor、grok）
+                            未指定時は PATH の claude、なければ agent、なければ grok を使う
 EOF
       exit 0 ;;
     *) echo "Unknown option: $1"; exit 1 ;;

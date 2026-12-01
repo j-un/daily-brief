@@ -8,6 +8,7 @@
 ```bash
 ./scripts/daily-brief.sh --local-dry-run
 ./scripts/daily-brief.sh --local-dry-run --llm cursor
+./scripts/daily-brief.sh --local-dry-run --llm grok
 ```
 
-`--llm claude|cursor` または環境変数 `DAILY_BRIEF_LLM` で選定・要約の LLM CLI を切り替えられる。
+`--llm claude|cursor|grok` または環境変数 `DAILY_BRIEF_LLM` で選定・要約の LLM CLI を切り替えられる。未指定時は PATH の `claude`、なければ `agent`、なければ `grok` を使う。

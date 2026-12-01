@@ -171,12 +171,21 @@ class TestCallLlm:
         assert argv[argv.index("-p") + 1] == "prompt"
         assert argv[argv.index("-m") + 1] == "grok-4.7"
         assert argv[argv.index("--output-format") + 1] == "json"
-        assert argv[argv.index("--max-turns") + 1] == "1"
+        assert argv[argv.index("--max-turns") + 1] == "2"
         assert argv[argv.index("--cwd") + 1]
         assert argv[argv.index("--disallowed-tools") + 1] == (
-            "run_terminal_cmd,read_file,grep,write,search_replace,"
-            "web_search,web_fetch,task,Agent,Delete,StrReplace"
+            llm_cli._GROK_DISALLOWED_TOOLS
         )
+        disallowed = set(llm_cli._GROK_DISALLOWED_TOOLS.split(","))
+        assert {
+            "run_terminal_cmd",
+            "execute_tool_call",
+            "glob_tool_call",
+            "send_to_agent_tool_call",
+            "ask_question_tool_call",
+            "get_mcp_tools_tool_call",
+            "mcp_tool_call",
+        } <= disallowed
         for flag in (
             "--no-subagents",
             "--no-plan",

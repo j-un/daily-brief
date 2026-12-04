@@ -1,26 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "8e3168d3a287b476e5021905cb39a82c",
-      "title": "価格.comのAI駆動による全面刷新の現在地と振り返り by tkyowa - Speaker Deck",
-      "link": "https://speakerdeck.com/tkyowa/kakaku-com-ai-driven-system-renewal-202611",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 価格.comのAI駆動による全面刷新の現在地と振り返り",
-      "published": "02 Dec 2026 10:55 +0000",
-      "fetched_at": "2026-12-02T23:32:23.784706+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
-      "entry_id": "8ddc70f3b346abadebc501ecc3577a4b",
-      "title": "君もユーザー体験バリデーターにならないか？UI品質を向上させるデザイン批評の技術 by ninjinkun - Speaker Deck",
-      "link": "https://speakerdeck.com/ninjinkun/user-experience-validator",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 君もユーザー体験バリデーターにならないか？UI品質を向上させるデザイン批評の技術",
-      "published": "02 Dec 2026 08:55 +0000",
-      "fetched_at": "2026-12-02T23:32:23.784706+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "b1b97adf7428fe73a3707e1ae6f0a4eb",
       "title": "AWS オブザーバビリティ成熟度アセスメント：推測から改善計画へ | Amazon Web Services ブログ",
       "link": "https://aws.amazon.com/jp/blogs/news/aws-observability-maturity-assessment-from-guesswork-to-a-blueprint/",
@@ -39,7 +19,627 @@
       "fetched_at": "2026-12-03T09:38:57.854952+00:00",
       "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
       "category": "main"
+    },
+    {
+      "entry_id": "2aa10daa02dad8b0a75d42fb8857a521",
+      "title": "OpenAIとCisco、AIエージェントがeBPFを制御してLinuxを防御する自己防衛基盤「Shirudo」を公開 ―パッチ適用までの猶予時間を確保 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/shirudo",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 OpenAIとCisco、AIエージェントがeBPFを制御してLinuxを防御する自己防衛基盤「Shirudo」を公開 ―パッチ適用までの猶予時間を確保 | gihyo.jp",
+      "published": "04 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ebed62710a873b0787ae55d625834eda",
+      "title": "Ubuntu Core Desktopの計画、Ubuntu 27.04（tenacious）の開発：“warty-launcher” | gihyo.jp",
+      "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202611/27",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Ubuntu Core Desktopの計画、Ubuntu 27.04（tenacious）の開発：“warty-launcher” | gihyo.jp",
+      "published": "04 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f45b84bd980164df2c6c4976d615cfb3",
+      "title": "AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/daily-linux-261127",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 AIエージェントにも開発マニュアルを ―NVIDIAエンジニア、Linux 7.5に向けて“AIエージェントスキルシリーズ”を提出 | gihyo.jp",
+      "published": "04 Dec 2026 05:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6fccf6bff0f32236d960e60807952527",
+      "title": "gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証 - Findy Tech Blog",
+      "link": "https://tech.findy.co.jp/entry/2026/11/27/070000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証",
+      "published": "04 Dec 2026 05:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9625026796dfc033d2e3b2c4ec357455",
+      "title": "Product SRE 制度という選択 - 中央集権SREからの脱却 - freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/product-sre-program",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Product SRE 制度という選択 - 中央集権SREからの脱却",
+      "published": "04 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f92d5a94ca94811d3aad6519179b230f",
+      "title": "Bedrock と Lambda で毎朝の SRE 日次レポートを AI に任せた | BLOG - DeNA Engineering",
+      "link": "https://engineering.dena.com/blog/2026/11/ai-sre-daily-report/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Bedrock と Lambda で毎朝の SRE 日次レポートを AI に任せた | BLOG - DeNA Engineering",
+      "published": "04 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cdf20b9946791deb85f7ccdb0d03bdf8",
+      "title": "Mythos対策プロジェクトのその後：PSIRTによるHorosの運用と改善 - Cybozu Inside Out | サイボウズエンジニアのブログ",
+      "link": "https://blog.cybozu.io/entry/2026/11/25/113000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Mythos対策プロジェクトのその後：PSIRTによるHorosの運用と改善",
+      "published": "04 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "10491d5df406e14f35d7684060205cf4",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://blog.jxck.io/entries/2026-11-27/verifiable-credentials.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Verifiable Credentials による個人情報収集の最小化 | blog.jxck.io",
+      "published": "04 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7813d1c165b7507b283c275f4a3db242",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://blog.jxck.io/entries/2026-11-25/ekyc-over-jpki.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 タイムズはどうすべきだったのか、JPKI を用いた eKYC の今後 | blog.jxck.io",
+      "published": "04 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b4a833db063d1d7368a35d953a3e44c6",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://azukiazusa.dev/blog/modern-web-guidance-legacy-scan/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Modern Web Guidance 1.0 の legacy-scan で既存アプリを AI エージェントにモダナイズさせる",
+      "published": "04 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "535bb5fffe55b4156512e0fa0c1603da",
+      "title": "初心者でもやりやすい近接・整列・反復・コントラストの原則 - 「ノンデザイナーズ・デザインブック」を読んだ - $shibayu36->blog;",
+      "link": "https://blog.shibayu36.org/entry/2026/11/24/163000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 初心者でもやりやすい近接・整列・反復・コントラストの原則 - 「ノンデザイナーズ・デザインブック」を読んだ",
+      "published": "03 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "baaf600f30f922ce5ea3d05fce477fd2",
+      "title": "StrataとHermes Agentで試すローカルLLM - 電通総研 テックブログ",
+      "link": "https://tech.dentsusoken.com/entry/2026/11/24/083000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 StrataとHermes Agentで試すローカルLLM",
+      "published": "03 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5ac77b640acb2b403af09e806da572af",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/openai-financial-trouble Comments URL: https://news.ycombinator.com/item?id=50756365 Points:...",
+      "published": "Fri, 04 Dec 2026 04:14:12 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "89b1d9e858d99caf48449ea1e755b0d3",
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 492 # Comments: 97",
+      "published": "Fri, 04 Dec 2026 02:12:12 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9b38e0b54407931828b92ffc4e0cffed",
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a f...",
+      "published": "Fri, 04 Dec 2026 00:55:48 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b9caacf3d3c1c15c0ba1283ee160bd58",
+      "title": "Personal Finance in Claude",
+      "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 ...",
+      "published": "Fri, 04 Dec 2026 00:23:05 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a2c1fd1c09e1ae8ffe96103c8af27a18",
+      "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+      "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "summary": "https://www.reuters.com/world/china/us-senators-grill-nvidia...https://www.nytimes.com/2026/12/03/business/jensen-huang-sec..., https://archive.ph/6Yo...",
+      "published": "Thu, 03 Dec 2026 23:09:47 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c83149d309aded908bb6fa434db95f8e",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinato...",
+      "published": "Thu, 03 Dec 2026 21:41:18 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "498ee83b07b990d95ce4d3e8782fdffa",
+      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "summary": "Article URL: https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/ Comments URL: https://...",
+      "published": "Thu, 03 Dec 2026 20:12:29 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "0b9c5157ccb2160d72b505d0833cac08",
+      "title": "Flux 3.1 Image",
+      "link": "https://bfl.ai/blog/flux-3-1",
+      "summary": "Article URL: https://bfl.ai/blog/flux-3-1 Comments URL: https://news.ycombinator.com/item?id=50750293 Points: 135 # Comments: 45",
+      "published": "Thu, 03 Dec 2026 18:30:20 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1b245350cdc8d7e334f96de464db1975",
+      "title": "Fingerprinting Chess Players by Their Move Timings",
+      "link": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+      "summary": "Article URL: https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings Comments URL: https://news.ycombinator.com/item?id=50747426 Po...",
+      "published": "Thu, 03 Dec 2026 15:40:53 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "dc810d4b8d57e320f635d1b37a893c05",
+      "title": "AWS がデベロッパーのためにアイデアからアプリケーションまでの新しい道筋を構築",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-builds-new-paths-from-idea-to-app-for-developers/",
+      "summary": "Amazon.com の運営を開始した初期の頃、チームは、インフラストラクチャのプロビジョニングと管理がいかに […]",
+      "published": "Fri, 04 Dec 2026 06:24:34 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "e13299d04b2e27f56773aa1b2d1343bd",
+      "title": "AWS DevOps Agent から AWS Ops Agent への進化",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-evolution-of-aws-devops-agent/",
+      "summary": "AI によってソフトウェアのデリバリーが加速し、アプリケーションが複雑になるなか、運用チームにはアプリケーションの信頼性を損なわずに変化についていくことが求められます。AWS DevOps Agent は、エージェント主導の運用のコマンドセンターとなる AWS Ops Agent へと進化しました。...",
+      "published": "Fri, 04 Dec 2026 04:41:31 +0000",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "cde5ae335e39fb284a2d66ff2b2f34c9",
+      "title": "AIエージェントの限界を決めるのは「頼む側の野心」 Claude Code開発者が説く、10倍の目標と検証の作り方 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/12/04/5897.html",
+      "summary": "AnthropicでClaude Codeの開発に携わるAddy Osmani氏が、「Your Ambition is your Agent's Bottleneck」（あなたの野心がエージェントのボトルネックだ）と題した長文の論考をXで公開しました。投稿は日本時間2026年12月2日16時19分。...",
+      "published": "2026-12-04T00:54:52Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c414c5df5ceed585e123a85f03bd1a11",
+      "title": "AIの速さにやり方が追いつかなかった失敗から考える、これからのエンジニアの価値 - Speee DEVELOPER BLOG",
+      "link": "https://tech.speee.jp/entry/ai-speed-failures-engineer-value",
+      "summary": "※この記事は、2026 Speee Advent Calendar4日目の記事です。 昨日の記事はこちら こんにちは、不動産DX事業部でエンジニアをしている林崎です。 Speeeには2023年に新卒入社し、今年で4年目になります。この4年間はAIの登場によってソフトウェア開発が大きく進歩した期間でも...",
+      "published": "2026-12-04T02:31:56Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7b45d3366b43e3fc5954c3ec00986056",
+      "title": "Rex. The magical, modern terminal.",
+      "link": "https://www.superlogical.com/rex",
+      "summary": "Rex is a new terminal built for seamless connectivity between devices, flexibility in your workflow, and speed. Use it to manage and orchestrate compl...",
+      "published": "2026-12-03T22:14:49Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f588f3549b61a18b6dcc6c394a445a26",
+      "title": "空気が重かったチームを、愚者のふりをして立て直した話 - Qiita",
+      "link": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f",
+      "summary": "はじめに 株式会社カオナビのアドベントカレンダー 3日目を担当する、高井です。 今年の1月から、僕は初めてチームリーダーになりました。そして、誰も話さない、空気の重いチームを作ってしまいました。そこから約1年。あの沈黙のチームが、「あったかいチーム」と言われるまでになりました。 今うちのチームは自律...",
+      "published": "2026-12-03T14:17:06Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "aef1e13ef3cf5ec91cd109c89da99b68",
+      "title": "社内の1,183件のPRと不具合チケットから、どんな時にバグが起きやすいのか調べてみた - iimon TECH BLOG",
+      "link": "https://tech.iimon.co.jp/entry/2026/12/04",
+      "summary": "こんにちは！iimonでCTOをしているもりごです。 本記事はiimon Advent Calendar 2026４日目の記事となります！ PRは小さくした方がバグが少なくなるのか、レビューは複数人で見たほうがバグが減るのかとか、普段なんとなく正しいと思っていることが、実際に自社の開発でも当てはまる...",
+      "published": "2026-12-04T01:32:03Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8604e58f1e99f9d67d430784de6bcfc7",
+      "title": "物理メディアの大勝利？ いったんは終了したBlu-rayソフトの販売、米Best Buyが再開へ【やじうまWatch】",
+      "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2161915.html",
+      "summary": "",
+      "published": "2026-12-04T03:38:37Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8afa3c1bbfc7a3704c9fd345e38b2a13",
+      "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+      "summary": "",
+      "published": "2026-12-04T03:11:04Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6109e9faeaa9c5736f6857f6b4f64ab2",
+      "title": "Web通信技術の枠を超えて ―QUIC、Linux 7.5でカーネルに実装へ | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/daily-linux-261204",
+      "summary": "Linux Daily Topics Web通信技術の枠を超えて ―QUIC⁠⁠、Linux 7.5でカーネルに実装へ 現在、2026年最後のLinuxカーネルとなる「Linux 7.4」のリリースに向けて順調にRC（リリース候補版）が展開されているが、その次のバージョンであり、2027年最初のリリ...",
+      "published": "2026-12-04T01:42:36Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8477319aa9fadfafd2ee383e15025338",
+      "title": "「今までのやり方」を手放して、AIの工場を建てはじめた1年 - Tabelog Tech Blog",
+      "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261204",
+      "summary": "はじめに 1. 4月、私はまだ足し算で考えていた 2. 工場を建ててみた 3. 発注 ― 頭の中の知識を外に出す 4. 検査 ― 品質は工程で作る 5. 出荷 ― 戻せる形で出す 6. なんだ、できるじゃん おわりに はじめに こんにちは。食べログアドベントカレンダー2026の4日目の記事です。食べ...",
+      "published": "2026-12-04T00:45:02Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "deef573f6af1b23da154708427f184a9",
+      "title": "ビットコイン15%急落、5万ドル割れ迫る AIの暗号解読リスク浮上 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOGN03CVL0T01C26A2000000/",
+      "summary": "【ニューヨーク=佐藤璃子】代表的な暗号資産（仮想通貨）ビットコイン価格が3日に急落し、一時5万ドル台と2024年8月以来、約2年4カ月ぶりの安値をつけた。人工知能（AI）の進化で暗号技術が解読されるリスクが浮上。将来的に仮想通貨を支える暗号技術の安全性が脅かされるとの懸念が広がった。英LSEGによる...",
+      "published": "2026-12-03T22:36:08Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "fadaa52fcaa791e332ce9642890c456a",
+      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+      "link": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+      "summary": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか 佐藤一憲（Google Cloud, Developer Advocate） English version テスト用アプリに 4 体の worker で /swarm をかけた実...",
+      "published": "2026-12-03T14:25:34Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5ab4a7d74e5800334e24108b45e36242",
+      "title": "【西川和久の不定期コラム】 メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた",
+      "link": "https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html",
+      "summary": "",
+      "published": "2026-12-03T23:31:19Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "10fdf4a8fed4a14c67ee095bc6fa4124",
+      "title": "「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html",
+      "summary": "",
+      "published": "2026-12-04T00:14:09Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cb37692f68269232760bbece2efaa995",
+      "title": "ZOZOのAWSマルチアカウント管理 ── 定型業務以外で直近3年間にやったこと - ZOZO TECH BLOG",
+      "link": "https://techblog.zozo.com/entry/aws-multi-account-management",
+      "summary": "こんにちは。AWS全社管理チームのリーダーの高塚です。 AWSの「全体統制」や「マルチアカウント管理」と聞くと、運用と保守が中心で、挑戦や改善の余地がない領域と思う方も多いのではないでしょうか。私もこのチームに入るまではそう思っていましたが、実際にはむしろ改善の余地しかありませんでした。 この記事で...",
+      "published": "2026-12-04T02:18:19Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ccf687a6ca30d6e8e69f62374c035047",
+      "title": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能",
+      "link": "https://www.publickey1.jp/blog/26/awspostgresql.html",
+      "summary": "AWS、PostgreSQLのデータベースブランチ機能をプレビュー公開。オリジナルのデータベースのコピーを簡単に作成可能 Amazon Web Servicesは、マネージドサービスとして提供しているAmazon Aurora PostgreSQLの新機能としてデータベースのブランチ作成機能をプレビ...",
+      "published": "2026-12-03T23:07:22Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d39a37cd1a7cb8c2fc817f1e357c7f22",
+      "title": "Terraform provider",
+      "link": "https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/terraform",
+      "summary": "The Terraform provider is in beta. Resource types and their arguments can change during the beta. Commit your lock file to choose when you adopt the c...",
+      "published": "2026-12-03T23:12:37Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "22b1e6b9ce54d0fcee5adc8ed927bfa2",
+      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
+      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
+      "summary": "米Cloudflareは12月3日（現地時間）、全製品と社内インフラの耐量子暗号（PQC）への完全移行を、従来の計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の加速や独自のリスク分析に加え、米国家安全保障局（NSA）、米サイバーセキュリティ・インフラセキュリティ庁（CIS...",
+      "published": "2026-12-04T01:10:50Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e75f703aa1f0135291eca2edfdc4ffc1",
+      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+      "link": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "summary": "佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 1...",
+      "published": "2026-12-03T09:06:43Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d5579dbf68bdb7084d7e6437b2bf9d9b",
+      "title": "LLMに攻撃方法を選ばせるRAT「Neural Override」についてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/04/085906",
+      "summary": "2026年12月2日、Unit 42が、実行する攻撃をLLMに選ばせるWindows向けのリモートアクセス型マルウェア「Neural Override」の解析結果を公表しました。ここでは関連する情報をまとめます。 Neural Overrideとは何か Unit 42の解析によれば、Neural O...",
+      "published": "2026-12-04T00:38:32Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "32c31a525014e470b5adca8ace36bcf0",
+      "title": "MiniMax-M4/docs/MiniMax_M4_Technical_Report.pdf at main · MiniMax-AI/MiniMax-M4",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You...",
+      "published": "2026-12-03T22:36:17Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "aae93e621d78362c0a3f814740025d8a",
+      "title": "PythonのWebフレームワーク「Django」に「Django4Shell」、リモートコード実行のおそれ／修正版のv6.1.4/v6.0.11/v5.2.20が公開。ほかにも6件の脆弱性に対処",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2161417.html",
+      "summary": "",
+      "published": "2026-12-03T02:26:23Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "77e81cd9b1103a9151c4ca580eb6ef09",
+      "title": "京都銀行、ローン申込者情報1万人分漏えい 免許証やマイナ画像26人分も NTTデータのシステムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003658/",
+      "summary": "NTTデータは12月2日、京都銀行に提供している消費者ローン申し込みサイトのシステム「ローンデジタルプラットフォーム」に第三者が不正アクセスし、利用者1万638人分の氏名や住所などが漏えいしたと発表した。また26人分は、運転免許証やマイナンバーカードなど本人確認書類の画像データも漏れた。",
+      "published": "2026-12-03T02:29:41Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c9796df4648222ff88222b35e3fd8149",
+      "title": "ルネサス、シャープの亀山第2工場を買収へ 液晶からAI半導体に転換 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUC0354L0T01C26A2000000/",
+      "summary": "ルネサスエレクトロニクスはシャープの液晶パネル生産を担った亀山第2工場（三重県亀山市）を買収する方針を固めた。買収額は700億円前後とみられる。人工知能（AI）向けに需要が伸びる幅広い半導体の供給拠点へと転換する。シャープ亀山工場は「世界の亀山モデル」と呼ばれた液晶テレビを生産していた。10月末に操...",
+      "published": "2026-12-03T23:06:36Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5a48c3f6426c1d7e03f5a35e52ae4a5a",
+      "title": "GitHub - luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "link": "https://github.com/luka0x12/Lyra",
+      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia....",
+      "published": "2026-12-03T22:11:53Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "245456083df174472ec3f7c6a657125e",
+      "title": "AIによって現実になった形式仕様駆動開発 / AI Makes Formal Specification–Driven Development a Reality",
+      "link": "https://speakerdeck.com/nrslib/ai-makes-formal-specification-driven-development-a-reality",
+      "summary": "クリエーションラインのイベント『AI駆動開発まつり2026』における講演資料です 形式手法の説明から TAKT での実践までを説明しています イベント概要：https://creationline.connpass.com/event/408628/ 講演はドットロフトの提供です（http…",
+      "published": "2026-12-03T10:57:50Z",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d0c206bfc2b13d3d2e37598c946a7d7f",
+      "title": "SSM Session Managerのポートフォワード先のIAMでの制限方法を確認してみた",
+      "link": "https://dev.classmethod.jp/articles/ssm-pf-custom-doc/",
+      "summary": "AWS SSM Session Managerでユーザごとにポートフォワーディングの接続先を制限する方法を検証しました。カスタムドキュメントとIAMポリシーの組み合わせで、どのように制御が機能するのかを確認しています。",
+      "published": "Fri, 04 Dec 2026 06:26:36 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a1250d364b6d8a824328d017a113b51a",
+      "title": "[レポート]Workshop「Make the agent code while you sleep」に参加しました！ #AWSreInvent #DVT406-R1",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-dvt406/",
+      "summary": "そう簡単には寝ている間の実行はできませんでした。地道に環境を整備していきましょう！",
+      "published": "Fri, 04 Dec 2026 04:07:13 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "6e0b4545c50a3b585c009086ccb5c1a3",
+      "title": "VS Codeの標準で使える便利機能をまとめてみた",
+      "link": "https://dev.classmethod.jp/articles/vscode-useful-features/",
+      "summary": "VS Codeの標準機能だけで、コード編集をぐんと効率化できます。自動整形、マルチカーソル、ファイル比較など、拡張機能なしで使える便利な機能を、実際に試しながら紹介します。",
+      "published": "Fri, 04 Dec 2026 04:05:18 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "baf665700abb2b718720f2ecca2b87dd",
+      "title": "[レポート] AI 時代のオブザーバビリティについて、既存のベストプラクティスとどう変わったのかを整理してくれるセッションがあったので、聞いてきました #AWSreInvent #COP340",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-cop340/",
+      "summary": "標準化が大事",
+      "published": "Fri, 04 Dec 2026 03:07:56 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9a978e01cccef4b722df788c74865535",
+      "title": "[レポート] Amazon Leo で衛星とクラウドのハイブリッドネットワークを構築する #NET341 #AmazonLeo #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/amazon-leo-hybrid-satellite-cloud-network-net341-awsreinvent/",
+      "summary": "AWS re:Invent 2026 でAmazon Leoのライトニングトークに参加してきました。衛星アンテナとAWSのVPCにプライベートを繋ぐ設定手順から、繋いだ先で組める10個のデザインパターンまで、実践的なアーキテクチャ例を一気に紹介していたセッションです。",
+      "published": "Fri, 04 Dec 2026 02:21:51 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "1263144f1d764c8fe4eb8190e7e58f5f",
+      "title": "手元のDuckDBで書いたSQLをAthenaで実行する「DuckDB extension for Athena」で、どこまでAthena側で動くか確かめてみた",
+      "link": "https://dev.classmethod.jp/articles/athena-duckdb-extension/",
+      "summary": "DuckDB extension for Athenaを使って、手元で試作したDuckDBのSQLを1,000万行のAthenaテーブルで実行し、どの処理がAthena側で実行されるか、どれが手元に返ってくるかを詳しく検証しました。",
+      "published": "Fri, 04 Dec 2026 02:00:10 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3ce84763c3cf726ebfef05ebe3ce0bbd",
+      "title": "[レポート] Amazon CloudWatch Omniで、エラーには出ないAIエージェントの失敗を見つけて直すBuilders' Sessionに参加してきました #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/2026-12-04-reinvent-cop309-cloudwatch-omni-agent-observability/",
+      "summary": "AWS re:Invent 2026のBuilders' Sessionで、Amazon CloudWatch OmniとKiroを使い、エラーには出ないAIエージェントの失敗をトレースから見つけ、評価して直すまでの流れを体験できるセッションに参加してきたのでレポートします！",
+      "published": "Fri, 04 Dec 2026 01:23:43 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b80ef9b07d28dcf7e8ba121d333e0bac",
+      "title": "Claude Managed Agents for Amazon Bedrock のツール実行環境に AgentCore Runtime を使ってみた #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent-2026-cma-for-amazon-bedrock-agentcore-runtime/",
+      "summary": "プレビュー公開された Claude Managed Agents for Amazon Bedrock で、ツールランナーのイメージを自分でビルドし、AgentCore Runtime 上でエージェントに bash を実行させました。セルフホストとの違い、コンテナの中身、ロールの権限も確かめています...",
+      "published": "Fri, 04 Dec 2026 00:55:28 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f1bc801b7a74eb078906b4782662fb73",
+      "title": "【レポート】 SVS302-R Building serverless applications with Terraformに参加してきました",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-svs302-serverless-terraform/",
+      "summary": "AWS re:Invent 2026のワークショップで、Terraformを使ってLambda MicroVM上で動くAIエージェントのサーバーレスアプリケーションを構築しました。エージェントのコードは変えず、モデル・プロンプト・権限をすべてTerraform側で管理し、テストとポリシーでガバナンス...",
+      "published": "Fri, 04 Dec 2026 00:50:11 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a965456fa927f134a052c46b64643f7a",
+      "title": "製造業の業務アプリ開発に要件を待たずに仮説を持っていく話",
+      "link": "https://dev.classmethod.jp/articles/hypotheses-first-manufacturing/",
+      "summary": "製造業の業務システムのご相談は、今やりたいことの方向と今困っていることが、断片的に出てくることが多くあります。その際はヒアリングを経てこちらから業務フロー・要件整理・画面の3つの仮説を共有しています。今回は、どんな仮説を作りどうそれを問うかについて書きます。",
+      "published": "Fri, 04 Dec 2026 00:15:56 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "e9f85803db0529c30516441f99577a01",
+      "title": "[レポート] イベント駆動のリトライで障害を広げない4つのパターンをライブコーディングで学ぶ「Coding event-driven retry patterns that prevent outages」に参加してきました #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-api317/",
+      "summary": "re:Invent 2026 の Code Talk で、EventBridge と Step Functions を使ったリトライパターンについて学んできました。障害を広げないための4つのパターン（指数バックオフ、サーキットブレーカー、ポイズンピル隔離、冪等性）をご紹介します。",
+      "published": "Thu, 03 Dec 2026 23:55:17 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "ded4b6493e5a4b36c33e9923374b1563",
+      "title": "【レポート】AWSはセキュリティのやり方をどう作り直したか「The Old Security Playbook Is Dead」に参加してきました #SEC003 #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-sec003/",
+      "summary": "re:Invent 2026でAWSのCISOであるAmy Herzog氏のセッション「The Old Security Playbook Is Dead」に参加してきました。攻撃のスピードの変化と、AWSが社内でセキュリティのやり方をどう変えたかをレポートします。",
+      "published": "Thu, 03 Dec 2026 23:53:02 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "8f4c9d4fcf075ba005a106f06b590124",
+      "title": "[レポート]A leader's guide to escaping proof-of-concept purgatoryに参加してきました #SNR305 #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/a-leaders-guide-to-escaping-proof-of-concept-purgatory/",
+      "summary": "re:Invent 2026のセッションで、AIのPoCから本番へ進める組織の共通パターンについて学んできました。88%のパイロットが本番に届かない中、成功している企業は何が違うのか、実践的なプレイブックをご紹介します。",
+      "published": "Thu, 03 Dec 2026 23:41:33 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "50ea99229dea8b7904dae4740a452c97",
+      "title": "[体験]re:Invent会場でアクセサリー作ってみた[Kiroチャームあるよ] #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/make-accessary-in-reinvent2026/",
+      "summary": "re:Invent 2026の会場でアクセサリーが作れます！Kiroかわいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいい",
+      "published": "Thu, 03 Dec 2026 23:15:18 GMT",
+      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-03T23:18:53.508634+00:00"
+  "updated_at": "2026-12-04T07:01:57.507413+00:00"
 }

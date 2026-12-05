@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "6fccf6bff0f32236d960e60807952527",
-      "title": "gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証 - Findy Tech Blog",
-      "link": "https://tech.findy.co.jp/entry/2026/11/27/070000",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 gh-ostで2,500万行のテーブル変更をクエリ待ち1.31秒で通した話：Aurora MySQLへの導入と本番クローンでの検証",
-      "published": "04 Dec 2026 05:55 +0000",
-      "fetched_at": "2026-12-04T07:01:57.507413+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "b2bfaf2269173d9c14d6900f94f40a6c",
       "title": "Amazon Redshift Serverless now lets you run SQL within seconds with no setup",
       "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-serverless-express-configuration/",
@@ -489,7 +479,417 @@
       "fetched_at": "2026-12-05T09:59:24.161640+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "fb6436a41226c7787ef4e33b0c27a35f",
+      "title": "【資料公開】コードを書くAI、アーキテクチャーを決める組織 | Ryuzee.com",
+      "link": "https://www.ryuzee.com/contents/blog/14629",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 【資料公開】コードを書くAI、アーキテクチャーを決める組織",
+      "published": "05 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5a7dfd93e3800ab9932daef3211c2aef",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 196 # Comments: 15...",
+      "published": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ea01d4aedb6377dcdd4f4ba155c335b6",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
+      "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 114 # Comments: 38",
+      "published": "Sat, 05 Dec 2026 15:38:36 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "43d816bb16542f0b0739f01393729f6f",
+      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+      "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+      "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 105 # Co...",
+      "published": "Sat, 05 Dec 2026 14:34:08 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4d60d4d959664f9cacec6c3cfc5d26a8",
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "link": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "summary": "Article URL: https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/ Comments URL: https://news.ycombi...",
+      "published": "Sat, 05 Dec 2026 14:04:26 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "579ad1099b75e0da2ea93ddcc465034b",
+      "title": "Website where an animated cat generates your password",
+      "link": "https://www.catpassword.com",
+      "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 145 # Comments: 49",
+      "published": "Sat, 05 Dec 2026 13:49:49 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5edac9b3e02d9de4ba484c0e9a0377d3",
+      "title": "Why not rewrite ESLint in Rust?",
+      "link": "https://github.com/eslint/eslint/discussions/21626",
+      "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 138 # Comments: 12...",
+      "published": "Sat, 05 Dec 2026 13:19:55 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "093ea95fa5929bfa40eaf94a1d181dcf",
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "summary": "https://www.undeadly.org/cgi?action=article;sid=202612051219...https://web.archive.org/web/20261205154533/https://www.undea... Comments URL: https://n...",
+      "published": "Sat, 05 Dec 2026 12:51:07 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "34e11a79a39d7b54d9d02e6e83e18a31",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "link": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "summary": "Article URL: https://blog.euhe.eu/posts/second-hand-router-backdoor/ Comments URL: https://news.ycombinator.com/item?id=50772179 Points: 182 # Comment...",
+      "published": "Sat, 05 Dec 2026 10:43:18 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c493d34173d8e52c15523ed1565f8c62",
+      "title": "Your Attention Costs $100k",
+      "link": "https://tornikeo.com/your-attention-costs-100k/",
+      "summary": "Article URL: https://tornikeo.com/your-attention-costs-100k/ Comments URL: https://news.ycombinator.com/item?id=50772169 Points: 849 # Comments: 384",
+      "published": "Sat, 05 Dec 2026 10:41:53 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cb3b2e11cf9ed6d76046ac719c977ef9",
+      "title": "California to require businesses to provide customers with human support",
+      "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "summary": "Article URL: https://calmatters.digitaldemocracy.org/bills/b-29278 Comments URL: https://news.ycombinator.com/item?id=50771319 Points: 506 # Comments:...",
+      "published": "Sat, 05 Dec 2026 08:00:58 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "635892d3a62c8081289de037a60870f3",
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "link": "https://blog.cr.yp.to/20220805-nsa.html",
+      "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html Comments URL: https://news.ycombinator.com/item?id=50770896 Points: 182 # Comments: 22",
+      "published": "Sat, 05 Dec 2026 06:29:36 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6eec1d0c499979ad7cbb6e624c5c5a21",
+      "title": "FreeHand",
+      "link": "https://microsoft.github.io/FreeHand/",
+      "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 264 # Comments: 123",
+      "published": "Sat, 05 Dec 2026 05:29:40 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "58590e37576999d98334f4d257a664a1",
+      "title": "BetterSPICE is a free SPICE circuit simulator",
+      "link": "https://bspicesim.com/",
+      "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 218 # Comments: 79",
+      "published": "Sat, 05 Dec 2026 04:52:49 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d146e3c5b50a1c440afe0da3c85cd9ac",
+      "title": "5.4億円の行政相談システム AI活用1時間で作成できたと問題提起",
+      "link": "https://news.tv-asahi.co.jp/news_politics/articles/900205974.html",
+      "summary": "3 政府が5億円余りの開発費用などをかけた、行政に関する相談を受け付けるチャットボットがあります。チームみらいの安野貴博党首は、これと同等のシステムをライブ配信しながら1時間ほどで作成してみせ、使いにくさやお金をかけすぎだと問題提起しました。 （「グッド！モーニング」2026年12月5日放送分より）...",
+      "published": "2026-12-05T07:05:21Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4e3e35f0697aaad73d5839637f0982f5",
+      "title": "「要件を決めてほしい」と待つのはやめて、一緒に難所を突破する - Speee DEVELOPER BLOG",
+      "link": "https://tech.speee.jp/entry/collaborative-requirements-definition",
+      "summary": "※この記事は、2026 Speee Advent Calendar5日目の記事です。 昨日の記事はこちら こんにちは、デジタルトランスフォーメーション事業本部のエンジニアの中嶋 学です。 開発の要件定義で、「要件が決まらない」「システムとしてのあるべき姿を議論しているのに、なかなか前に進まない」と足...",
+      "published": "2026-12-05T02:46:35Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "074d2597e2d07cc6d58487f65ed33d7f",
+      "title": "伝統的企業におけるソフトウェア開発内製化の失速、停滞期の個人のふるまいについて｜110416",
+      "link": "https://note.com/110416/n/n4bd75dd7586b",
+      "summary": "某MAプラットフォームの情報流出をきっかけに、企業が自社のデータをSaaSに預けることの是非が議論されている。外部ベンダーやSaaSへの依存を見直す動きの中で再び注目を集めているのが「内製開発」だ。 2010年代後半には DXの遅れに対する危機感や新興テック企業の台頭という外圧に押されて伝統的企業の...",
+      "published": "2026-12-05T05:38:50Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "0f6abac850cc6ba09a891d0caf7f1d85",
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "link": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "summary": "ワイ氏のとある１日 10時、ワイがチケットをClaude Codeへ投げ、出てきた差分をざっと眺めて「ま、だいじょうでしょ」とPRを立てる 13時、レビュワーが通知を見てため息をつき、差分を別のAIへ食わせ返ってきた指摘文を整えてGitHubへ貼る 15時、ワイが「ご指摘ありがとうございます、直しま...",
+      "published": "2026-12-05T09:21:32Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6579adeac26330ddde389a18b30b4b48",
+      "title": "AIで失敗しがちなHTMLコーディング",
+      "link": "https://speakerdeck.com/clockmaker/261205-ai-slop",
+      "summary": "AIが生成したHTMLコードを読むと、不要な属性や回りくどい処理が目につきます。とっくにサポートの切れた古いブラウザ向けのフィールバックのコード。アクセシビリティ対応のコードが逆にスクリーンリーダーに過剰で、かえって操作しにくくなることも。こういったHTML・CSS・JavaScriptに現れるAI...",
+      "published": "2026-12-05T13:17:34Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f7a4487441e9569e0039bc41703fbfab",
+      "title": "ソフトウェアエンジニアの通常業務がサブロク協定の枠外、無制限残業の対象に！？",
+      "link": "https://miyakawataku.hatenablog.com/entry/20261205/1796479829",
+      "summary": "サイバー攻撃を口実として、国家サイバー統括室がムチャクチャな方針を検討している。ソフトウェアの設計、開発、運用、管理にかかわる労働者の通常業務について、会社が無制限に時間外労働を命じられるようになるかもしれない。 企業のサイバー対応業務、残業上限規制の例外に 政府が指針検討（日経新聞2026年12月...",
+      "published": "2026-12-05T14:11:36Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "28bd1055f460f3c44714afc6ac11fcea",
+      "title": "身の回りをすべてMuseに丸投げしてみた | ドクセル",
+      "link": "https://www.docswell.com/s/rimulab9/5GN3J4-20261204",
+      "summary": "Museの基本情報 提供元 Meta 種類 パーソナルAIエージェント 日本での提供開始 2026年10月23日 使える場所 iOS・Android・Web 料金 基本機能の多くは無料 有料プランあり 一言でいうと あなたのことを理解して、 日々の用事を 進めてくれるAI このLTの使い方：いつもの...",
+      "published": "2026-12-05T03:15:11Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "07bd8e03e12cb89cf23017da72b145d4",
+      "title": "#28 Rex",
+      "link": "https://blog.lai.so/2026-12-05/",
+      "summary": "前回のOrca Botsの記事で少し触れた、Ghostty 作者の Mitchell Hashimoto らの新会社 Superlogical が出した端末・マルチプレクサー Rex が、パブリックテストを経て誰でも試せるようになりました。ただし現在 Mac と iOS のアプリのみで、Window...",
+      "published": "2026-12-05T12:26:15Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7dedb836ffb5df49e3de9af1324cc131",
+      "title": "Amazon SES introduces Global Shared Delivery for improved deliverability across AWS Regions - AWS",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-global-shared-delivery/",
+      "summary": "88% of agent pilots stall. Learn what the rest do differently",
+      "published": "2026-12-03T04:21:43Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "48aaa39130ca946ceb36118553750f4c",
+      "title": "AIが運用する時代のSaaS DB構成考察 - re:Invent 2026での発表を添えて -",
+      "link": "https://speakerdeck.com/myfinder/agent-native-saas-db-dot-pptx",
+      "summary": "ENGINEERING COMMUNITY / 15 MIN AIが運用する時代の SaaS DB構成考察 ― re:Invent 2026での発表を添えて ― 人間中心の DB Branching AI中心の運用 開発者が操作・管理 安全な試行錯誤 制約の中で自律実行 AIに運用を任せられる DB...",
+      "published": "2026-12-05T08:10:43Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "87e7fd72bf6dde6b041496e861246ad1",
+      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話 - Qiita",
+      "link": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a",
+      "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 🐛この記事の概要 生成AIの普及により、攻...",
+      "published": "2026-12-03T12:05:38Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "764b74bea8bbaaa3a5bb03690eb99664",
+      "title": "家事代行ベアーズ 不正アクセスで鍵管理情報など漏えい | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261204de86630",
+      "summary": "家事代行サービスを手がける「ベアーズ」は、不正アクセスを受け、サービスの利用者9万7000人分余りの氏名、住所、電話番号、メールアドレス、口座情報、それに鍵を管理する情報などが漏えいしたと発表しました…",
+      "published": "2026-12-04T19:53:17Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9d7dc966f0bad62095c24ce59bd4257c",
+      "title": "47年前のPCでLLM",
+      "link": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "summary": "最近は業務でもローカルLLMの実行環境について調査することが多くなってきました。 LLMを動かすとなるとGPUの性能やメモリ容量などが気になるところですが、今回は少し違った方向性で、1979年に発売されたPC-8001でローカルLLMを利用する環境を作ってみました。 以前、Z80を使った自作PCにつ...",
+      "published": "2026-12-04T04:30:48Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5938dacd1c06a78a84b0cb6dd7d25d31",
+      "title": "Synaptics社はオープンソースのDisplayLinkドライバを阻止するために法的脅迫を用いている",
+      "link": "https://gigazine.net/news/20261205-synaptics-blocks-vino-driver/",
+      "summary": "ハードウェアレビュー系ニュースサイトのPhoronixにより2026年11月4日、SynapticsがオープンソースのDisplayLinkドライバー「Vino」の開発を法的に阻止した可能性が高いと報じられました。 Synaptics Appears To Use Legal Threats To ...",
+      "published": "2026-12-05T09:02:07Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a0faefd3c5b218d77a9b09d73d4dbda7",
+      "title": "古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2162097.html",
+      "summary": "",
+      "published": "2026-12-04T07:55:41Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5616d7053fd0b4087e6870fe61b257f1",
+      "title": "AWS Greenlight for Agentsを自動推論 as a Serviceとして使ってみる | DevelopersIO",
+      "link": "https://dev.classmethod.jp/articles/aws-greenlight-automated-reasoning-as-a-service/",
+      "summary": "テストが「用意した道を実際に歩いてみる」方法だとすると、自動推論は「地図全体を調べて、抜け道が1本もないかを確かめる」方法です。ただし、調べるのは地図（モデル）に描かれた範囲だけです。ツールの内部実装や実際の戻り値、IAM権限などは、分析の対象外です。 また、分析エンジンには制限時間があるため、成立...",
+      "published": "2026-12-04T15:36:34Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "dd308ac502b42891957f0838263a4957",
+      "title": "misskeyドメインとその後について - アザラシの雑記",
+      "link": "https://azarasing.hatenablog.com/entry/whywaita-advent-2026-misskey-dropcatch",
+      "summary": "whywaita Advent Calendar 2026 5日目の記事です。 どうも、MMA(19)のあざらしです。whyさんと同じサークルにいましたが、物理アバターを拝む機会はそう多くないといいう関係性で、こんな人間でも記事を書いていいのだろうかと思っていましたが、最近(と言っても一年前)にお会...",
+      "published": "2026-12-04T20:16:11Z",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4242e51e337ac7d2b441ce2b2791926d",
+      "title": "GitHub - unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. · GitHub",
+      "link": "https://github.com/unslothai/unsloth",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 unslothai / unsloth ⭐ 80,970 (+175) 🗒 Python Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX,...",
+      "published": "05 Dec 2026 15:17 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b134c9e9da86fcaec41d413fcad9d37a",
+      "title": "GitHub - ArnasDon/wacrm: Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it. · GitHub",
+      "link": "https://github.com/ArnasDon/wacrm",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 ArnasDon / wacrm ⭐ 3,070 (+156) 🗒 TypeScript Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales ...",
+      "published": "05 Dec 2026 14:17 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f4f993b4bf74f441b6e947b8383a5f15",
+      "title": "GitHub - jundot/omlx: LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar · GitHub",
+      "link": "https://github.com/jundot/omlx",
+      "summary": "📦 jundot / omlx ⭐ 24,312 (+75) 🗒 Python LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu ba...",
+      "published": "05 Dec 2026 13:17 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cbba30503920c619127529e95b0c34cc",
+      "title": "GitHub - Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · GitHub",
+      "link": "https://github.com/Niko1221/Strata",
+      "summary": "🎉 Celebrating！ 🎉 (500+ new stars) 📦 Niko1221 / Strata ⭐ 51,448 (+787) 🗒 C++ Big AI models on any consumer hardware: one-click install for Windows / Li...",
+      "published": "05 Dec 2026 12:17 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cef7f2fad9526fbe53d0aa5de7a5166a",
+      "title": "[新サービス] DuckDB を複数マシンで分散実行する拡張機能 DuckDB Scales の技術解説 #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/20261201-duckdb-scales/",
+      "summary": "1 つのクエリを複数のマシンで分散実行する DuckDB の拡張機能 DuckDB Scales が、Amazon Athena のプレビューで使えるようになりました。DuckLabs の測定では 100 TB の TPC-H を 256 ワーカーで中央値 57.1 秒で実行しています。仕組みとベン...",
+      "published": "Sat, 05 Dec 2026 16:23:02 GMT",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "05a2d9ef15f0caf6d1ae61623d8507c0",
+      "title": "AWS re:Inventの帰りの飛行機が遅延してホノルルに1泊することになったのでハワイアンなサーバーを立ててみる",
+      "link": "https://dev.classmethod.jp/articles/honolulu-local-zone-aloha-server/",
+      "summary": "AWS re:Invent 2026の帰りに足止めされたホノルルで、ホノルルLocal Zone(us-west-2-hnl-1a)にCloudFrontとEC2でサーバーを立て、ホテルからのレイテンシーを測りました。特定のインスタンスタイプの容量不足や、ALBのプロビジョニングが終わらなかった話も...",
+      "published": "Sat, 05 Dec 2026 15:45:35 GMT",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "e5e8d49dfcaaab6af19620eb63c2f0e3",
+      "title": "[アップデート] Kiro Crew をチームで共有して利用できる「Shared Kiro Crew」を使ってみた",
+      "link": "https://dev.classmethod.jp/articles/kiro-crew-shredkirocrew/",
+      "summary": "Shared Kiro Crew を実際に使ってみた",
+      "published": "Sat, 05 Dec 2026 15:15:15 GMT",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9a0ed5fbd9f39d52302f409f26e74ff8",
+      "title": "opsmethod #6で「Ops Agent（DevOps Agent）さんログ調査お願いします！」というタイトルで登壇しました",
+      "link": "https://dev.classmethod.jp/articles/opsmethod6-devops-agent-log-investigation/",
+      "summary": "opsmethod #6で「Ops Agent（DevOps Agent）さんログ調査お願いします！」というタイトルで登壇しました。 ナレッジを知っている人しかスムーズに調べることが難しいログ調査を、Ops Agent に頼み、人の調べ方と比べた内容を振り返ります。",
+      "published": "Sat, 05 Dec 2026 10:10:11 GMT",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5ec9abbe4915a39e58fb9fd42dfa8f10",
+      "title": "Apple Logic Pro 13のテーマを変更できるアプリ、“I See Logic Pro”が公開…… Logic Pro 12のような色調に戻すことも可能",
+      "link": "https://icon.jp/archives/28959",
+      "summary": "Apple Logic Pro 13のテーマを変更できるアプリ、“I See Logic Pro”が公開されています。 I See Logic Pro 先月リリースされたLogic Proの最新バージョン、Logic P […]",
+      "published": "Sat, 05 Dec 2026 10:00:00 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "ICON",
+      "category": "music"
+    },
+    {
+      "entry_id": "a18f43cae4211ace2a77c9a8127cde2d",
+      "title": "2026年のLLMを支えるアテンション技術",
+      "link": "https://iwashi.co/2026/12/05/attention",
+      "summary": "この記事は、NTT docomo Business Advent Calendar 2026 6日目の記事です。 本記事のテキストは手で書いていますが、図のみ生成AIで作成しています。 LLMを構成する中核の技術要素にアテンションがあります。2026年も大量のモデルがリリースされており、このAtte...",
+      "published": "Sat, 05 Dec 2026 00:00:00 +0000",
+      "fetched_at": "2026-12-05T18:40:41.761061+00:00",
+      "feed_name": "iwashi.co",
+      "category": "blog"
     }
   ],
-  "updated_at": "2026-12-05T09:59:24.161640+00:00"
+  "updated_at": "2026-12-05T18:40:41.761061+00:00"
 }

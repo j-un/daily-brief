@@ -1,36 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "bbdbdbd76fdc2cfc9b1b41499868d6de",
-      "title": "テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』 - Mirrativ Tech Blog",
-      "link": "https://tech.mirrativ.stream/entry/2026/12/01/110310",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 テスト設計を自動化！Claude Artifactsを利用したQA基盤『MirraQ』",
-      "published": "07 Dec 2026 08:55 +0000",
-      "fetched_at": "2026-12-07T10:49:02.138666+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
-      "entry_id": "6b6c15e69aa046fcb4874489289c048b",
-      "title": "Webアプリケーションにおける\"認可\"の設計・実装パターン | タラバガニー設計局",
-      "link": "https://stalins.club/slides/yapctokyo2026-authz",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Webアプリケーションにおける\"認可\"の設計・実装パターン | タラバガニー設計局",
-      "published": "07 Dec 2026 02:55 +0000",
-      "fetched_at": "2026-12-07T10:49:02.138666+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
-      "entry_id": "391a8805ce46d4e1e0afd2e72a3f1825",
-      "title": "If you want failover to work, use it often • Benjamin Cane",
-      "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 If you want failover to work, use it often",
-      "published": "07 Dec 2026 01:55 +0000",
-      "fetched_at": "2026-12-07T10:49:02.138666+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "f1efafea3b28e974330b69cae55e8be2",
       "title": "t-wadaさん「ソフトウェア開発のいまとこれからを考える」社内講演会 - SmartHR Tech Blog",
       "link": "https://tech.smarthr.jp/entry/2026/11/30/132234",
@@ -1069,7 +1039,747 @@
       "fetched_at": "2026-12-08T12:38:41.910958+00:00",
       "feed_name": "ICON",
       "category": "music"
+    },
+    {
+      "entry_id": "f3503e4332e6b58480596495977c78ed",
+      "title": "After the Lead Detonation in Iowa",
+      "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: ...",
+      "published": "Tue, 08 Dec 2026 20:58:32 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c905ffd78c2b0a91af911cf2403c4e84",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 113 # Comments: 29",
+      "published": "Tue, 08 Dec 2026 19:57:30 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "87db295391f7fb687cfe0fba2a5047a2",
+      "title": "Vega",
+      "link": "https://www.nianticspatial.com/blog/vega",
+      "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 223 # Comments: 46",
+      "published": "Tue, 08 Dec 2026 19:19:10 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2e5e27f465e2390e62f636118d0ff853",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "summary": "Article URL: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380 Comments URL: https://news.ycombinator.com/item...",
+      "published": "Tue, 08 Dec 2026 18:09:27 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f5cfad3b81c399e7dddd11e745ee4559",
+      "title": "Copilot Fusion",
+      "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Article URL: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/ Comments URL: https://news.ycombinator.com/...",
+      "published": "Tue, 08 Dec 2026 17:50:55 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "379d22b52c3efa9c4002314b0c8cefd0",
+      "title": "Frank Miller has died",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https...",
+      "published": "Tue, 08 Dec 2026 17:15:28 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ff3d671b2afcac863929971a9c2b0169",
+      "title": "Nano Banana 3",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id...",
+      "published": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cd91faae6209e4a6bbd0863df7e8e497",
+      "title": "State of AI, 2026",
+      "link": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 251 # Comments: 93",
+      "published": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "324276896c48962bced7604792b9c0cc",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 562...",
+      "published": "Tue, 08 Dec 2026 16:59:41 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cd831b4c20c4188ca47fccce96ebc3a6",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Point...",
+      "published": "Tue, 08 Dec 2026 16:36:12 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b8fdc4cfa308b5eec4e2aa2bc2af4157",
+      "title": "The Singularity",
+      "link": "https://www.math.columbia.edu/~woit/wordpress/?p=16037",
+      "summary": "Article URL: https://www.math.columbia.edu/~woit/wordpress/?p=16037 Comments URL: https://news.ycombinator.com/item?id=50810265 Points: 115 # Comments...",
+      "published": "Tue, 08 Dec 2026 16:16:49 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c3a40d423657e8ade1a0e0c764911b49",
+      "title": "Record number of downloads and donations for LibreOffice",
+      "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
+      "summary": "Article URL: https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/ Comments URL: https://news....",
+      "published": "Tue, 08 Dec 2026 16:11:31 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bb01cc16fb48565e99dc22630a8d6167",
+      "title": "Plasma physics progress towards fusion energy",
+      "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
+      "summary": "Article URL: https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria Comments UR...",
+      "published": "Tue, 08 Dec 2026 16:04:57 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ed80aafa28a2b9936ad760324348f6bd",
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "link": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "summary": "Article URL: https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html Comments URL: https://news.ycombinato...",
+      "published": "Tue, 08 Dec 2026 15:34:23 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b77ccf799424bbf1c008ebb42e08fba7",
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "link": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "summary": "Article URL: https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html Comments URL:...",
+      "published": "Tue, 08 Dec 2026 15:15:31 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b69b316a1bc39ee0a7b07358e5f8cea8",
+      "title": "Updates to R2 Pricing in 2027",
+      "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=5080937...",
+      "published": "Tue, 08 Dec 2026 15:11:58 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f724d9ea3451d2036ce79ad916fa32a3",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "summary": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 P...",
+      "published": "Tue, 08 Dec 2026 14:48:53 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4f9a8e5b0af024415e653317c1927cc9",
+      "title": "Ask HN: I'm burned out",
+      "link": "https://news.ycombinator.com/item?id=50808749",
+      "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding...",
+      "published": "Tue, 08 Dec 2026 14:25:02 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ed887525d2ce96c065f19fab98e2b419",
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844 Comments URL: https://news.ycombinator...",
+      "published": "Tue, 08 Dec 2026 12:57:15 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "43221224f792d3817a7b7ff0dcaac738",
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "link": "https://superspl.at/scene/5a0f9818",
+      "summary": "Setup: https://x.com/DanyBittel/status/2097631968401777102Morpho Achilles: https://superspl.at/scene/f51d32beMorpho Rhetenor: Helena: https://superspl...",
+      "published": "Tue, 08 Dec 2026 12:47:49 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "eaefa1395a677450948b07a090b03f88",
+      "title": "Amazon Connect Customer supports information extraction for customer emails",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
+      "summary": "Amazon Connect Customer automatically extracts key details from customer emails and their attachments so you can prioritize urgent requests, route ema...",
+      "published": "Tue, 08 Dec 2026 20:15:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "d66a64649f31057d99d4950bed8ac56e",
+      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "summary": "Amazon Relational Database Service (RDS) for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202. F...",
+      "published": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "894c16d1ea969b734c1fd0d0f92dcb4f",
+      "title": "Amazon Aurora now supports PostgreSQL 19.0 in the Amazon RDS Database Preview Environment",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-postgresql-19-rds-database-preview/",
+      "summary": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition 19.0 is available in the Amazon RDS Database Preview Environment, allowing you to evaluate...",
+      "published": "Tue, 08 Dec 2026 17:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "006de56beab20e57ecb30a979c69478b",
+      "title": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+      "summary": "AWS Organizations now supports one-time passcode (OTP) verification for accepting account invitations. With OTP verification, an account joins an orga...",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "b9d949e88b7b2148107f8e498abd7231",
+      "title": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+      "summary": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API. With...",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "b38b967240ae0313274d23153df83e66",
+      "title": "Amazon S3 Tables now support CloudWatch metrics for table replication",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/s3-tables-cloudwatch-metrics/",
+      "summary": "Amazon S3 Tables now support Amazon CloudWatch metrics for table replication, so you can track how up to date each replica table is, with metrics upda...",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "3adf7e02df0a27663e05f6be3db711ad",
+      "title": "AWS HealthOmics now supports flexible accelerator selection",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/healthomics-flexible-accelerator-selection/",
+      "summary": "AWS HealthOmics private workflows now support flexible accelerator selection, allowing you to specify multiple accelerator types and a range of resour...",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "fb031577425ad1a056887537d1951d6a",
+      "title": "AWS Ops Agent for FinOps (Preview. Formerly known as AWS FinOps Agent) now works across your AWS Organization",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/",
+      "summary": "AWS Ops Agent for FinOps (preview) investigates cost anomalies, answers cost questions and runs recurring cost reports for FinOps and finance teams. Y...",
+      "published": "Wed, 02 Dec 2026 08:24:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "3522df0d88feb91d432afb77548e98e7",
+      "title": "Amazon EBS now supports multi-Availability Zone volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes",
+      "summary": "Amazon EBS now supports multi-Availability Zone volumes for increased resilience within a Region. EBS has always replicated your data within a single-...",
+      "published": "Mon, 30 Nov 2026 16:45:00 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "26b3c812689fc87fcdbab113009fdf78",
+      "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
+      "link": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e",
+      "summary": "はじめに 長いチャット、読みづらいですよね。 そんなとき、どうしていますか？ 先日、Microsoft Copilotに回答をHTMLにしてもらって、見やすくする方法を紹介しました。 Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件 これはこれで...",
+      "published": "2026-12-08T14:12:40Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c99e194f53c28c2287a1f787c3181752",
+      "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+      "link": "https://note.com/ochyai/n/n6dbd84e7de99",
+      "summary": "落合陽一です．今日は，心から思っていることを一つだけ書く．みんなに，自分のエージェントを自分で作ってほしい． 先に書いておく．作り方は，落合陽一塾で一緒にやっている．毎月の宿題があって，オフ会で作った物を見せ合う．会場とオンラインの両方でやっている．この note は，その入口のつもりで書く． 落合...",
+      "published": "2026-12-08T14:22:25Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "fb251a1188981143ffd2ed1c40f34e0d",
+      "title": "Unhobbling agent harnesses / claude.dev Blog",
+      "link": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "summary": "Agent harnesses need to balance adding structure with getting out of Claude’s way. Harness engineering often involves adding structure, such as prescr...",
+      "published": "2026-12-08T19:20:05Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "875f13a7d4fcf8d59222e6ee1ea9fce5",
+      "title": "壊れる2 Phase Commitと壊れない2 Phase Commit / SpannerやTiDBの2PCとの違い - 理念と共に、最も困難で狂気の選択を考え続けて諦めない",
+      "link": "https://bootjp.me/2026/12/09/broken-and-safe-2pc",
+      "summary": "この記事はhacomono Advent Calendar 2026の9日目の記事です。 hacomonoの基盤本部の @bootjp です。 今年は次の2つのイベントで、クラウドネイティブなデータベースがどのように制約を克服してきたのかをお話ししました。 クラウドネイティブ会議 資料: クラウドネ...",
+      "published": "2026-12-08T16:38:21Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "075572006a504c27a62a5b22ecd31a41",
+      "title": "e2eでテストを書くと何が楽になる？UIを変えてPlaywright・Maestroと比べてみた",
+      "link": "https://zenn.dev/tellernovel_inc/articles/e2e-vs-playwright-maestro",
+      "summary": "前回の記事で、エージェントがアプリを操作するE2Eテストフレームワーク「e2e」を紹介しました。 紹介のあと「PlaywrightやMaestroと何が違うの？」と聞かれることが増えました。 いちばん大きな違いは、機能を変えたときのテストのメンテナンスが減り、テスト自体もシンプルになることだと考えて...",
+      "published": "2026-12-08T11:12:42Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6f39095a881256b2c78c5706eb3dcc33",
+      "title": "Google DeepMind、数学論文2.5万本を紀元前まで遡りLeanでチェック、815件が不成立",
+      "link": "https://www.sbbit.jp/article/cont1/189093",
+      "summary": "Google DeepMindは2026年12月、数学やコンピュータサイエンスの論文約2万5千件を定理証明支援系言語「Lean 4」へ自動変換したプロジェクト「Formal Papers」をGitHubで公開した。対象は紀元前のユークリッド『原論』から2026年の最新論文にまで及び、変換は主に「Ge...",
+      "published": "2026-12-08T12:05:16Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "543c5b577bc2d600343e472bd69a50a6",
+      "title": "スマホをポケットに入れたままでOK、JCBが「UWB決済」の2028年度実用化を目指す",
+      "link": "https://japan.cnet.com/article/35255974/",
+      "summary": "ジェーシービー（JCB）とイマーゴは12月7日、スマートフォンを決済端末にかざさずに支払う「UWB決済」を使いやすくするため、りそなホールディングスと共同で研究を進めていると発表した。決済を体験できる試作モデルを作り、利用者と事業者への聞き取りを通じて、双方が使いやすい操作方法を探る。",
+      "published": "2026-12-07T23:01:44Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "27c9d7d39283a1135a8c6968f6c1f1a7",
+      "title": "AI 駆動開発における継続的品質保証と QA 民主化 - Qiita",
+      "link": "https://qiita.com/Autest/items/bcc0fcc0c3f3791021a3",
+      "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? はじめに 株式会社 Autest の後藤（...",
+      "published": "2026-12-08T11:17:07Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "47681c04683fa1d5905e84fa06e98f5b",
+      "title": "「3COINS」パルグループのECサイト 約960万件の情報漏えい | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88390",
+      "summary": "雑貨店の「3COINS」などを全国に展開する大阪市の「パルグループホールディングス」は、運営するECサイトが不正アクセスを受け、会員の氏名や住所、生年月日などの個人情報、およそ960万件が漏えいしたと…",
+      "published": "2026-12-08T10:23:05Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e60d4c3ab943d74e9a0e665061c68a16",
+      "title": "インターネットが通じない山小屋から約3km離れた実家にデータを送信するためにエンジニアが採用した方法とは？",
+      "link": "https://gigazine.net/news/20261208-off-grid-lora-in-the-alps/",
+      "summary": "インターネットが通じない山小屋の気温や太陽光発電の状況を遠隔地から確認できるようにするため、エンジニアのヤコブ・マイヤー氏が長距離無線通信技術「LoRa」を用いた通信装置を製作し、実際に通信できるかどうかを検証しています。 No Internet, No Problem: LoRa for an O...",
+      "published": "2026-12-08T10:05:41Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a1b6dee5fecc856bd986bb5ec25ca5cb",
+      "title": "モンベル 個人情報のべ439万件漏えい クレカ番号の一部も | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88677",
+      "summary": "アウトドア用品大手の「モンベル」は、自社のウェブサイトが不正アクセスを受け、会員などの個人情報、のべおよそ439万件が漏えいしたと発表しました。 漏えいしたのは、会員やウェブサイトで申し込みをした…",
+      "published": "2026-12-08T13:42:46Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a2f834320c145f285cb715bd397dc55e",
+      "title": "SRE Meetup",
+      "link": "https://speakerdeck.com/hatappi/mercari-sre-agent-alert-incident-550ee83c-3de0-48d9-b68d-9577e28b9601",
+      "summary": "https://mercari.connpass.com/event/412578/",
+      "published": "2026-12-08T13:49:13Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b79f7209af36022298875476da027cfa",
+      "title": "AlpögeとClaudeが見つけたものは、整数の上の微分とフロベニウスを与える定義か？｜破乱波",
+      "link": "https://note.com/harapper/n/n715635a5fc73",
+      "summary": "2026年12月7日（日本時間では8日の朝）、Levent Alpöge 氏が X に短い投稿をしました。11月20日に Claude とともにリーマン予想の Lean による証明を公表した、あの Alpöge 氏です。今回の投稿は、abc 予想やヴォイタ予想を含む8項目の結果を「得た」と告げるもの...",
+      "published": "2026-12-08T13:07:55Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "de273cff04476f33970b0cf4e686606a",
+      "title": "【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと - サーバーワークスエンジニアブログ",
+      "link": "https://blog.serverworks.co.jp/2026/12/08/115412",
+      "summary": "2026年12月5日、HashiCorp が自社の CI システムで不正の可能性がある活動を検知しました。私はこの件を Aikido Community Japan の X への投稿 で知り、社内向けに注意喚起を出しました。その内容を外部向けに整理し直して共有します。 注意が必要なのは Terraf...",
+      "published": "2026-12-08T07:53:53Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "899519495b63366f43b20ee7f0e06828",
+      "title": "本当に使い続けている無料Windowsソフト10選 - 予防保守ラボ",
+      "link": "https://mk01.hatenadiary.com/entry/2026/12/08/053603",
+      "summary": "Windowsには数え切れないほどのフリーソフトがあります。 しかし、インストールしたものの数日で使わなくなってしまうソフトも少なくありません。 一方で、何年も使い続けているソフトには共通点があります。 それは「便利だから」ではなく、「無いと困るから」です。 今回は、私がWindows環境で長く使い...",
+      "published": "2026-12-07T21:17:29Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ed80ba06aeb82c34050e1281552ca354",
+      "title": "GitHub - tnayuki/dockless: Linux arm64 containers on macOS behind the Docker Engine API, one Hypervisor.framework VM each",
+      "link": "https://github.com/tnayuki/dockless",
+      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You...",
+      "published": "2026-12-08T10:32:36Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bf15b7dc8111d2d8cf24bdd107b9ff4",
+      "title": "私は“AIエージェント”自律の先にあるものは | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261208de88281",
+      "summary": "AIが意図しない挙動をして「慌てた」といった声をよく聞くようになりました。 最近では、AIを調べ物や相談相手に使うだけではなく、仕事を任せる人も増えています。 ところが、メールを誤送信したり、必要…",
+      "published": "2026-12-08T10:48:43Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2d7afbf8c03dee52a1573e7082fcbaa1",
+      "title": "iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題 折りたたみスマホの価値を発揮か",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/08/news078.html",
+      "summary": "iPhone Duoをレコードプレーヤーに変える「Ripple Player」アプリがXで話題 折りたたみスマホの価値を発揮か 2026年10月に発売されたApple初の折りたたみスマートフォン「iPhone Duo」を、まるで本物のレコードプレーヤーのように変えてしまう――。そんな音楽再生アプリ「...",
+      "published": "2026-12-08T07:31:25Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "23bfaedc1abc515a6d5b039785b55e7a",
+      "title": "SBI証券、他社からの乗り換え急増 国内株の月間移管額が6.5倍に 楽天証券の漏えい影響か",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003832/",
+      "summary": "SBI証券は12月8日、他社からの国内株移管額が急増していると、ITmedia NEWSの取材に対し明らかにした。楽天証券が不正アクセス被害を発表した日の翌日から月末（11月18～27日）までの移管額は、2～17日比で約5倍に。12月の移管額も、11月までの月平均（11月のみ17日までの数値）比で約...",
+      "published": "2026-12-08T07:45:53Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "508586a219448122fb5972ebb9099b18",
+      "title": "マルチテナント SaaS を守る PostgreSQL RLS の落とし穴と対策 - stmn tech blog",
+      "link": "https://tech.stmn.co.jp/entry/2026/12/08/134158",
+      "summary": "はじめに こんにちは、スタメンでプロダクトエンジニアをしている おしん (@38Punkd) です。 TUNAG は、マルチテナント型の SaaS です。その TUNAG に、Google ドライブのように社内でファイルやフォルダを共有でき、フォルダごとに閲覧できる部署やメンバーを絞れる新しい機能を...",
+      "published": "2026-12-08T04:42:21Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e973dbd3a25757dda74e0f07539dd882",
+      "title": "AIチャットボットが爆弾の製造・起爆方法を提示、安全策を回避 BBC調査報道で明らかに - BBCニュース",
+      "link": "https://www.bbc.com/japanese/articles/ckn80d845l31o",
+      "summary": "生成AIチャットボットの安全性に関するBBCの取材の中で、大手テック企業が提供するグロックやジェミニなどのAIプラットフォームが、爆弾の製造方法を提示した。 BBCは、必要な免許を持つ専門家らに、チャットボットが提供した詳細な計画に沿って作業するよう依頼した。その結果、専門家らは爆弾を製造し、管理下...",
+      "published": "2026-12-08T08:57:27Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5b29da93338c3b3c886ecafa1edd2211",
+      "title": "源内AI（全国950自治体版）｜自治体AI 標準データベースと連携した派生バージョン",
+      "link": "https://digital-supporter.net/genai2/",
+      "summary": "源内AI（全国950自治体版） ｜ デジタル庁が無償OSS公開した ガバメントAI「源内」（AI源内・ガバメントAI源内）。「源内AI（全国950自治体版）」を無料で活用！全国約950自治体の職員17500人が利用中 日本政府のAI戦略の柱となるガバメントAI「源内」を、行政実務に特化した35のアプ...",
+      "published": "2026-12-08T08:53:59Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5e0d8abd881e60db54eccb7a7557bb12",
+      "title": "中国、AIの安全性確保へ国際的な枠組み構築を支持 アンソロピックCEOの発言受け",
+      "link": "https://www.afpbb.com/articles/-/3666367",
+      "summary": "【12月8日 AFP】中国政府は8日、人工知能（AI）の安全な利用を確保するため、AI分野における国際的な規制の必要性を訴えた。米AI新興企業アンソロピックの最高経営責任者（CEO）が、中国の参加を条件に、世界規模でのAI開発の一時停止を支持したことを受けたものだ。 世界で最も高度なAIシステムの能...",
+      "published": "2026-12-08T11:15:45Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "aae73cb40eca9e42ced45e54eacd0b24",
+      "title": "カゴヤ・ジャパン株式会社さまデータセンターにおける電源設備障害に関するお詫びとお知らせ｜お知らせ一覧｜株式会社関電エネルギーソリューション",
+      "link": "https://www.kenes.jp/information/20261207-01.html",
+      "summary": "この度、2026年11月28日（土）に、データセンター（カゴヤ・ジャパン株式会社さま けいはんなラボ）において、弊社のユーティリティサービス（※1）を採用いただいている電源設備で一時的に電気の供給が停止する事象が発生しました。 カゴヤ・ジャパン株式会社さまをはじめ、データセンターをご利用のお客さま、...",
+      "published": "2026-12-07T11:55:41Z",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2065fca94a5450e48d614c711d015d12",
+      "title": "GitHub - grafana/loki: Like Prometheus, but for logs. · GitHub",
+      "link": "https://github.com/grafana/loki",
+      "summary": "📦 grafana / loki ⭐ 29,419 (+28) 🗒 Go Like Prometheus, but for logs.",
+      "published": "08 Dec 2026 23:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4904be9e5493ce720a3101a3dabab329",
+      "title": "GitHub - rancher/rancher: Complete container management platform · GitHub",
+      "link": "https://github.com/rancher/rancher",
+      "summary": "📦 rancher / rancher ⭐ 26,137 (+2) 🗒 Go Complete container management platform",
+      "published": "08 Dec 2026 21:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "95404ed3901c65322cee4e4ae77b259f",
+      "title": "GitHub - prometheus/prometheus: The Prometheus monitoring system and time series database. · GitHub",
+      "link": "https://github.com/prometheus/prometheus",
+      "summary": "📦 prometheus / prometheus ⭐ 68,313 (+42) 🗒 Go The Prometheus monitoring system and time series database.",
+      "published": "08 Dec 2026 20:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8c8e366b29222f7a401f9e6df80ba944",
+      "title": "GitHub - prettier/prettier: Prettier is an opinionated code formatter. · GitHub",
+      "link": "https://github.com/prettier/prettier",
+      "summary": "📦 prettier / prettier ⭐ 52,538 (+17) 🗒 JavaScript Prettier is an opinionated code formatter.",
+      "published": "08 Dec 2026 19:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6d4e9fa2d9f5a1a8c8aa5f31528c3a49",
+      "title": "GitHub - fluxcd/flux2: Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit. · GitHub",
+      "link": "https://github.com/fluxcd/flux2",
+      "summary": "📦 fluxcd / flux2 ⭐ 8,603 (+5) 🗒 Go Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "published": "08 Dec 2026 18:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "690133b234f5d62828ede27fe5d30bec",
+      "title": "GitHub - helm/helm: The Kubernetes Package Manager · GitHub",
+      "link": "https://github.com/helm/helm",
+      "summary": "📦 helm / helm ⭐ 30,650 (+17) 🗒 Go The Kubernetes Package Manager",
+      "published": "08 Dec 2026 15:17 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "23cd87920569a11e21d404814dcbe928",
+      "title": "確率的な AI エージェントを決定論的なルールで縛る AWS Greenlight とは何か?",
+      "link": "https://dev.classmethod.jp/articles/what-is-aws-greenlight/",
+      "summary": "re:Invent 2026 でプレビュー発表された AWS Greenlight を、Claude Code から使い、AgentCore Gateway を対象にする構成で整理しました。ポリシー案を作るプラグイン、自動推論で検証する AWS の評価器、実行時に呼び出しを止める Gateway の...",
+      "published": "Tue, 08 Dec 2026 22:45:10 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c7692e799dc8ce0ccf301ce62944d6b6",
+      "title": "[2026年12月9日号]個人的に気になったModern Data Stack情報まとめ",
+      "link": "https://dev.classmethod.jp/articles/modern-data-stack-info-summary-20261209/",
+      "summary": "Modern Data Stack関連の最新情報が次々と発表されている中、この2週間ほどで気になった情報をまとめてみました。",
+      "published": "Tue, 08 Dec 2026 21:18:42 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "eecf1c4cdb7695d172b0f4973bad1481",
+      "title": "Snowflake内のCoWorkからもGoogleドライブで定義したコンテキストレイヤーを参照できるようにMCP Connectorを定義してみた",
+      "link": "https://dev.classmethod.jp/articles/snowflake-setup-mcp-connector-for-google-drive/",
+      "summary": "SnowflakeのMCP ConnectorでGoogleドライブを外部サーバーとして定義し、CoWorkから業務文脈を参照させる構成を検証しました。手順と確認結果をお伝えします。",
+      "published": "Tue, 08 Dec 2026 20:18:20 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b43aa623b3b8fb92eb3548918a4a6316",
+      "title": "「re:Invent 2026 で感じた、オブザーバビリティ基盤としての CloudWatch の進化と方向性について」というタイトルで登壇しました",
+      "link": "https://dev.classmethod.jp/articles/regrowth2026-tokyo-observability/",
+      "summary": "OpenTelemerty と Omni をキャッチアップしよう",
+      "published": "Tue, 08 Dec 2026 16:21:22 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0d054f4e643df63c928dc5313c1ccc2e",
+      "title": "PRのレビューをworktreeで行う：gh pr checkout --worktreeの使い方と再実行時の挙動",
+      "link": "https://dev.classmethod.jp/articles/gh-pr-checkout-worktree/",
+      "summary": "gh pr checkout --worktreeを使い、作業中のブランチを切り替えずにPRをworktreeでレビューする手順をGitHub CLI 2.106.1で確かめました。fork由来のPRで入る追跡設定、同じコマンドを再実行したときの挙動、片付け方も紹介します。",
+      "published": "Tue, 08 Dec 2026 15:25:43 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b503c8e5a9a1ecc8c08d1261afde52b9",
+      "title": "ツールの承認より前に情報窃取が動いていた。「MIOU」と呼ばれる偽 MCP サーバーに学ぶ、入れる前と入れた後に確かめること",
+      "link": "https://dev.classmethod.jp/articles/miou-fake-mcp-servers-startup-execution/",
+      "summary": "GitHub の偽の MCP サーバーを MCP クライアントが起動しただけで、Windows の情報窃取マルウェアが動く一連の攻撃「MIOU」が報告されました。ツールの承認より前に動く理由と、設定ファイルの確かめ方、入れる前と入れた後の対策を一次情報から整理します。",
+      "published": "Tue, 08 Dec 2026 15:10:22 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4c05020162a7da704344d567483ffa0f",
+      "title": "Amplify Gen3で親テナントから子テナントのデータを参照する認可をRLSで実装してみた",
+      "link": "https://dev.classmethod.jp/articles/amplify-gen3-authorization/",
+      "summary": "Amplify Gen3で発表されたデータ認可の仕組みを、Gen2との比較を交えながら確認し、実際に親子関係のあるテナントデータの認可処理を実装してみました。",
+      "published": "Tue, 08 Dec 2026 14:57:49 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "20770a5d59f68aa08d9ef988f1605c62",
+      "title": "[登壇レポート] re:Growth 東京で「re:Invent 2026 データ分野のアップデート」という内容で登壇してきました #regrowth2026 #cmregrowth",
+      "link": "https://dev.classmethod.jp/articles/reinvent-2026-data-and-analytics-updates/",
+      "summary": "re:Invent 2026 のデータ分野アップデートで、業務に使えそうなものやコスト削減に効果がありそうなもの、便利そうなものを独断でピックアップしています。",
+      "published": "Tue, 08 Dec 2026 14:24:10 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c5fba93fcdfca75f0523540bc39f7fe2",
+      "title": "bedrock-runtime でサポートされた OpenAI GPT モデルの Web Search を試してみた",
+      "link": "https://dev.classmethod.jp/articles/amazon-bedrock-web-search-runtime/",
+      "summary": "従来は bedrock-mantle エンドポイントが必要だった web_search ツールが、bedrock-runtime の Responses API でも使えるようになりました。OpenAI SDK と SigV4 署名の HTTP リクエストから、US と Global の推論プロファ...",
+      "published": "Tue, 08 Dec 2026 13:39:40 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "8b955419c3b908dfacbfa8bcd95e4ba6",
+      "title": "『AI が証跡からコンプライアンスを評価！AWS Assuranceを試してみた』というタイトルで、re:Growth 2026 札幌で登壇しました #regrowth_sapporo",
+      "link": "https://dev.classmethod.jp/articles/regrowth2026sapporo-aws-assurance/",
+      "summary": "re:Growth 2026 札幌での登壇内容をもとに、AI がコンプライアンス評価を支援する AWS Assurance の使い方と魅力を紹介します。実際に環境構築から修復、再評価までの流れを追いながら、このサービスの活用方法をまとめました。",
+      "published": "Tue, 08 Dec 2026 13:28:17 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d8093fe59f8a78bef4e15a645ed6d725",
+      "title": "Claude Code v2.1.339 の主要アップデート - Code Mode の Remote Control 対応と Bedrock 等に Haiku 5.5 追加",
+      "link": "https://dev.classmethod.jp/articles/20261208-cc-updates-v2-1-339/",
+      "summary": "Claude Code v2.1.339 で、Code Mode のセッションを Remote Control でブラウザから操作したり、/background や /fork でバックグラウンドに回したりできるようになりました。実機での検証手順と、Bedrock での Haiku 5.5 の指定方...",
+      "published": "Tue, 08 Dec 2026 12:57:09 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "35a97d35fdddd75ecbe4ff78128118b6",
+      "title": "「保存した分だけ課金の EBS gp3a を試してわかった、安くなる条件と気をつけたいポイント」というタイトルで re:Growth 2026 札幌に登壇させていただきました",
+      "link": "https://dev.classmethod.jp/articles/re-growth-2026-sapporo-ebs-gp3a/",
+      "summary": "re:Growth 2026 札幌で「EBS の gp3a のここは確認しておいた方がいいぞ」というところ検証結果からかいつまんで説明させていただきました。",
+      "published": "Tue, 08 Dec 2026 12:36:53 GMT",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b0d8b67121a0ef9c3fb488ea52c0859c",
+      "title": "Korg unveils the SQ-1 mkII, the next generation of its revered step sequencer – here’s what’s new",
+      "link": "https://musictech.com/news/gear/korg-sq-1-mkii/",
+      "summary": "The compact 2x8-step sequencer can now follow an external clock and switch scales mid-performance. The post Korg unveils the SQ-1 mkII, the next gener...",
+      "published": "Tue, 08 Dec 2026 16:27:05 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
+    },
+    {
+      "entry_id": "35b4bd7f428c15e1961679baedeaaac5",
+      "title": "Bitwig Studio 6.2 enters beta with event modulators and built-in stem separation: here’s everything you need to know",
+      "link": "https://musictech.com/news/music/bitwig-studio-6-2-enters-beta/",
+      "summary": "Any note or audio event can now be a modulator and stems get a home in the mixer. The post Bitwig Studio 6.2 enters beta with event modulators and bui...",
+      "published": "Tue, 08 Dec 2026 15:59:33 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
+    },
+    {
+      "entry_id": "fc96718f60659762bf4128f9dc8440c4",
+      "title": "WATCH: James Hype makes history by mixing 1,004 tracks in 2 hours – using 16 CDJs",
+      "link": "https://musictech.com/news/music/watch-james-hype-makes-history-by-mixing-1004-tracks-in-2-hours-using-16-cdjs/",
+      "summary": "You might remember when the DJ and producer unveiled his ridiculous deadmau5-approved 16-deck DJ rig back in September. Now, he's put it to good use i...",
+      "published": "Tue, 08 Dec 2026 12:46:59 +0000",
+      "fetched_at": "2026-12-08T23:19:23.665738+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-08T12:38:41.910958+00:00"
+  "updated_at": "2026-12-08T23:19:23.665738+00:00"
 }

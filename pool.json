@@ -59,7 +59,237 @@
       "fetched_at": "2026-12-07T23:18:49.443650+00:00",
       "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
       "category": "main"
+    },
+    {
+      "entry_id": "3976b56d309c57fd50b6d28036d62fb7",
+      "title": "1年かけてAWSのコストを50%分削減した話 - YOUTRUST Tech Blog",
+      "link": "https://tech.youtrust.co.jp/entry/aws_cost_cut",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 1年かけてAWSのコストを50%分削減した話",
+      "published": "07 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bd67f3880f9893e6edb93b30d0dcf0e3",
+      "title": "開発チームと一緒に信頼性を支えるために、SREが「信頼貯金」を続ける話 - Timee Product Team Blog",
+      "link": "https://tech.timee.co.jp/entry/2026/11/30/163717",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 開発チームと一緒に信頼性を支えるために、SREが「信頼貯金」を続ける話",
+      "published": "07 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d3007e0e4ca64a4689f90e60b00c8e4f",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "summary": "Article URL: https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/ Comments URL: https:...",
+      "published": "Mon, 07 Dec 2026 21:20:41 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "62e0d6a34c48cd1ce5621c8d928f2f8e",
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "link": "https://news.ycombinator.com/item?id=50796504",
+      "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opin...",
+      "published": "Mon, 07 Dec 2026 15:39:06 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "54d14288f7e89ea6c0b9da1b9479197e",
+      "title": "AWS KMS の ML-KEM キーによる RSA 暗号の置き換え",
+      "link": "https://aws.amazon.com/jp/blogs/news/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+      "summary": "本記事では、harvest now, decrypt later の脅威に備え、AWS Key Management Service (AWS KMS) の ML-KEM キーで共有シークレットを確立し、耐量子性を持つ PQ-HPKE で RSA 暗号を置き換える方法を紹介します。AWS CLI で...",
+      "published": "Tue, 08 Dec 2026 00:06:07 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "48e13a71ad4df586522817034325824b",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (New Zealand) region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-new-zealand/",
+      "summary": "Amazon EC2 High Memory U7in-16TB instances (u7in-16tb.224xlarge) are now available in the AWS Asia Pacific (New Zealand) region. U7i instances are par...",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "a5fe2b01fa765e0e93c99ea3e5839bda",
+      "title": "AWS Agent Registry now includes fleet view for centralized agent governance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+      "summary": "AWS Agent Registry now includes new capabilities for fleet view, which gives platform administrators one view of every agent running across their AWS ...",
+      "published": "Tue, 01 Dec 2026 16:00:00 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "d94b71abd3c7fe1dd24662d98ac4fd20",
+      "title": "AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/",
+      "summary": "AWS Elastic Disaster Recovery (AWS DRS) now supports Amazon EBS multi-AZ volumes, which synchronously replicate every write across two Availability Zo...",
+      "published": "Mon, 30 Nov 2026 14:00:00 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "c61aa7a3f3ebfa2b3e5338a84db2342e",
+      "title": "Amazon Connect Customer helps agents resolve cases faster with AI-powered case assistance",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-connect-ai-case-assistance/",
+      "summary": "Amazon Connect Customer launches AI-powered case assistance that helps agents resolve cases faster, with less time spent piecing together case history...",
+      "published": "Sun, 29 Nov 2026 17:00:00 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "9ab7a20fff18033cdebcfcb2ede4691c",
+      "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
+      "summary": "1年前の12月に公開したヒット記事を振り返る： ITmedia ビジネスオンラインが2025年12月に公開した記事で、反響が大きかった記事を編集部が厳選して再掲する。初出は2025年12月3日、文中の記述は掲載当時のまま。 「私たちの組織にとってのKPIは『睡眠時間』だった」――。 こう話すのは、台...",
+      "published": "2026-12-07T22:12:00Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b5cf2377a87b1dada684659b420a8933",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "link": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "summary": "はじめに データアナリティクスラボ株式会社 データソリューション事業部の赤川です。 LLMのオープンウェイトモデルは、この1年で次々に新しくなり、公開のたびに性能の向上が伝えられてきました。しかし、高性能な計算機を前提とした大きなモデルも多いため、手元のPCで動く大きさに量子化したときに、何がどれだ...",
+      "published": "2026-12-07T05:45:45Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7dc6d0103b9c0bc35afb1d28261db931",
+      "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
+      "link": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+      "summary": "出張の後、宿泊費を精算しようとしたら、手引きと改定通知に違う上限が書かれていました。改定日の前後に連泊していたら、どの金額を使えば良いでしょうか。 こうした質問をAIに答えてもらう方法として、質問のたびに原資料を検索するRAGと、資料が届くたびに内容を整理しておくLLM Wikiを比べました。題材は...",
+      "published": "2026-12-07T14:57:56Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7c45146b4928ef75ec2f8cc99fa92946",
+      "title": "AIが作るUIの「AI臭さ」を回避する方法",
+      "link": "https://gigazine.net/news/20261208-llm-ui-smells/",
+      "summary": "大規模言語モデル(LLM)に代表されるAIが生成するユーザーインターフェース(UI)にはしばしば「不必要で過剰な装飾」や「文脈にそぐわない構造」といった不自然な要素が見られることがあり、AIの介在を嗅ぎつけられてしまうことから「臭い」にたとえられることがあります。ビーレフェルト大学の研究グループBI...",
+      "published": "2026-12-07T21:08:38Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "983ddaad0ac5ee4f5f54ac44388e6003",
+      "title": "それと貴様はひとつC#/.NET に対して大きな誤解をしている - Qiita",
+      "link": "https://qiita.com/ymd65536/items/fe6633f3eb9912b5fdb0",
+      "summary": "記事のポイント File-based appsを利用するとプロジェクトファイルを作成せずにC#のプログラムを実行できる 標準入力からC#のソースコードを渡して実行できる 標準入力からNuGetパッケージの利用やASP.NET Coreの起動もできる C#のソースコードを動的に生成し、パイプラインを通...",
+      "published": "2026-12-07T01:14:37Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "00a4cfef06f7c5e513133c50716fb988",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "link": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "summary": "導入 ナウキャストCTOの隅田です。 先日、ハーネスエンジニアリングについて記事を書きました。 ありがたいことに、たくさんの反響をいただきました。発信に力を入れる理由がしっかり出来そうです！ ところで、記事への様々な反応を見て、プロンプトだけではハーネスにはならないのでは？というコメントをいくつかも...",
+      "published": "2026-12-07T15:04:21Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9df964762a49b2323700844c77711ff1",
+      "title": "AIプロトタイプの「つくり込みの罠」 〜現場には引き算をしにいく！〜 - エムスリーテックブログ",
+      "link": "https://www.m3tech.blog/entry/2026/12/07/132744",
+      "summary": "こんにちは。エムスリー、プロダクトデザイナーの大月です。 AIを使うようになって、プロトタイプはいくらでも作れるようになりました。 そして、AIで作ったプロトは、どうしてもつくり込みすぎてしまいます。 だから最近の私は、現場（医療機関）に「引き算」をしに行くつもりで足を運んでいます。 この記事では、...",
+      "published": "2026-12-07T09:10:32Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e62c115e12df0900a90ab7dce5a16d56",
+      "title": "「Adobe Express Photos」が勝手にインストールされて困るという報告が多数／その理由と消し方、ブロック方法【やじうまの杜】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2162524.html",
+      "summary": "",
+      "published": "2026-12-07T23:10:19Z",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bff85487096658436a1186b298fda70",
+      "title": "GitHub - andrewyng/openworker · GitHub",
+      "link": "https://github.com/andrewyng/openworker",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 andrewyng / openworker ⭐ 20,184 (+291) 🗒 Python",
+      "published": "04 Dec 2026 14:17 +0000",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f54eaaa2f50c8b0a2c22056bdcdc32ac",
+      "title": "Snowflake Cortex Agentsから動的フィルタでCortex Searchサービスのドキュメントをフィルタリングして使用できるか確認した",
+      "link": "https://dev.classmethod.jp/articles/snowflake-cortex-agents-dynamic-filtering-cortex-search-service-documents/",
+      "summary": "Snowflake Cortex AgentsでCortex Searchサービスをツール登録した際の動的フィルタ動作を試してみたので、その結果をご紹介します。できるだけ厳密にフィルタを適用したい場合のために、フィルタ条件が明確なケースと曖昧なケースでの挙動の違いを確認しました。",
+      "published": "Tue, 08 Dec 2026 00:53:50 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "345f44be72659252651fb73ce58d4438",
+      "title": "Amazon RDS for PostgreSQL の排他制約で予約の重なりを防ぎ、空の範囲と同時の予約で返るエラーを確認してみた",
+      "link": "https://dev.classmethod.jp/articles/rds-postgresql-exclusion-constraint-concurrent-reservations/",
+      "summary": "PostgreSQLの排他制約を使って、予約システムの時間重複を防ぐ方法を試してみました。RDS for PostgreSQLで実際に検証し、時間の境目の扱いや同時予約でのエラーコード、空の範囲への対応など、実装時の注意点をまとめています。",
+      "published": "Tue, 08 Dec 2026 00:30:10 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "34c115a4f1a866759f2db7f33c984300",
+      "title": "AWS Greenlightとは？AIエージェントの行動を自動推論で縛る新サービスをワークショップで試してみた #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/re2026-aim3314/",
+      "summary": "re:Invent 2026のワークショップAIM3314に参加し、AWS GreenlightとAutomated Reasoning checksで、AIエージェントの判断とアクションを2層で縛る構成を体験しました。何をどこまで止められるのか、限界も含めてまとめます。",
+      "published": "Tue, 08 Dec 2026 00:22:22 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "30252cf3e3e01b927730f49e1441e6c5",
+      "title": "【レポート】 AWS Ops Agent の Constellations とコード変更リスク分析をハンズオンで試す「Coordinate Incidents and Review Code Changes with AWS Ops Agent」に参加しました！#AWSreInvent #COP355",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-cop355/",
+      "summary": "AWS re:Invent 2026のビルダーズセッションで、AWS Ops Agentの2つの新機能「Agent Space Constellations」と「Code Change Risk Analysis」を実際に試してみました。チーム横断のインシデント対応とデプロイ前のリスク分析について、...",
+      "published": "Mon, 07 Dec 2026 23:49:08 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "deb9f31316f2ca52e44e0a01af5a6980",
+      "title": "【レポート】 AWS Ops Agent でアプリの 500 エラーからネットワーク変更まで原因をたどる「Diagnose Workloads with AWS Ops Agent」のコードトークに参加しました！#AWSreInvent #COP354",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-cop354/",
+      "summary": "AWS re:Invent 2026で発表されたAWS Ops Agentの最新機能を学べるCode Talkに参加してきました！複数チームにまたがる障害調査をConstellationsで自動化し、ネットワークスペシャリストと緩和計画で迅速な復旧を実現する流れを見ていきます。",
+      "published": "Mon, 07 Dec 2026 23:48:24 GMT",
+      "fetched_at": "2026-12-08T01:01:03.803509+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-07T23:18:49.443650+00:00"
+  "updated_at": "2026-12-08T01:01:03.803509+00:00"
 }

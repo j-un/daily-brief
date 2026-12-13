@@ -759,7 +759,927 @@
       "fetched_at": "2026-12-13T09:22:15.912567+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "49505a72a298e09e66121e4799adf4e9",
+      "title": "Objective-See: BlockBlock",
+      "link": "https://objective-see.org/products/blockblock.html",
+      "summary": "プロセスの起動を検知してユーザーがその起動の可否を判断できるmacOS向けアプリ。1ヶ月ほど使ってるんだけど不審なソフトウェアを動作させようとするマルウェアの対策として良さそう。brew install --cask blockblock",
+      "published": "13 Dec 2026 15:57 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5ae73fad6ba40db78acca8dc9148f4f5",
+      "title": "AWS はエージェント時代の分析に向けて DuckDB を全面採用 | Amazon Web Services ブログ",
+      "link": "https://aws.amazon.com/jp/blogs/news/amazon-athena-duckdb-faster-analytics-queries/",
+      "summary": "日本語公式ブログ記事きてた。AWSのみならず他のクラウドなどでもDuckDBが広がってほしい。",
+      "published": "13 Dec 2026 15:50 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "915854e24705ea2d3f647b083af4d6f7",
+      "title": "GitHub - Xoshbin/asyar: The power of Raycast. The speed of Alfred. Privacy by design. · GitHub",
+      "link": "https://github.com/Xoshbin/asyar",
+      "summary": "Raycast代替のオープンソースなランチャー。Rust+Tauri実装で高速かつ軽量を謳う。macOSだけでなくWindowsやLinuxにも対応。",
+      "published": "13 Dec 2026 15:44 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a4009df64c7848e8fb706cbddf68ae0e",
+      "title": "GitHub - nilbuild/tinyhand: A tiny hand on a stick that points at things on your Mac screen. · GitHub",
+      "link": "https://github.com/nilbuild/tinyhand",
+      "summary": "マウスカーソルが差し棒になるオープンソースなmacOSアプリ。指し棒のときはマーカー動作になる。シンプルなんだがちょっと楽しい。プレゼン時などに映えそう。",
+      "published": "13 Dec 2026 15:41 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e06c541814d276bb4c140c8a0727718d",
+      "title": "GitHub - igor-alexandrov/tabletist: A fast, native database client for PostgreSQL, MySQL and SQLite. Written in Rust with egui; runs on Linux, macOS and Windows. · GitHub",
+      "link": "https://github.com/igor-alexandrov/tabletist",
+      "summary": "様々なDBや表形式ファイルに対応したGUIクライアント。PostgreSQL, MySQL, SQLite, BigQuery, Redis, CSV, Parquet, Excelなどに対応。内部でDuckDBを使用している模様。Linux, macOS, Windowsに対応。Rust実装",
+      "published": "13 Dec 2026 15:39 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ce692758b7e0b411b635ecdc3849111b",
+      "title": "GitHub - glincker/levelrail: Self-hosted PaaS that idles at 223 MB RAM: apps, databases, AI and DNS on your own server. git push deploys, free HTTPS, backups, previews, rollbacks, 660+ one-click apps and an MCP server. Open source Vercel, Coolify, Heroku and Dokku alternative. · GitHub",
+      "link": "https://github.com/glincker/levelrail",
+      "summary": "Vercelの代替を謳うセルフホスト可能なPaaS実装。実装言語はGo。Apache-2.0ライセンス",
+      "published": "13 Dec 2026 15:36 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "207d6865f003c520b4886b2f99ad83ab",
+      "title": "Go製負荷試験ツール「Jotaro」をつくってみた",
+      "link": "https://zenn.dev/rirua1719/articles/jotaro-advertisement",
+      "summary": "オラオラオラオラオラオラオラオラァ！わいわい",
+      "published": "13 Dec 2026 15:30 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5a63bbc48971b7c38143b3a398565f98",
+      "title": "2万スパンでテレメトリ4.2MB、DuckDBのファイルは8.4MB：Pitot（旧Fanout）を1バイナリで動かしOTelの行き先を覗く",
+      "link": "https://zenn.dev/nonejp/articles/3047825483eb70",
+      "summary": "Pitotを使って。わいわい",
+      "published": "13 Dec 2026 14:54 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1e74ee353482a54f60925f46d6416ee0",
+      "title": "GitHub - labstack/pitot: Single-binary observability platform. Ingest OTLP, store as Parquet, query with DuckDB. · GitHub",
+      "link": "https://github.com/labstack/pitot",
+      "summary": "OpenTelemetryのtraces, logs, metricsを受け取りParquetとして保存する実装。解析はDuckDBで。小さく始めるのに良さそうだなこれ。labstackってGoのWebフレームワークechoを作ってるところか。Apache-2.0ライセンス。",
+      "published": "13 Dec 2026 14:51 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "618cad023da42ad8f1e37dce94d68ce1",
+      "title": "GitHub - arcodash/arcodash: Open-source BI with data observability built in. · GitHub",
+      "link": "https://github.com/arcodash/arcodash",
+      "summary": "オープンソースのBIツール。SQLによる問い合わせだけでなくAIを使った自然言語での問い合わせにも対応。SAML/LDAP/ActiveDirectoryによる認証もok。AGPL-3.0ライセンス",
+      "published": "13 Dec 2026 14:21 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "08690cf4b4a2b999eade054d58d1c80b",
+      "title": "GitHub - ivg-design/SidebarFavorites: Add custom folders to macOS Finder sidebar Favorites with custom SF Symbol icons · GitHub",
+      "link": "https://github.com/ivg-design/SidebarFavorites",
+      "summary": "macOSのFinderで左側に表示される「よく使う項目」に任意のパスやネットワーク共有などを追加できるアプリ。",
+      "published": "13 Dec 2026 14:01 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7ddbaf5a78d452f557424281bb774c62",
+      "title": "ArcLikes",
+      "link": "https://arclikes.com/",
+      "summary": "Arcブラウザが2026/12/22に提供終了となるのに伴い、Arcに似せたブラウザ実装がたくさん生み出されておりますが、このサイトがそのまとめとして良い感じでした。ご査収ください。",
+      "published": "13 Dec 2026 13:54 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a8f60164d9b3325132693f66abf16905",
+      "title": "marmot: a Go compiler built on MLIR and LLVM",
+      "link": "https://marmot.gaurav.zip/",
+      "summary": "Go本家よりも高速かつ小さいサイズのバイナリを生成すると謳うGoコンパイラ。experimentalでまだproduction useには向かないと書かれてます。",
+      "published": "13 Dec 2026 13:50 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "80fe4ab4fe5bbd992f38c351bd9e9356",
+      "title": "GitHub - k06a/macpow: 💻🔋 Real-time power tree TUI for Apple Silicon · GitHub",
+      "link": "https://github.com/k06a/macpow",
+      "summary": "macOSで動く電力使用量確認ツール。プロセス単位だけでなくハードウェア単位でも電力が出てるけどこれホンマか。温度や動作周波数も出てる。",
+      "published": "13 Dec 2026 13:40 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bcdaacc56dcbfd4f372171003646ed0d",
+      "title": "GitHub - bjarneo/ku: A fast, keyboard-driven Kubernetes TUI. Browse any resource, edit objects, follow logs, and shell into pods. · GitHub",
+      "link": "https://github.com/bjarneo/ku",
+      "summary": "TUIで操作可能なkubernetesクライアント。Go実装。macOSであれば brew install ku でインストール可。",
+      "published": "13 Dec 2026 13:36 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f58e5ef0b261154b9bc4090b34487909",
+      "title": "24KBの「LLM専用OS」が登場 全てアセンブリでLinuxを排し、llama.cppより最大54%高速 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/11/26/5824.html",
+      "summary": "ほう面白い。将来LLM専用ハードウェアboxとかが出てきた場合はこういう実装が採用されそうではある。",
+      "published": "13 Dec 2026 13:31 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1cc1bfe473565ae5912fe8bcb44d1604",
+      "title": "Luciole Mono — a monospaced Luciole for terminals and code",
+      "link": "https://scriptor-pro.github.io/luciole-mono/",
+      "summary": "視覚障害者のためにデザインされたフォントLucioleをベースに、ターミナルやプログラミングでの利用を想定して作られた等幅フォント。視認性良し。",
+      "published": "13 Dec 2026 13:21 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "21e72d25aa8d19dc3525568d4797a800",
+      "title": "GitHub - arvindell/sessiongraph: Explore & visualize all your LLM sessions · GitHub",
+      "link": "https://github.com/arvindell/sessiongraph",
+      "summary": "AIコーディングエージェントによるコミット履歴をインタラクティブなグラフで表現するアプリ。公式サイトにサンプルあり。",
+      "published": "13 Dec 2026 13:03 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9613f04d8d5115f523c0af2c506e2c40",
+      "title": "GitHub - anomalyco/psychoscript: A confined JavaScript runtime for programs that call schema-described tools · GitHub",
+      "link": "https://github.com/anomalyco/psychoscript",
+      "summary": "信頼できないJavaScriptプログラムを動かすためのサンドボックス型なJavaScriptインタプリタ実装。AIエージェントなどから呼び出されることを想定している模様。",
+      "published": "13 Dec 2026 12:56 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1c7277e97c9ca9cccec883b96395cafa",
+      "title": "GitHub - stew675/llama-cpp-rdna-boosts: A set of performant RDNA/HIP patches against llama.cpp focusing on high speed inferencing with numerics assurance · GitHub",
+      "link": "https://github.com/stew675/llama-cpp-rdna-boosts",
+      "summary": "AMD GPU用に最適化されたllama.cpp。",
+      "published": "13 Dec 2026 12:51 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "976e1e4e29920522e48a5c38051e8d71",
+      "title": "GitHub - hatchet-dev/brickie: Run durable sandboxes in your own cloud / k8s cluster · GitHub",
+      "link": "https://github.com/hatchet-dev/brickie",
+      "summary": "AIエージェントを動かすためのコンテナーベースのサンドボックス環境。既存の同様ソリューションと異なる点として、使い捨てのsandboxではなく永続ストレージによる再起動後の即時再開やsnapshotによる環境再現を重視と。",
+      "published": "13 Dec 2026 12:36 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9e803139696d14626fb249e46ae1824c",
+      "title": "GitHub - embeddable-hq/mason-data: Open source postgres read-replica, powered by columnar storage · GitHub",
+      "link": "https://github.com/embeddable-hq/mason-data",
+      "summary": "PostgreSQLのリードレプリカとして稼働が可能なDuckDBベースの解析用DB実装。リードレプリカとして逐次DuckDBに溜まっていく感じだな。",
+      "published": "13 Dec 2026 12:25 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "55c4bc049b72311961e131377fb81d7f",
+      "title": ", , canonical, Open Graph, Twitter card and JSON-LD are rendered into the marker below at build time by scripts/prerender.mjs (from the component on each route). Nothing page-specific is hard-coded here on purpose: a static canonical in this file would tell crawlers that every URL is a copy of the homepage. --> SQLRide — Learn, Practice and Master SQL",
+      "link": "https://sqlride.com/",
+      "summary": "オンラインでSQLを学べるWebサイト。SQLを実行して解く設問あり。",
+      "published": "13 Dec 2026 12:21 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e8fbb6082d9f28f60b7e8c5e4765a84f",
+      "title": "Daniel Baumann",
+      "link": "https://blog.daniel-baumann.ch/posts/20261122-1.html",
+      "summary": "iperf/iperf3に代わるトラフィック帯域幅測定ツールfireperf。マルチワーカー実装で高スループット対応、io_uringとzerocopy対応でリソース消費も少ないと。iperf/iperf3との互換性も備える。わいわい。",
+      "published": "13 Dec 2026 12:16 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fa6232544d3444aceddaaf0d712dc670",
+      "title": "Windows・Mac・Linux・AndroidでファイルやテキストをLAN・インターネット経由で共有できる「flipflop」を使ってみた - GIGAZINE",
+      "link": "https://gigazine.net/news/20261126-flipflop/",
+      "summary": "LAN内のファイル共有はLocalSendを使ってるけど、これはインターネット越しやBluetooth経由もokなのか。インターネット越し時に中継サーバを利用する際のリスクなどについては自分はよくわかってない。",
+      "published": "13 Dec 2026 12:05 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ec27afb71fd1119ef4dc874252fcc101",
+      "title": "GitHub - 291-Group/LAN-Orangutan: LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, snapshot your network and compare it later, and get flagged when something unexpected shows up. Single binary, no setup, Tailscale built in. Built by 291 Group. · GitHub",
+      "link": "https://github.com/291-Group/LAN-Orangutan",
+      "summary": "自宅サーバ勢のためのネットワーク上のデバイス検知アプリ。Tailscaleにも対応。WebベースのGUIとCLIを搭載。Go実装でLinux, macOS, Windowsに対応。",
+      "published": "13 Dec 2026 11:54 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9aa97eda54dfb591a4ed2eb944a53fbf",
+      "title": "GitHub - 2hjaito/davish: Your server, as a desktop. A lightweight SSH client with an OS-like UI. Nothing to install on the server. · GitHub",
+      "link": "https://github.com/2hjaito/davish",
+      "summary": "SSH接続先のサーバのリソース状況やプロセス一覧など様々な情報を手元のGUIで可視化できるデスクトップアプリ。手元の環境はLinux, macOS, Windowsに対応。おー面白い。",
+      "published": "13 Dec 2026 11:46 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c57962542f25b19c7ef85020da2b0fe0",
+      "title": "「Google Workspace MCPサーバ」と「Google Workspace CLI」が正式版としてリリース － Publickey",
+      "link": "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html",
+      "summary": "Google Workspace CLI、正式版リリースに合わせてかhomebrew caskに追加されてることを確認。brew install --cask gwscli",
+      "published": "13 Dec 2026 11:34 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8c2589a6528bb23d69b446580238bd69",
+      "title": "OpenAIとCisco、AIエージェントがeBPFを制御してLinuxを防御する自己防衛基盤「Shirudo」を公開 ―パッチ適用までの猶予時間を確保 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/11/shirudo?utm_source=feed",
+      "summary": "名前の由来はShieldの日本語読み。いやーそれはちょっと微妙では。",
+      "published": "13 Dec 2026 11:29 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d65229d0585f8b459d6b6bb653b05277",
+      "title": "GitHub - matsumo0922/OneNavi: Android car navigation app focused on Japanese voice guidance quality, highway panel display, and Google Maps route visualization · GitHub",
+      "link": "https://github.com/matsumo0922/OneNavi",
+      "summary": "Android向けカーナビアプリ。綺麗で見やすそう",
+      "published": "13 Dec 2026 11:22 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "07bd8e03e12cb89cf23017da72b145d4",
+      "title": "#28 Rex",
+      "link": "https://blog.lai.so/2026-12-05/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 #28 Rex",
+      "published": "13 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fb4d3bcc1ef5306a1ff3337348ff4a7a",
+      "title": "AIがスコアボードを読んで得点シーンを検知する ― 「ABEMA」のスポーツ速報動画を支える得点検知システム | CyberAgent Developers Blog",
+      "link": "https://developers.cyberagent.co.jp/blog/archives/67589/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 AIがスコアボードを読んで得点シーンを検知する ― 「ABEMA」のスポーツ速報動画を支える得点検知システム | CyberAgent Developers Blog",
+      "published": "13 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9745a608f926d9e034acdeff24ab6171",
+      "title": "Go の API サーバーでクライアント切断をどう扱うべきか ― HTTP 499/460 とサービスの可観測性 - TVer Tech Blog",
+      "link": "https://techblog.tver.co.jp/entry/shirotori/error-handling-http-499-460-go",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Go の API サーバーでクライアント切断をどう扱うべきか ― HTTP 499/460 とサービスの可観測性",
+      "published": "12 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4bd67b442189c7157e632781d3a24595",
+      "title": "AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由 - Timee Product Team Blog",
+      "link": "https://tech.timee.co.jp/entry/2026/12/04/090000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由",
+      "published": "11 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1c1c709102241a7ed65bafd87d8d6155",
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 101 # Comments: ...",
+      "published": "Sun, 13 Dec 2026 19:58:37 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "305cd11bbda4ec92466037635385363d",
+      "title": "Global Azure Outage",
+      "link": "https://azure.status.microsoft/en-us/status",
+      "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 115 # Comments: 23",
+      "published": "Sun, 13 Dec 2026 19:57:19 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "da0aa0793751dba8f16995a321f546d1",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "link": "https://gravitylinux.org/blog/m4-release/",
+      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 241 # Comments: 107",
+      "published": "Sun, 13 Dec 2026 19:39:58 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "60d7f63cee717a3999a018e75c5f445a",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 274 # Comments: ...",
+      "published": "Sun, 13 Dec 2026 19:06:06 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2139e66697ef8c8f7a7cda8181a008b5",
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://n...",
+      "published": "Sun, 13 Dec 2026 18:56:23 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f58fad4b5caa90918fb1542b05587189",
+      "title": "Rust Needs to Decentralize",
+      "link": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "Article URL: https://jyn.dev/rust-needs-to-decentralize/ Comments URL: https://news.ycombinator.com/item?id=50877748 Points: 138 # Comments: 83",
+      "published": "Sun, 13 Dec 2026 15:46:35 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "63016651a512302f3da6fe2d66d0d30c",
+      "title": "First steps on a new server",
+      "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 344 ...",
+      "published": "Sun, 13 Dec 2026 14:28:14 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "02f392c1332b78e8e070c67fa5b1962b",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 P...",
+      "published": "Sun, 13 Dec 2026 14:26:20 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "56d15e21a108e5329b9b08f6ff221f84",
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=5087...",
+      "published": "Sun, 13 Dec 2026 14:14:38 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d5454a5c0d1c25e2a7805d04a775e4bb",
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "link": "https://news.ycombinator.com/item?id=50876124",
+      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint C...",
+      "published": "Sun, 13 Dec 2026 13:22:22 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cdcc29393d35bed1837fbeb520d36072",
+      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
+      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+      "summary": "Article URL: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ Comments URL: https://news.yco...",
+      "published": "Sun, 13 Dec 2026 13:10:05 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "abf255c7657a2bf49b056a4ecaa6af32",
+      "title": "Apple's password reset was offline with error 503",
+      "link": "https://iforgot.apple.com/",
+      "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 360 # Comments: 209",
+      "published": "Sun, 13 Dec 2026 12:37:27 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "027508d74e93d2d794f4362bb8c6dfc7",
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycom...",
+      "published": "Sun, 13 Dec 2026 11:30:43 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a0a9e2bebb858fd1e5e52a15d129ef02",
+      "title": "Disappearing White Christmas",
+      "link": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 368 # Comments: 199",
+      "published": "Sun, 13 Dec 2026 10:33:27 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7496eafd273e1fc981d680a2119899a4",
+      "title": "RScode: A VSCode Clone in Rust",
+      "link": "https://github.com/rokartur/rscode",
+      "summary": "Article URL: https://github.com/rokartur/rscode Comments URL: https://news.ycombinator.com/item?id=50872936 Points: 168 # Comments: 138",
+      "published": "Sun, 13 Dec 2026 04:45:00 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "113f1256c1ae80aba6275774410f42e0",
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Poin...",
+      "published": "Sun, 13 Dec 2026 04:34:55 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "07f1be9b50f10242fdbaf3cab3875ba5",
+      "title": "Ask HN: What are you optimistic about?",
+      "link": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN.Link to the question on edge.org (http...",
+      "published": "Sun, 13 Dec 2026 04:16:47 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ce79c3bc8542b4eab9844cc94e4fcf43",
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "link": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "summary": "Article URL: https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/ Com...",
+      "published": "Sun, 13 Dec 2026 01:03:29 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ad4d46df96dae2c53a55376c9bfb4580",
+      "title": "Amazon MWAA で DuckDB 分析パイプラインをオーケストレーションする",
+      "link": "https://aws.amazon.com/jp/blogs/news/orchestrate-duckdb-analytics-pipelines-with-amazon-mwaa/",
+      "summary": "本記事では、Amazon MWAA Provisioned 環境で DuckDB を Airflow タスク内で実行し、分析パイプラインをオーケストレーションする方法を紹介します。共有推論サービスのショーバックを例に、Amazon S3 の Parquet データを DuckDB で変換し、Amaz...",
+      "published": "Sun, 13 Dec 2026 14:10:01 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "8682da7f9ee910589f6301a646f8956d",
+      "title": "AWS Billing and Cost Management のデータハブ (プレビュー) を使って、AWS Ops Agent for FinOps にリソースレベルのコストを質問する",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-cloud-financial-management-ask-aws-finops-agent-resource-level-cost-questions-with-aws-billing-and-cost-management-data-hub-preview/",
+      "summary": "本記事は 2026 年 11 月 20 日に公開された「Ask AWS FinOps Agent resour […]",
+      "published": "Sun, 13 Dec 2026 13:04:01 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "7eb9302b8f055b76ff3790cd023b0346",
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "link": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "summary": "🎍 はじめに：この記事を見て、思ったこと アドベントカレンダーで、気になる記事を見つけました。📰 年末年始のバイブコーディングの記事です（この後は「元の記事」と書きます）。AI に年賀状の住所録アプリを 1 人用で作ってもらい、後から複数人で使えるようにログイン機能を載せたら、ログインした人が UR...",
+      "published": "2026-12-13T13:20:11Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "561323a596f31add7f89d763f8e2be00",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "link": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "summary": "MOSHでソフトウェアエンジニアをしている masuyama です。 この記事はMOSHアドベントカレンダー12日目の記事です。 本日はネタ枠なので、気楽に読んでください。 前置き 今年、なんとサグラダ・ファミリアの主塔の外観が出来上がり[1]、完成する可能性が見えてきました。生きている間には完成し...",
+      "published": "2026-12-11T23:41:54Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "bc3e7b0c8c3a470360229812268949d5",
+      "title": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - / JPRS",
+      "link": "https://jprs.jp/pubcert/info/notice/20261213-certificate-reissue.html",
+      "summary": "【重要】JPRSサーバー証明書発行サービスをご利用中のみなさまへ - サーバー証明書のシリアル番号に関するインシデントの発生に伴うサーバー証明書の失効対応に関するお詫びとご対応のお願い - 平素よりJPRSサーバー証明書発行サービスをご利用いただき、誠にありがとうございます。 このたび、JPRSサー...",
+      "published": "2026-12-13T05:51:26Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e5c56659cf4acc40ff045cd1c74ea2ad",
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "link": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "summary": "カウシェでQAリードをしている亀井です。前回の記事ではAI時代のQAキャリアについて書きました。今回は「リグレッションテストほぼ自動化したやで (^_^)v」という話です。 結論：リグレッションは、ほぼ自動で回るようになった カウシェのアプリではリグレッションテストが、今ではほぼ自動で回っています。...",
+      "published": "2026-12-13T12:50:32Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4d9bbdf437fc633f6925990921d8c27b",
+      "title": "RemotionとClaude Codeで、アプリの機能説明動画を音声付きでいい感じに自動生成するコツ",
+      "link": "https://blog.craftz.dog/how-i-auto-generate-narrated-feature-videos-for-my-app-with-remotion-and-claude-code/",
+      "summary": "センス以外は全部自動化せよ！どうも、TAKUYA です。 僕は個人開発で Inkdrop というアプリを作っています。新しいバージョンを出すとき、新機能や改善点、バグ修正を顔出しして説明する動画を撮ることがあります。最近、この動画とユーザーマニュアル用の動画を、Claude Code と Remot...",
+      "published": "2026-12-13T01:28:06Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "86f54e2bffb7d009a104005f26757c88",
+      "title": "求人マッチング「Wantedly」不正アクセスで全サービス停止 名刺管理や採用管理も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003985/",
+      "summary": "求人マッチングサイト「Wantedly」を運営するウォンテッドリー（東証グロース上場）は12月13日、同社のサービスが不正アクセスを受け、被害拡大防止のため全サービスを一時停止した。個人情報や機密情報への影響は調査中としている。 停止したのはWantedlyのほか、名刺管理アプリ「Wantedly ...",
+      "published": "2026-12-13T22:31:50Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c00959a8a40379e6bd4ba6ac8d770d3b",
+      "title": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開",
+      "link": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
+      "summary": "Grafana Labs、ローカルAIでインシデント調査支援など実現するオブザーバビリティに特化したオープンウェイトAIモデル公開 オープンソースの監視ツール「Grafana」の開発を主導するGrafana Labsは、オブザーバビリティに特化したオープンウェイトのAIモデル「Grafana O11...",
+      "published": "2026-12-13T14:46:14Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cf78b6b9d4d01ea530d9632347c41c59",
+      "title": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査",
+      "link": "https://prtimes.jp/main/html/rd/p/000000021.000033773.html",
+      "summary": "店頭販促物に「生成AIで作られたかも」と感じたことがある消費者は65.2％。そのうち、好印象が悪印象を上回る｜SPinno調査AI制作だと感じた20代の69.0％が企業・店舗への印象「良くなった」と回答。好印象は男女とも37.7％の一方、悪印象は女性29.9％、男性13.0％。年代・男女・生成AI利...",
+      "published": "2026-11-03T20:29:36Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "21d80b22c12fb5147d1f552e8811cef0",
+      "title": "日本で使える住所正規化ツールまとめ（OSS／公的データ／商用） - 一色政彦の技術ノート",
+      "link": "https://blog.masahiko.info/entry/2026/11/23/113000",
+      "summary": "住所データを整えようと調べると、住所正規化ライブラリ、住所パーサー、ジオコーダー、公的な住所データ、商用のデータクレンジングサービスが候補に挙がります。どれも住所を扱いますが、同じ処理をする道具ではありません。 例えば、住所の書き方をそろえたい場合と、都道府県や市区町村へ分割したい場合、緯度経度ま....",
+      "published": "2026-11-24T09:01:01Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4245a4027ddea366b161c75025a443c4",
+      "title": "雑に電源と接地の話 - 香港電話機樓工務一課第二係 業務ジャーナル",
+      "link": "https://hktelebuild-sec2.hatenablog.jp/entry/2026/12/13/115621",
+      "summary": "どうも、matsuです。ひとりアドベントカレンダー、通信エンジニア中年会 Advent Calendar 2026、13日目です。今日は日曜日なので家族サービス日、大丈夫。ちゃんと書き溜めてます。 adventar.org 今日は局舎やデータセンターの電気まわりの話を書こうと思います。僕は工業高校の...",
+      "published": "2026-12-13T09:19:49Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e4e57d366d8e778f39f0e13a6d62f86e",
+      "title": "OpenAIによる\"abc予想の証明\"の検証は現在どこまで進んでいるか｜加藤文元",
+      "link": "https://note.com/katobungen/n/nece0bd45bee5",
+      "summary": "★ 2026年12月13日現在。Andrew Sutherland氏の公開検証記録は、日本時間12月13日午前6時39分（12月12日21時39分 UTC）の版を参照した。以下、時刻は日本時間で記す。 先月、リーマン予想の証明として公表されたLeanコードについて、第三者による検証の経過をこのnot...",
+      "published": "2026-12-13T11:03:03Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6cad3675e4c6a6fafda0a8de9a93c57e",
+      "title": "28卒から始まる、ホワイトカラーの就職氷河期 ― AIが消した「新人の仕事」｜久松剛",
+      "link": "https://comemo.nikkei.com/n/ne8180f317e4a",
+      "summary": "就活の早期化が、また問題になっています。内定出しのタイミングは年々早まっていて、採用に関わる立場からすると、毎年のキャッチアップが大変だというのが正直なところです。 従来は、サマーインターンで母集団を形成し、その後に本選考が始まる流れでした。28卒では、それより早く動いている会社があります。形骸化し...",
+      "published": "2026-12-13T05:58:56Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1aa600c1bb294cb8416c397339a90a58",
+      "title": "グーグルが取引停止、企業価値3兆円超のAI学習データ供給元メルコアに打撃──中国事業が影響か | Forbes JAPAN 公式サイト（フォーブス ジャパン）",
+      "link": "https://forbesjapan.com/articles/detail/109690",
+      "summary": "グーグルが、各分野の専門家を起用してAIの学習データを供給する新興企業メルコア（Mercor）との取引を停止した。2026年11月に企業価値が200億ドル（約3兆2240億円）に達したメルコアにとって、大口顧客との取引停止は打撃だ。 グーグルがAI学習データ供給会社メルコアとの取引を停止 グーグルは...",
+      "published": "2026-12-13T06:08:51Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8edeafbf9b296f4a9b9ce4c14b211ffe",
+      "title": "AIエージェントにWebのファイルを取得させるリスクについて考える",
+      "link": "https://zenn.dev/layerx/articles/65b4828efcaee2",
+      "summary": "こんにちは、LayerX Ai Workforce事業部でFDE（Forward Deployed Engineer）をしている工藤です。 AIエージェントに仕事を任せると、「Webにある資料を読ませたい」という要望が出てきます。例えば、IR資料、開示資料、業界レポートといったものです。人間なら検索...",
+      "published": "2026-12-13T12:41:30Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e1bbb6ac705c1e7cb5829aab3eb5a645",
+      "title": "ウォンテッドリー、不正アクセスで全サービスを一時停止 名刺管理の「Wantedly People」も",
+      "link": "https://japan.cnet.com/article/35256282/",
+      "summary": "同社は13日午前10時32分ごろに不正アクセスを確認。被害の拡大を防ぐため、同日午後2時8分に全サービスを停止した。午後6時5分に公表した第1報では、情報漏えいの有無や不正アクセスの原因は明らかにしていない。 名刺管理アプリ「Wantedly People」や採用管理システム「Wantedly Hi...",
+      "published": "2026-12-13T11:56:29Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d2ff3dedab3dd3c387d8d2fb0ff2528c",
+      "title": "国税庁のWebサイトが約3日ぶりに復旧 e-Taxなど6サイトが運用再開も、電子入札システムはまだ停止",
+      "link": "https://www.itmedia.co.jp/mobile/articles/2612/13/news009.html",
+      "summary": "国税庁は12月12日、一時停止していた同庁などの公式Webサイトの運用を同日19時ごろに再開したと発表した。公式Xアカウント（@NTA_Japan）による19時43分の投稿では「12月9日23時頃から公開を一時停止しておりましたが、本日19時頃に運用を再開しております」と報告し、「ご利用の皆様には、...",
+      "published": "2026-12-13T07:12:18Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d1b6645bbd00cb5a5001e1bbb101043a",
+      "title": "AI slopを直すのは、自分がムカつくからか、相手のためか - Qiita",
+      "link": "https://qiita.com/kskwtnk/items/1ad6d5ee5c7ecac61c64",
+      "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? 概要 AIによる品質の低いアウトプットはA...",
+      "published": "2026-12-13T07:12:33Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "0b8b50c73b0dd43d0bd13b8fe6eae9a3",
+      "title": "インシデントコマンダーを引き受けるときに考えていること - Timee Product Team Blog",
+      "link": "https://tech.timee.co.jp/entry/2026/12/12/100000",
+      "summary": "この記事は、Timee Product Advent Calendar 2026 シリーズ1の12日目の記事です。 こんにちは、タイミーのDevPlatformチームの MoneyForest です。チームの振り返りで、障害が起きると私がインシデントコマンダー（IC）をやることが多いという話が出まし...",
+      "published": "2026-12-12T14:48:38Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1905967f50814085aa769b9e3d03a990",
+      "title": "作曲はAI、配信数ギネス世界記録 名張出身の鳩山さん | 【伊賀タウン情報 YOU】",
+      "link": "https://www.iga-younet.co.jp/2026/12/12/122579/",
+      "summary": "楽器弾けずとも1日250曲 楽器は弾けず、楽譜も読めない三重県名張市出身の会社員、鳩山勇太さん（34）が、人工知能（AI）を活用して1日250曲を音楽配信し、ギネス世界記録に認定された。「Poppo」のアーティスト名で活動しており、「今回の記録は通過点。これからが本番」と、次の挑戦を見据える。 オリ...",
+      "published": "2026-12-12T23:19:50Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e1bf092d16698c826d023755f4bfc084",
+      "title": "認知すらも増幅される時代の脅威解析を想う（セキュリティ・キャンプ講師登壇記） - NTT docomo Business Engineers' Blog",
+      "link": "https://engineers.ntt.com/entry/20261213-threat-analysis-in-the-age-of-amplified-cognition/entry",
+      "summary": "この記事は、NTT docomo Business Advent Calendar 2026 13日目の記事です。 今年8月に開催されたセキュリティ・キャンプ2026全国大会にて専門C【脅威解析クラス】の講師を務めました。 この記事では講義の概要とそこに込めた想いについて紹介します。 はじめに 仮説...",
+      "published": "2026-12-12T23:04:26Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a4960c0874d65a346dcb6b4b8ea6a229",
+      "title": "中国系ハッカーが米政府機関のシステムに侵入 数時間で80サイト以上",
+      "link": "https://www.cnn.co.jp/tech/35256274.html",
+      "summary": "中国語を使うハッカーらがAIを悪用し、米政府機関の80サイトあまりに侵入した/mrs/Moment RF/Getty Images （CNN） 中国語を使うハッカーらが人工知能（AI）を悪用し、何時間かのうちに米政府機関の80サイトあまりに侵入したことが、新たな分析で明らかになった。AIを使ったハッ...",
+      "published": "2026-12-13T03:35:49Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "13d7a4bf851feacec32c9f6c3e486440",
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "summary": "Lean is having a moment. AlphaProof got IMO silver with it. Harmonic got gold with it. Terence Tao livestreams in it. Every other week there's a new \"...",
+      "published": "2026-12-12T10:17:12Z",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4206d18c1bdb87db391bfdd78bb25c89",
+      "title": "GitHub - antoniaci/blackbird: An OSINT tool to search for accounts by username and email in social networks. · GitHub",
+      "link": "https://github.com/antoniaci/blackbird",
+      "summary": "📦 antoniaci / blackbird ⭐ 10,567 (+61) 🗒 Python An OSINT tool to search for accounts by username and email in social networks.",
+      "published": "13 Dec 2026 17:17 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8578f89662f6e7d9c5fdf9a75159e545",
+      "title": "GitHub - KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production. · GitHub",
+      "link": "https://github.com/KeygraphHQ/shannon",
+      "summary": "📦 KeygraphHQ / shannon ⭐ 53,105 (+78) 🗒 TypeScript Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies ...",
+      "published": "13 Dec 2026 16:17 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d69e6ff1a4eed129da4784604bf34d0f",
+      "title": "GitHub - abhinavxd/libredesk: Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot. · GitHub",
+      "link": "https://github.com/abhinavxd/libredesk",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 abhinavxd / libredesk ⭐ 3,829 (+169) 🗒 Go Open-source, self-hosted customer support desk in a single binary. A lightw...",
+      "published": "13 Dec 2026 14:17 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "183dcc5227dc13c32dba84e21bf38a4d",
+      "title": "Snowflake の定期アラートをサーバーレスにして、クレジット消費を見直してみた",
+      "link": "https://dev.classmethod.jp/articles/snowflake-alert-serverless-credit-review/",
+      "summary": "毎時一定のクレジット消費の元を、時間別の消費・クエリ・起動と停止の履歴から切り分けました。WAREHOUSE 指定の定期アラートをサーバーレスに切り替えた手順と、前後の消費の変化を紹介します。",
+      "published": "Sun, 13 Dec 2026 21:00:24 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "6b5eefe88d32054b23bbbbec052fe2f4",
+      "title": "[Grafana] Ductus で、DynamoDB に溜めた設備の稼働状態（稼働・停止・段取り・異常）を State timeline で表示してみました",
+      "link": "https://dev.classmethod.jp/articles/grafana-state-timeline-ductus-dynamodb-equipment-status/",
+      "summary": "DynamoDB に記録した設備の状態を、Grafana の State timeline で可視化する方法を紹介します。稼働・停止・段取り・異常といった状態の変化を、色分けした帯グラフで表現し、設備の 1 日の動きが一目で分かるダッシュボードを作ってみました。",
+      "published": "Sun, 13 Dec 2026 20:18:45 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f575479efb5867a8c69fd5be43ee0aaa",
+      "title": "【Amazon Connect】Synthetic customer で Agentic CX designer のアプリケーションをテストしてみた [1/2]",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-synthetic-customer-test-1/",
+      "summary": "エンドカスタマーの話し方・言語・サービスへの理解度といった「ペルソナ」と、問い合わせの理由や提供する情報といった「シナリオ」でテストできるSynthetic Customer機能を使ってみました",
+      "published": "Sun, 13 Dec 2026 15:53:32 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "77043dd87e977714d82bfb8e5bc36521",
+      "title": "HashiCorpのセキュリティインシデント（HCSEC-2026-64）を受けて、OSS版Terraformでやっておくこと",
+      "link": "https://dev.classmethod.jp/articles/terraform-hcsec-2026-64-lock-file-version-pinning/",
+      "summary": "HCSEC-2026-64で公式が推奨する依存関係の固定と自動アップグレードの回避を、OSS版Terraformでどう行うかをまとめました。ロックファイルのコミット、CIでのterraform init -lockfile=readonly、バージョンの絞り込みなどを扱います。",
+      "published": "Sun, 13 Dec 2026 15:52:47 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "983a595c11496c29f05c6ee24b371ab0",
+      "title": "Amplify Gen3 の認証で、管理者がセッションを取り消すとどうなるか試してみた",
+      "link": "https://dev.classmethod.jp/articles/amplify-gen2-session-revoke/",
+      "summary": "Amplify Gen3 の認証が Gen2 から大きく変わり、セッションベースになったことで、セッション取り消し時の動作が改善されました。今回は、その変化を整理したうえで、実際にセッション取り消し時の挙動を確認してみました。",
+      "published": "Sun, 13 Dec 2026 14:38:30 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "159453e459c696e715c70f92d81b0e37",
+      "title": "MCP サーバーから Claude Code に skill を配る Skills extension の仕組みと使い方",
+      "link": "https://dev.classmethod.jp/articles/mcp-skills-extension-claude-code/",
+      "summary": "MCP の Skills extension を使うと、MCP サーバーから Claude Code に skill を配り、プラグインを配り直さずに更新できます。サーバーに要るメソッド、Claude Code で使うための設定と制約、配る skill の選び方を紹介します。",
+      "published": "Sun, 13 Dec 2026 13:50:22 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3c3d4300b9fb0ece2ceddb8d32343ee5",
+      "title": "【Amazon Connect】Agentic CX Designer を Terraform でデプロイしてみた",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-acxd-terraform-provider-try-deploy/",
+      "summary": "Agentic CX Designer 向け Terraform プロバイダーを使用して、シンプルな会話アプリケーションを Terraform からデプロイしてみました。",
+      "published": "Sun, 13 Dec 2026 13:18:39 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "e5b2e7b0f2b6f781d7e85129fbf0df07",
+      "title": "【Amazon Connect】Agentic CX Designer の初期設定とAPI キー発行ガイド",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-agentic-cx-designer-get-apikey-guide/",
+      "summary": "Amazon ConnectのAgentic CX Designerの初期設定手順とAPI キー発行方法を解説します。",
+      "published": "Sun, 13 Dec 2026 12:13:45 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f599ad1b03d10aa36fe58a8f6f4ccff5",
+      "title": "[レポート]AWS FDE Delivery Kit で意図からエージェントアプリを作る Accelerate Your FDE Journey: The Harness & FDE Delivery Kit (PEX310-R)",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-pex310-fde-delivery-kit/",
+      "summary": "AWS re:Invent 2026のCode talkのレポートです。AWS SamplesのMCPサーバーFDE Delivery Kitを使って、顧客の状況を伝えると必要なプログラムが選ばれエージェントがアプリを作るまでの流れをま学びました",
+      "published": "Sun, 13 Dec 2026 11:43:45 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "ecd41d4e6ff8735ff26f697611e4ccdc",
+      "title": "CodeBuildでGitHub Actionsは安くなるか比較",
+      "link": "https://dev.classmethod.jp/articles/github-actions-codebuild-runner-cost/",
+      "summary": "GitHub ActionsのCIをCodeBuildで動かし、費用をGitHub-hosted runnerと実測で比べました。分単価は17%安いものの起動待ちも課金され、1回の費用はほぼ同じでした。移行の判断材料も紹介します。",
+      "published": "Sun, 13 Dec 2026 11:25:02 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "ff5d66ae58368435793e926368b27d86",
+      "title": "[レポート] データベースのパフォーマンスシグナルとアプリケーション層のテレメトリを結びつけて分析するセッションがあったので、聞いてきました #AWSreInvent #COP408",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-report-cop408/",
+      "summary": "真にエンドツーエンドで結びつけるなら、SQL にコメントを付与するべし",
+      "published": "Sun, 13 Dec 2026 09:26:16 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5f1a09a34d401e7264fceb564e06c5ce",
+      "title": "Mac のアプリ版 Ollama のクラウド機能を初回起動から無効にできるのか試してみた",
+      "link": "https://dev.classmethod.jp/articles/ollama-mac-disable-cloud-server-json/",
+      "summary": "Mac のアプリ版 Ollama は Cloud が初期状態でオンだったので、初回起動の前に server.json でオフにしてみました。",
+      "published": "Sat, 12 Dec 2026 05:53:17 GMT",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b368a4186905d00d1aa49a3f63b4de9b",
+      "title": "DAWにモジュラーシンセやDIN Syncマシンを同期するための無償のVST／AUプラグイン、ALM/Busy Circuits Pam Sync",
+      "link": "https://icon.jp/archives/29040",
+      "summary": "DAWにモジュラーシンセやDIN Syncマシンを同期するための無償のソリューション、ALM/Busy Circuits Pam Syncをご紹介します。 ALM/Busy Circuits – Pam Sy […]",
+      "published": "Sun, 13 Dec 2026 09:00:00 +0000",
+      "fetched_at": "2026-12-13T23:15:58.604339+00:00",
+      "feed_name": "ICON",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-13T09:22:15.912567+00:00"
+  "updated_at": "2026-12-13T23:15:58.604339+00:00"
 }

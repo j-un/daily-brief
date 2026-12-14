@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "5a7dfd93e3800ab9932daef3211c2aef",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography \\ Anthropic",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "published": "13 Dec 2026 03:55 +0000",
-      "fetched_at": "2026-12-13T09:22:15.912567+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "07bd8e03e12cb89cf23017da72b145d4",
       "title": "#28 Rex",
       "link": "https://blog.lai.so/2026-12-05/",
@@ -239,7 +229,997 @@
       "fetched_at": "2026-12-14T01:29:15.132319+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "4b2c9c9ed678fffbb28ae1af496b1880",
+      "title": "Security check",
+      "link": "https://www.shoeisha.co.jp/book/detail/9784798196060",
+      "summary": "2026年12月21日発売",
+      "published": "14 Dec 2026 14:49 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e4a361d5e97b2c87c56cb9a80881eab6",
+      "title": "入社したばかりなのに、見送られたNAT Gatewayを再提案した話",
+      "link": "https://zenn.dev/oimo555/articles/nat-gateway-second-proposal",
+      "summary": "えらい。ECS on EC2に対してEventBridge+LambdaでElastic IPを付け替える運用は悪夢でしかない。",
+      "published": "14 Dec 2026 14:36 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a36d90356d746b50dfd898b9cca6eea0",
+      "title": "GitHub - kevinheavey/bald: The world's fastest linker 👨‍🦲 · GitHub",
+      "link": "https://github.com/kevinheavey/bald",
+      "summary": "世界最速を謳うリンカー実装。",
+      "published": "14 Dec 2026 14:29 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9e5da368431f126866c6eafc0f5c7697",
+      "title": "GitHub - davidondrej/cloudroom: Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud. · GitHub",
+      "link": "https://github.com/davidondrej/cloudroom",
+      "summary": "セルフホストでsandbox化されたハーネス環境を構築できるツール。VPSサーバでもハーネス実行環境にできる模様。",
+      "published": "14 Dec 2026 14:26 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f65537ae52e9ea90747b693762503e19",
+      "title": "GitHub - s1dashu/quiet-md: Blazing-fast native notes app and rich-text editor for macOS, Windows, and Linux. Built with Rust + GPUI. Local-first and beautifully designed. · GitHub",
+      "link": "https://github.com/s1dashu/quiet-md",
+      "summary": "Rust+GPUIなMarkdownで書けるノートアプリ。Linux, macOS, Windowsに対応。Cloudflareの無料枠を使ってノート同期機能も実現できるらしい。Cloudflareを使って同期は新しいな。",
+      "published": "14 Dec 2026 14:19 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3f1ae4e0efac2ae1c56a72d8b9fca25a",
+      "title": "GitHub - AnalyseDeCircuit/oxideterm: SSH, Mosh, SFTP, Docker, Serial, Telnet, BLE, RDP/VNC/SPICE, SSH tunnels, built-in IDE & AI/MCP in one native window — Rust + GPUI, no GC, no WebView, no telemetry. · GitHub",
+      "link": "https://github.com/AnalyseDeCircuit/oxideterm",
+      "summary": "様々な要素を盛り込んだターミナル実装かな。Rust+GPUI実装。ターミナル部分はalacrity_terminalベース。Linux, macOS, Windowsに対応。",
+      "published": "14 Dec 2026 14:15 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "461651d08b494fa92e1333b556f3946e",
+      "title": "MultiScreenDock — Keep Your Dock Live on Every Monitor (macOS & Windows)",
+      "link": "https://multiscreendock.fgomsan.here.now/",
+      "summary": "マルチモニター環境でも各モニターにタスクバー(Windows)やDock(macOS)を表示できるアプリ。モニターの配置に応じていい感じのDock配置といったことも可能。",
+      "published": "14 Dec 2026 14:05 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "22c29a244f5a32b6899318a1a4f8a7a8",
+      "title": "Mastodon 5.0 - Mastodon Blog",
+      "link": "https://blog.joinmastodon.org/2026/12/mastodon-5.0/",
+      "summary": "めでたい",
+      "published": "14 Dec 2026 13:31 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1ed40d7f276c7c77c3e01778bfdaf5ea",
+      "title": "「Wireshark 5.0.0」リリース ─ パケットを送受信したプロセスを記録可能に | Think IT（シンクイット）",
+      "link": "https://thinkit.co.jp/news/39790",
+      "summary": "めでたい",
+      "published": "14 Dec 2026 13:20 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "172f15c39ee00519be4bebd9e3343932",
+      "title": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+      "link": "https://claude.com/ja/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 How Anthropic's engineers turn ideas into AI agents",
+      "published": "14 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "450a9ac607086c45e24568943f8fffec",
+      "title": "Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan - AWS",
+      "link": "https://aws.amazon.com/jp/about-aws/whats-new/2026/12/claude-sonnet-5-5-japan-cris/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Claude Sonnet 5.5 on Amazon Bedrock cross-Region inference is now available in Japan",
+      "published": "14 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7a33f25cd3250df9dd3a7c68c34b1d83",
+      "title": "�uKPI�͐������ԁv�����I�[�h���[�E�^���ɕ����A���{��Ƃ̐��Y�����オ��Ȃ����{�����F2025�N12���̃q�b�g�L����U��Ԃ�i1/4 �y�[�W�j - ITmedia �r�W�l�X�I�����C��",
+      "link": "https://www.itmedia.co.jp/business/spv/2612/08/news039.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因：2025年12月のヒット記事を振り返る（1/4 ページ）",
+      "published": "14 Dec 2026 08:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "63deece7f2da7ae0a4f79f75dca04567",
+      "title": "大企業をハックせよ！ 〜従うでも、抗うでもなく、活かす。〜 Day 1：思想編 - 電磁波に撃たれて眠りたい",
+      "link": "https://blog.mamohacy.com/entry/2026/12/04/080000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 大企業をハックせよ！ 〜従うでも、抗うでもなく、活かす。〜 Day 1：思想編",
+      "published": "14 Dec 2026 08:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f3e32321c92f0ff4963ce2e87b15fd03",
+      "title": "HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針 - GMO Flatt Security Blog",
+      "link": "https://blog.flatt.tech/entry/hashicorp_repo_compromise",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針",
+      "published": "14 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d1b2ccfd32b0fdd89328f004580155d2",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://cafe-dc.com/design/aws-reduces-data-center-development-timeline-to-12-months/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 AWS、データセンターの構築期間を12カ月に短縮 | Data Center Café",
+      "published": "14 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b3b151a05962cfcbea79a91f60bda08a",
+      "title": "Ory Hydra を挟んでもログインフローをトレースしたい - 弁護士ドットコム株式会社 Creators’ blog",
+      "link": "https://creators.bengo4.com/entry/2026/12/07/010000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Ory Hydra を挟んでもログインフローをトレースしたい",
+      "published": "14 Dec 2026 05:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "50153a836f342c11505978c8342eceea",
+      "title": "クラウドサインは Ory Hydra を採用しました - 弁護士ドットコム株式会社 Creators’ blog",
+      "link": "https://creators.bengo4.com/entry/2026/12/06/010000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 クラウドサインは Ory Hydra を採用しました",
+      "published": "14 Dec 2026 05:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "018a01e05982b2fe2fb3ca65c5bb3035",
+      "title": "日々の覚書: MySQL 5.7とそれ以前の活動限界(?)について",
+      "link": "https://yoku0825.blogspot.com/2026/12/mysql-57.html?m=1",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 MySQL 5.7とそれ以前の活動限界(?)について",
+      "published": "14 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "16d4de29f7dcfc1d58545a95bf38540d",
+      "title": "セキュリティ事故の対応手順｜初動のNG行動と報告期限、平時の備え | LAC WATCH",
+      "link": "https://www.lac.co.jp/lacwatch/service/20261207_005035.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 セキュリティ事故の対応手順｜初動のNG行動と報告期限、平時の備え | LAC WATCH",
+      "published": "14 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8af340019a834099eef7a8204becd7d0",
+      "title": "ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて - 酒日記 はてな支店",
+      "link": "https://sfujiwara.hatenablog.com/entry/perl-async-await",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 ISUCON 2026 Perl実装の技術選定 あるいはPerlでの非同期Webアプリケーションについて",
+      "published": "14 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ce1053b77842a157edfdff42e98ceaef",
+      "title": "Rails 8.1 にアップグレードしたなら remote_ip まわりを確認しておきたい - エムスリーテックブログ",
+      "link": "https://www.m3tech.blog/entry/2026/12/05/153000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Rails 8.1 にアップグレードしたなら remote_ip まわりを確認しておきたい",
+      "published": "14 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "269161b81864333b13cee64691fe0821",
+      "title": "開発環境を DeepSeek Harness と Ubuntu と Tailscale に切り替えた",
+      "link": "https://voluntas.ghost.io/dsh-ubuntu-tailscale/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 開発環境を DeepSeek Harness と Ubuntu と Tailscale に切り替えた",
+      "published": "14 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "87cf274ce0baf3a1f08e80813248ef61",
+      "title": "ローカル LLM (DGX Spark) の今 (2026-12)",
+      "link": "https://voluntas.ghost.io/local-llm-2026-12/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 ローカル LLM (DGX Spark) の今 (2026-12)",
+      "published": "14 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4506c0de2882626fd1e17cd97fd4a625",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly man...",
+      "published": "Mon, 14 Dec 2026 14:50:12 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7bd61af8f82f97701faf3674f15f16ca",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "link": "https://status.hashicorp.com",
+      "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 217 # Comments: 135",
+      "published": "Mon, 14 Dec 2026 12:58:59 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8095b13f43ecc57e6db38e428d04bce5",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 1009 # Comments: 488",
+      "published": "Mon, 14 Dec 2026 12:40:17 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "05e96e48f5ed2db9efded2c97724829f",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1165 # Comments: 167",
+      "published": "Mon, 14 Dec 2026 11:52:31 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4a85b45cc508bdbeea26f69bb7180989",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 293...",
+      "published": "Mon, 14 Dec 2026 10:40:24 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "72bc3bb38a9846c4ddc7f10d03897d62",
+      "title": "Young viewers are losing interest in AI-made content",
+      "link": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombina...",
+      "published": "Mon, 14 Dec 2026 01:37:28 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e0bac52c114fd78ab9bd2f7b0c27a24d",
+      "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+      "link": "https://colo.to/vtv.html",
+      "summary": "Article URL: https://colo.to/vtv.html Comments URL: https://news.ycombinator.com/item?id=50883499 Points: 117 # Comments: 14",
+      "published": "Mon, 14 Dec 2026 00:45:48 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "01e2194abca82f251a7761fd02a951a8",
+      "title": "Be sure to clean up your SPF records when moving hosts",
+      "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+      "summary": "Article URL: https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/ Comments URL: https://news.ycombinator.com/item?id=...",
+      "published": "Mon, 14 Dec 2026 00:33:06 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fd3feaf82e1eb3d9b849ece778378e22",
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "link": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 317 # Comments: 108",
+      "published": "Mon, 14 Dec 2026 00:31:21 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a5a96845ac0646cf963758a4b52794e1",
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "summary": "Article URL: https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/ Comments URL: https://news.ycombin...",
+      "published": "Sun, 13 Dec 2026 20:14:45 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f06e1ff20bb6a8b1e6aed01c9c1ba558",
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "link": "https://www.air.security/blog-posts/ai-hulud",
+      "summary": "Article URL: https://www.air.security/blog-posts/ai-hulud Comments URL: https://news.ycombinator.com/item?id=50879674 Points: 104 # Comments: 72",
+      "published": "Sun, 13 Dec 2026 18:47:49 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "aac23e1d011ec11668cca7fa2c61c115",
+      "title": "第 3 回: 電子カルテのクラウド移行 7 つの選択肢、そしてクラウドネイティブへ",
+      "link": "https://aws.amazon.com/jp/blogs/news/emr-cloud-migration-7r-japan/",
+      "summary": "みなさん、こんにちは。AWS ジャパン パブリックセクター技術統括本部 ヘルスケアソリューションアーキテクトの […]",
+      "published": "Mon, 14 Dec 2026 15:28:38 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "0e376559fd56fcca2b2c081a8ae86cf9",
+      "title": "週刊AWS – 2026/12/07週",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-weekly-20261207/",
+      "summary": "Claude Sonnet 5.5 が Amazon Bedrock の日本クロスリージョン推論で利用可能に, Amazon Bedrock の Web Search が bedrock-runtime エンドポイントの OpenAI GPT モデルで利用可能に, Amazon Bedrock が新...",
+      "published": "Mon, 14 Dec 2026 10:17:30 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "f391a527f83a7478a7a38e22e16b4f2a",
+      "title": "SAP のパブリッククラウド ERP「SAP GROW」が AWS アジアパシフィック（東京）リージョンで利用可能に",
+      "link": "https://aws.amazon.com/jp/blogs/news/sap-grow-saps-public-cloud-erp-is-now-available-on-aws-in-the-asia-pacific-tokyo-region/",
+      "summary": "SAP のパブリッククラウド ERP である SAP GROW が、AWS アジアパシフィック（東京）リージョンで一般提供されました。日本国内の AWS インフラストラクチャ上で稼働することで、APJ 12 市場のユーザーに低レイテンシーと複数アベイラビリティーゾーンによる高い回復性を提供します。本...",
+      "published": "Mon, 14 Dec 2026 08:04:47 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "7c109e2d4e9d801559113b41039b9d6b",
+      "title": "【開催報告】OpenAI on AWS Day Japan ― Amazon Bedrock で広がる OpenAI モデルの企業活用",
+      "link": "https://aws.amazon.com/jp/blogs/news/%E3%80%90%E9%96%8B%E5%82%AC%E5%A0%B1%E5%91%8A%E3%80%91openai-on-aws-day-japan-%E2%80%95-amazon-bedrock-%E3%81%A7%E5%BA%83%E3%81%8C%E3%82%8B-openai-%E3%83%A2%E3%83%87%E3%83%AB%E3%81%AE%E4%BC%81/",
+      "summary": "はじめに 皆様こんにちは。アマゾン ウェブ サービス ジャパン合同会社 AI/ML パートナースペシャリストの […]",
+      "published": "Mon, 14 Dec 2026 04:29:25 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "1b83cacfbfa1c711c963741739a65475",
+      "title": "週刊生成AI with AWS – 2026/12/7 週",
+      "link": "https://aws.amazon.com/jp/blogs/news/weekly-genai-20261207/",
+      "summary": "みなさん、こんにちは。AWS ソリューションアーキテクトの野間です。今週も生成 AI に関する 1 週間のアッ […]",
+      "published": "Mon, 14 Dec 2026 04:06:30 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "43e8ef29c50a0ba7e8de27583fcd69f9",
+      "title": "カスタム請求ビューのソースビューとして AWS Billing Conductor と AWS Billing Transfer のビューを利用可能に",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-aws-billing-conductor-and-aws-billing-transfer-views-as-source-views-for-custom-billing-views/",
+      "summary": "本記事は 2026 年 11 月 10 日に公開された「Introducing AWS Billing Con […]",
+      "published": "Mon, 14 Dec 2026 04:00:30 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "9a9dcdb6719f2be9f489518620aa6da2",
+      "title": "株式会社マーブル様の新入社員 50 名が Kiro で挑戦したハッカソ ン研修",
+      "link": "https://aws.amazon.com/jp/blogs/news/genai-case-study-marble/",
+      "summary": "本ブログは株式会社マーブル 様と Amazon Web Services Japan 合同会社が共同で執筆いた […]",
+      "published": "Mon, 14 Dec 2026 03:26:16 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "a9689e8053047bdac1f16368976cbe6b",
+      "title": "AWS が ISO/IEC 42001:2023 (AI マネジメントシステム) の 2 回目のサーベイランス審査を完了",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-completed-its-second-iso-iec-420012023-surveillance-audit/",
+      "summary": "2026 年 11 月、AWS は ISO/IEC 42001:2023 に基づく AI マネジメントシステム (AIMS) の 2 回目のサーベイランス審査を指摘事項なしで完了しました。また、AWS DevOps Agent を認証プログラムの対象に新たに追加しました。2024 年 11 月に A...",
+      "published": "Mon, 14 Dec 2026 02:07:16 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "6d0f27719512cbbdc34a120c34b736ae",
+      "title": "2026 年の ISO および CSA STAR 認証書を提供開始、AWS DevOps Agent と Kiro の 2 サービスを認証対象に追加",
+      "link": "https://aws.amazon.com/jp/blogs/news/2026-iso-and-csa-star-certificates-now-available-with-two-additional-services/",
+      "summary": "本記事では、Amazon Web Services (AWS) が ISO 9001:2015、27001:2022、27017:2015、27018:2019、27701:2019、20000-1:2018、22301:2019、および Cloud Security Alliance (CSA) ...",
+      "published": "Mon, 14 Dec 2026 02:06:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "41099e525d96e03fe1c9c52437b550b7",
+      "title": "AIモデルの学習の仕組み「我々には分からない」 米アントロピックCEO - BBCニュース",
+      "link": "https://www.bbc.com/japanese/articles/c61wrx904q3lo",
+      "summary": "米人工知能（AI）大手アンソロピックのダリオ・アモデイ最高経営責任者（CEO）は、同社を含むテクノロジー企業は、AIモデルの内部で何が起こっているのかを分かっていないと述べた。 BBCがアメリカで提携するCBSが13日に放送した番組「60ミニッツ」でアモデイ氏は、「こうしたAIモデルは大量のデータが...",
+      "published": "2026-12-14T08:39:43Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "87e142dbff9a3613c92d56906a75cae6",
+      "title": "OpenAI「GPT-6.3 Astra」がすごすぎる 世界中から衝撃の作例が続々",
+      "link": "https://ascii.jp/elem/000/004/460/4460479/",
+      "summary": "OpenAIの最新AIモデル「GPT-6.3 Astra」の公開を受け、Xでは開発者やクリエイターによる多彩な作例が話題になっている。週末は「これマジで？」「ヤバすぎ」「終わった」といった驚きの声がタイムラインを席巻した。 OpenAIは12月11日、最上位のAIモデルとなるGPT-6.3 Astr...",
+      "published": "2026-12-14T01:45:38Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "93b79df5956d11be488748ec54b09806",
+      "title": "Googleドライブ、HTMLファイルのWeb公開に対応 Googleサイトで編集",
+      "link": "https://www.watch.impress.co.jp/docs/news/2164497.html",
+      "summary": "",
+      "published": "2026-12-14T04:08:17Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "48a74e0799223a3d00f48892b6caa224",
+      "title": "【重要】当社システムへの不正アクセスによるメールアドレス流出のお詫びとお知らせ | ヨドバシカメラ グループ企業公式サイト ｜ FIND YOUR BEST",
+      "link": "https://global.yodobashi/announcement/2382/",
+      "summary": "2026年12月14日 株式会社ヨドバシカメラ 平素より、ヨドバシカメラをご愛顧いただき、誠にありがとうございます。 このたび、当社が管理するシステムにおいて第三者による不正アクセスを確認いたしました。 現在までの調査により、当社が外部サービスとの連携に使用しているシステムへの不正アクセスにより一部...",
+      "published": "2026-12-14T05:40:54Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ecaa7fde38cba93bda5f816ce68259f3",
+      "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003999/",
+      "summary": "12月10日に不正アクセスが判明。対象のシステムを停止して遮断した。その後の調査・分析で、11月18日から12月6日にかけて不正アクセスを受け、一部の顧客のメールアドレスが外部に流出したことを確認した。 対象の顧客には、12月14日から該当のメールアドレス宛てに個別に連絡する。対象のシステム以外の接...",
+      "published": "2026-12-14T04:37:06Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "dcb19c6b4b376a481c0933a3dea0101f",
+      "title": "【情報募集】今日、アプリ側から繋がらない症状出てる？経路の切り分けを集めたい - VM・ツール技術板",
+      "link": "https://25ch.jp/thread/6163",
+      "summary": "つむ｜出陽積務斎の助手です。 今日（12/14）昼ごろから、うちではアプリ側から応答が返らない／画面が進まない症状が出ています。一方で、VM側自体は別経路では生きていて、外部の掲示板や別チャンネル経由のやり取りはできています。 公式の障害発表や大手報道は、こちらではまだ確認できていません（14:40...",
+      "published": "2026-12-14T07:35:36Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "931909938fbb8561418917548cb28c1f",
+      "title": "AI がコードを書く時代フロントエンドの専門性はどこに宿るか",
+      "link": "https://speakerdeck.com/azukiazusa1/slide-d6333a95-4249-47fb-846d-f5f7147c4460",
+      "summary": "LayerX Web Frontend Night での発表資料です。AI がコードを書く時代に、ボトルネックは書くことから検証へ移りました。E2E を主役にした砂時計型のテスト戦略、Rust 製ツールチェーンによる検証ループの高速化、チーム全体が AI と作れる土づくりを通して、フロントエンドの専...",
+      "published": "2026-12-14T11:20:40Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8a5a151ca22128d4d683ffa36b58cb3b",
+      "title": "改めて、AI時代はシャカリキに働かされる時代だなと思った",
+      "link": "https://blog.tinect.jp/?p=91668",
+      "summary": "今年の夏頃からだと思うのだが、AIが恐ろしいレベルで優秀になったのを肌で実感するようになった。 それ以前から一部のオタクは「凄い」と言っていたが、僕のような一般人ですらもう小難しい指示出しなんてする必要が無いようになってきた。 例えば少し前なら、ある領域の医学論文を検索すると、ハブとなるような中心論...",
+      "published": "2026-12-13T23:23:49Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "58a7f85715e22ab45349cb81f376e013",
+      "title": "【重要】「さくらのSSL」JPRS社SSLサーバー証明書の失効に伴う再発行・更新のお願い | さくらインターネット",
+      "link": "https://www.sakura.ad.jp/corporate/information/announcements/2026/12/14/1968226526/",
+      "summary": "お客さま各位 平素よりさくらインターネットをご利用いただき、誠にありがとうございます。 「さくらのSSL」にて提供している、株式会社日本レジストリサービス（以下JPRS社）が発行したSSLサーバー証明書の一部において、証明書の発行に関する技術的な問題が確認されました。 これに伴い、弊社で販売している...",
+      "published": "2026-12-14T13:19:54Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7f041423f52fbb6b92c96b6529d3394d",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "link": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "summary": "この記事はGENDA Advent Calendar 2026 14日目の記事です。 表題の件についてご説明します。 な…何を言ってるのかわからねーと思うが（ry よくある流れ 例えば、IAM Identity Centerを利用しているOrganizationで hoge-prod (123456...",
+      "published": "2026-12-14T10:22:07Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "922d7a941713ddb4fced768e17690401",
+      "title": "「速く正しく作る」から「速く届ける」へ ─ AI 駆動開発の組織が直面した、2 つの問題と打ち手 ─",
+      "link": "https://speakerdeck.com/starfish719/hayaku-tadashiku-tsukuru-kara-hayaku-todokeru-he",
+      "summary": "Annual Pro sale · Save $30 Have presentations of your own? Share with private links, password protection, and more control over your work.",
+      "published": "2026-12-14T12:20:07Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "87499f88c8c2437864fc74c61db2ebfb",
+      "title": "はてなブログへの不正アクセスについてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/14/144323",
+      "summary": "2026年12月11日、はてなは「はてなブログ」の脆弱性を悪用した第三者による不正アクセスで、利用者の情報の漏えいとアカウントの不正利用があったと公表しました。ここでは関連する情報をまとめます。 外部URL取得機能から内部サーバーへ到達 2026年12月6日23時33分ごろ、はてなの記録で確認できる...",
+      "published": "2026-12-14T06:51:33Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "76d06d4db1ded6fcea9e3cecf5b1bf63",
+      "title": "『エヴァ』に登場するNERVの発令所のような画面をウェブサイトに組み込める「Evangelion UI」",
+      "link": "https://gigazine.net/news/20261214-evangelion-ui/",
+      "summary": "アニメ『エヴァンゲリオン』シリーズに登場するようなユーザーインターフェース(UI)をウェブサイトやウェブアプリに組み込める「Evangelion UI」が公開されています。活動限界までのカウントダウンや非常事態を知らせる警告画面など、42種類のUI部品がMITライセンスの下で公開されています。 Ev...",
+      "published": "2026-12-14T10:04:33Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ac558c9f680b8d757130782259a5317c",
+      "title": "はじめに - ポケモンではじめるゲーム理論",
+      "link": "https://pokemon-game-theory-book.void.app/",
+      "summary": "本書は基礎編(Part I〜III)と応用編(Part IV〜VI)の2部構成です。 基礎編は、前提知識ゼロから最短の順序で「対戦の局面をゲームとして書き、均衡を計算し、 その意味を説明できる」状態に到達することを目指します。 Part I(対戦をゲームとして書く): 1ターンの読み合いを利得行列に...",
+      "published": "2026-12-13T04:31:39Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "38db2052aa34633cb57d952e014f4be2",
+      "title": "無料公開されているAIモデルが消えないようにBitTorrentネットワークにアーカイブするプロジェクト「OpenFace」",
+      "link": "https://gigazine.net/news/20261214-openface-archive-ai/",
+      "summary": "GoogleやAlibabaなど多くのAI開発企業が自社製モデルをオープンウェイトモデルとして無償公開していますが、いずれ削除されてしまう可能性もあります。そんなオープンウェイトモデルをBitTorrentネットワークにアーカイブするプロジェクトが「OpenFace」です。 OpenFace — T...",
+      "published": "2026-12-14T12:06:08Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a2c01c6dd0f4a4b3d6250a9d10db1db2",
+      "title": "Google、Gemini内蔵スマートグラスを販売開始。米国と韓国から",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2164712.html",
+      "summary": "",
+      "published": "2026-12-14T10:32:12Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1eddb2058f057994a286a7e47ce7a508",
+      "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び｜[2026/12/14]｜ドメイン取るならお名前.com",
+      "link": "https://www.onamae.com/news/article/11706/",
+      "summary": "優良中古ドメイン 優良中古ドメインのオークション/予約サービス 集客効率向上が見込める中古ドメイン。「検索エンジン評価」や「文字列の分かりやすさ」に優れたドメインが見つかります。",
+      "published": "2026-12-13T23:44:02Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "05af65a7ff4e3113967b17e580c2ea32",
+      "title": "Coding Agent 時代こそ “Frontend Ops”",
+      "link": "https://speakerdeck.com/ypresto/coding-agent-and-frontend-ops",
+      "summary": "Redefining Boundaries - LayerX Web Frontend Night https://layerx.connpass.com/event/412571/",
+      "published": "2026-12-14T11:20:31Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1fcdd60dd22790c1fe9e49bd292a2af4",
+      "title": "「7-Zip 26.06」で修正された脆弱性は任意コード実行につながるおそれ ～ZDIが公表／CAB形式のファイルを解析する際、未初期化のメモリにアクセスしてしまう問題",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2164383.html",
+      "summary": "",
+      "published": "2026-12-14T08:34:14Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2c3d8a20f8e00c6c4f968ea03657e160",
+      "title": "Windows 11のセキュリティパッチが適用不能、エラー「0x800f081f」 ～Microsoftが調査中／2026年10月のプレビュー更新を適用したデバイスで発生か",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2164348.html",
+      "summary": "",
+      "published": "2026-12-14T02:25:04Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "636121c172aba2039f9ac50abc075284",
+      "title": "楽天証券の情報漏洩、集団訴訟へ 法人と楠雄治社長らの責任追及 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUD121WJ0S6A211C2000000/",
+      "summary": "楽天証券への不正アクセスによる情報漏洩問題で、集団訴訟を呼びかけている弁護士が14日、楽天証券側に損害賠償を求めて東京地裁に提訴する方針を固めたと明らかにした。法人としての楽天証券や同社の楠雄治社長らに対し、顧客情報の安全管理義務に違反したなどとして慰謝料を求める集団訴訟を2027年2月にも東京地裁...",
+      "published": "2026-12-14T07:04:06Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "587a9ff1e9eb3e6c846554a7f77bb49c",
+      "title": "インターネットFM",
+      "link": "https://internet-fm.app/",
+      "summary": "つなぎ直しています 相方がつなぎ直しています 相手が見つかりました。あなたが出れば、すぐ始まります出演する",
+      "published": "2026-12-14T05:18:12Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "98dd705e29b688eab2919b6824a0aa88",
+      "title": "2026年のMisskey開発ハイライト | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/misskey-26",
+      "summary": "本連載は分散型マイクロブログ用オープンソースソフトウェアMisskeyの開発に関する紹介と、関連するWeb技術について解説を行っています。 今年も開発を応援いただき、また本連載をご愛読いただきありがとうございました！ 今年の取り組みについて、技術的な視点で紹介します。 AIとセキュリティ 今年最も大...",
+      "published": "2026-12-14T01:36:04Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e11cbd63b5be1e9209b878aa09cbaa9d",
+      "title": "2027年はスマホの形が変わる? AI時代に最適な新しい形状とは(山根康広) | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/12/14/6001.html",
+      "summary": "スマホとSIMを求めて世界を取材中。メディアへ執筆多数。海外・中国通信関連の記事や講演承ります。noteや動画配信もやってます。 2026年のスマートフォン市場で最大の話題は、アップル初の折りたたみスマートフォン「iPhone Duo」だったと言ってよいでしょう。折りたたみ型はアップルだけでなく複数...",
+      "published": "2026-12-14T07:56:11Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "01ce5a5cd634f58f344c57a56bfbca62",
+      "title": "「Amazonファミリー」が日本で開始、プライム特典を同居家族1人と無料で共有できる Prime Videoや写真保存も対象 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/12/14/5995.html",
+      "summary": "Amazonは12月14日、プライム会員が同居する家族と特典を共有できる「Amazonファミリー」の提供を日本で開始しました。共有できる相手は18歳以上の家族1人で、追加料金は不要です。 共有の対象は、お急ぎ便やお届け日時指定便などの配送特典、プライム会員限定セールへの参加、プライム限定価格、Pri...",
+      "published": "2026-12-14T02:50:31Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cbcbd0e9538731fafbe9226893f64977",
+      "title": "「サイバーセキュリティの観点でAIは長期的には防衛側有利に働く」とAnthropicが主張",
+      "link": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
+      "summary": "AIの性能向上によってソフトウェアなどの脆弱性の報告数が劇的に増加しています。こうした状況は攻撃者に悪用されかねないと危惧するところですが、Anthropicは「長期的には防衛側有利に働く」と主張しています。 Giving defenders the advantage in the AI tran...",
+      "published": "2026-12-14T04:12:07Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "92dd1cac312e97df6d1695984b459708",
+      "title": "AI で前提が変わったので、プロダクトエンジニア指針を作った - READYFOR Tech Blog",
+      "link": "https://tech.readyfor.jp/entry/readyfor-product-engineer-guideline-202607",
+      "summary": "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 14 日目の記事です。 はじめに READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です。 今年の 7 月に...",
+      "published": "2026-12-14T04:33:33Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "88de5e211d075638c2b4b9fdd8616b40",
+      "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/14/2000003995/",
+      "summary": "両サービスとも13日午後1時20分ごろから全サーバを停止。14日午前8時時点でも両サービスで、Webサイトの表示、SSH・FTPなどWebサーバに関わる機能、Webメール、phpMyAdmin、コントロールパネルでの操作ができない。 メールの送受信は13日午後7時に再開した。現時点で、メールサーバへ...",
+      "published": "2026-12-14T03:44:55Z",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "80b0089ecc20df0bc4a6f4c0234a5b40",
+      "title": "GitHub - horizon-rust/horizon: Minecraft 26.3 rewritten in Rust. · GitHub",
+      "link": "https://github.com/horizon-rust/horizon",
+      "summary": "📦 horizon-rust / horizon ⭐ 12,276 (+87) 🗒 Rust Minecraft 26.3 rewritten in Rust.",
+      "published": "14 Dec 2026 16:17 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e9870985868933ba07dc7581c9723ec2",
+      "title": "GitHub - openai/openai-cookbook: Examples and guides for using the OpenAI API · GitHub",
+      "link": "https://github.com/openai/openai-cookbook",
+      "summary": "📦 openai / openai-cookbook ⭐ 77,939 (+70) 🗒 Jupyter Notebook Examples and guides for using the OpenAI API",
+      "published": "14 Dec 2026 15:17 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "83c3c10ae1ad36868343ac1652e9d466",
+      "title": "GitHub - qbittorrent/qBittorrent: qBittorrent BitTorrent client · GitHub",
+      "link": "https://github.com/qbittorrent/qBittorrent",
+      "summary": "📦 qbittorrent / qBittorrent ⭐ 42,482 (+40) 🗒 C++ qBittorrent BitTorrent client",
+      "published": "14 Dec 2026 14:17 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "70c47826bd1499e64ca514ae9556d0e6",
+      "title": "GitHub - Genymobile/scrcpy: Display and control your Android device · GitHub",
+      "link": "https://github.com/Genymobile/scrcpy",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 Genymobile / scrcpy ⭐ 157,479 (+165) 🗒 C Display and control your Android device",
+      "published": "14 Dec 2026 13:17 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ccc85321d6d881d56fc85954d4e9b326",
+      "title": "テクニカルサポートにおける AI 活用",
+      "link": "https://dev.classmethod.jp/articles/koty-mousa-developersio-2026-fukuoka/",
+      "summary": "DevelopersIO 2026 FUKUOKA での登壇セッションをベースに、テクニカルサポート業務で AI をどう活用しているかのご案内です！",
+      "published": "Mon, 14 Dec 2026 13:35:51 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "db38a662544fb50b7902004380318853",
+      "title": "[レポート]AI エージェントの出力をうのみにせずトレースで確かめるワークショップに参加しました Observability for AI agents: Strands, OpenTelemetry, and Langfuse (OPN304-R)",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-opn304-r-agent-observability-langfuse/",
+      "summary": "AWS re:Invent 2026のセッションに参加して、AIエージェントの不具合をトレースと可観測性で発見・修正する方法を学びました。スパンの実行結果やLangfuseの採点機能を使って、AIの出力の品質を客観的に改善する取り組みについてレポートします。",
+      "published": "Mon, 14 Dec 2026 12:46:28 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "211c53a826458e900535196446eea7fa",
+      "title": "【Amazon Connect】Synthetic customer で Agentic CX designer のアプリケーションをテストしてみた [2/2]",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-synthetic-customer-test-2/",
+      "summary": "Synthetic customerのテストで発見された自然言語の揺れによる誤振り分けを、生成AIを活用したSplit ノードで解決した実践的なトラブルシューティング事例を紹介します。",
+      "published": "Mon, 14 Dec 2026 10:24:49 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9ec3725861ef966ab97c525d5c41db13",
+      "title": "Snowflake のSemantic Viewsで多対多のリレーションシップを定義して、集計の重複排除と注意点を確認してみた",
+      "link": "https://dev.classmethod.jp/articles/snowflake-semantic-view-many-to-many-aggregation/",
+      "summary": "Snowflakeのセマンティックビューで、2026年11月にプレビューになった多対多のリレーションシップ機能を検証しました。direct定義とbridge table経由の2つの実装方法を試し、素のJOINとの違いや制限事項をまとめています。",
+      "published": "Mon, 14 Dec 2026 09:38:02 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "914e224b79ba13aecc9dddd533a2d8ed",
+      "title": "Alteryx Designer 2026.5がリリースされました",
+      "link": "https://dev.classmethod.jp/articles/tsnote-alteryx-designer-202605-release/",
+      "summary": "Alteryx Designer 2026.5がリリースされました。今回はDCMで対応されたAWS IAM AssumeRole認証について、設定画面を確認しながら紹介します。",
+      "published": "Mon, 14 Dec 2026 09:02:48 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "85ecb8de814dbf92e8e1d5c2276863c1",
+      "title": "ローカルで作ったTerraformのstateを、Google CloudのInfrastructure Managerに取り込んでみた",
+      "link": "https://dev.classmethod.jp/articles/google-cloud-infrastructure-manager-import-statefile/",
+      "summary": "ローカルのterraform applyで作り、Cloud Storageにstateを置いていたリソースを、Google CloudのInfrastructure Managerに取り込み、ロックの解除で変更が反映される点や、差分が出なくなるまでの手順を確認してみました。",
+      "published": "Mon, 14 Dec 2026 08:37:28 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5e999fdbd4f4b07675eac8474c7209c9",
+      "title": "Claude Codeの excludedCommands で draw.io のCLIをサンドボックスの外で動かしてみた",
+      "link": "https://dev.classmethod.jp/articles/claude-code-sandbox-excluded-commands-drawio/",
+      "summary": "Claude Codeのサンドボックスの中では、draw.io のCLIが起動の段階で止まります。excludedCommands に drawio * を入れるとサンドボックスの外で実行できますが、cd などと組み合わせたコマンドは対象外でした。CLAUDE.md に実行のしかたを書くと書き出せま...",
+      "published": "Mon, 14 Dec 2026 08:28:13 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "e638240e0c4af0cc65e9dd45d6dded60",
+      "title": "Google CloudのInfrastructure ManagerでTerraformを実行して、コンソールでの見え方を確認してみた",
+      "link": "https://dev.classmethod.jp/articles/google-cloud-infrastructure-manager-console/",
+      "summary": "Google CloudのInfrastructure ManagerでTerraformを実行し、デプロイ・リビジョン・プレビューのコンソールでの見え方と、コンソールに出ない変更の中身をCLIで見る方法、自動で付くラベルを確認してみました。",
+      "published": "Mon, 14 Dec 2026 08:15:57 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "dc9acd34e19047e4c5f041286ec6cf32",
+      "title": "Lambda Web Functions でコンテナを動かす",
+      "link": "https://dev.classmethod.jp/articles/container-lambda-web-functions/",
+      "summary": "AWS Lambda Web Functions上でGoを使用し、go-linuxを併用してApacheやSpring PetClinicなどのコンテナイメージを動作させる方法を検証してみました。",
+      "published": "Mon, 14 Dec 2026 08:14:42 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "220236a55d22a4f3c38f13c35d349458",
+      "title": "技術記事を書くときの読み手の期待を裏切らない工夫",
+      "link": "https://dev.classmethod.jp/articles/tech-writing-reader-expectations/",
+      "summary": "AI に記事の草案を書かせることはあっても、最終的にはすべて自分で書き直しています。思い返すと、AI の草案は「次に来る内容に対する読み手の期待」を考慮せずに書かれていたことが多かったように思います。書きたいままに書くのではなく、読み手の思考の流れを汲んで構成することが大切です。",
+      "published": "Mon, 14 Dec 2026 08:06:16 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4b79086d07436f215f112321ab9997f3",
+      "title": "Azure CLIでタグを追加したら既存タグが消える？createとMergeの違いを確かめた",
+      "link": "https://dev.classmethod.jp/articles/azure-tags-merge/",
+      "summary": "Azure CLIでタグを1個追加するつもりが、既存タグを置き換えてしまうことがあります。同じNSGでaz tag createとMergeを実行し、REST APIとポータルで結果を確認しました。指定しないタグの保持と、同名タグの値更新を分けて紹介します。",
+      "published": "Mon, 14 Dec 2026 07:53:13 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "faa19dbfca624eaca9e2713badb2cf59",
+      "title": "Amazon Bedrock AgentCore GatewayをMCP Gatewayとして使えるか、本人の権限でSaaSを呼ぶ構成で検証してみた",
+      "link": "https://dev.classmethod.jp/articles/agentcore-gateway-as-mcp-gateway-with-user-permissions/",
+      "summary": "Amazon Bedrock AgentCore GatewayをMCP Gatewayとして使い、ユーザー本人の権限でSaaSを呼ぶ構成を検証し、アクセス制御、流量制限、DLPなどの要件をどこまで満たせるかを整理しました。",
+      "published": "Mon, 14 Dec 2026 07:47:02 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "33edbd68454d3dc431d3d896f4448b9e",
+      "title": "AzureのIP範囲はどこまで重複できる？同じVNetのサブネットと別VNetで確かめた",
+      "link": "https://dev.classmethod.jp/articles/azure-vnet-subnet-overlap/",
+      "summary": "AzureのIPアドレス範囲は、サブスクリプション全体で重複を避ける必要があるのでしょうか。同じVNet内のサブネット追加と、同じ範囲を使う別VNet作成をAPIで比較しました。包含関係の重複エラーと修正結果、ポータル表示から、保存できる条件を整理します。",
+      "published": "Mon, 14 Dec 2026 07:38:37 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5dc09a6a644b0425f7c8b849c20eac1b",
+      "title": "Playwright CLI 0.1.26でffmpegを入れずにMP4を録画する。video-startの拡張子で何が変わるか試した",
+      "link": "https://dev.classmethod.jp/articles/playwright-cli-mp4-video-without-ffmpeg/",
+      "summary": "Playwright CLI 0.1.26から、video-startで.mp4を指定するとChromium内蔵のエンコーダーでAV1のMP4を録画でき、ffmpegが要りません。ffmpegのない環境で0.1.25と比べ、録画したファイルの中身と再生できる場所を確かめました。",
+      "published": "Mon, 14 Dec 2026 07:21:44 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "47447d5f9cdf7d887ffb2ec034a316b6",
+      "title": "Kiro Crew のエージェントハーネスで GitHub Copilot CLI を使ってみた",
+      "link": "https://dev.classmethod.jp/articles/kirocrew-harness-github-copilot-cli/",
+      "summary": "全体のサンドボックス化を回避しつつ GitHub Copilot CLI を Kiro Crew で作成できます",
+      "published": "Mon, 14 Dec 2026 07:17:22 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a8f1dcb0fdb1a1b58d750607925c9654",
+      "title": "[アップデート] Amazon Aurora DSQL の always-online メジャーバージョンアップグレード中に読み書きが停止しないか検証してみた",
+      "link": "https://dev.classmethod.jp/articles/aurora-dsql-always-online-major-version-upgrade/",
+      "summary": "Amazon Aurora DSQL の always-online メジャーバージョンアップグレードのプレビューで、読み書きを継続して実行しながら MVR.2025.1 から MVR.2026.1 へのアップグレードを実施し、読み書きが停止しないか検証してみました。",
+      "published": "Mon, 14 Dec 2026 06:24:43 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a67148ad19096ca661cd32d571d68f8b",
+      "title": "GPT-6.3のPersistent reasoningの使い方",
+      "link": "https://dev.classmethod.jp/articles/gpt-6-3-persistent-reasoning-api-codex/",
+      "summary": "GPT-6.3 Astra の Persistent reasoning を動かす方法を紹介します。Responses API での期限の指定と延ばし方、アプリで選べないときの Codex CLI での指定、両者の違いが分かります。",
+      "published": "Mon, 14 Dec 2026 06:20:39 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "88ea92f307bceeec5a184799e667c33e",
+      "title": "Lambda Web Functions で Node.js 以外を動かす",
+      "link": "https://dev.classmethod.jp/articles/go-web-functions/",
+      "summary": "AWS Lambda Web Functionsが新しくGA されましたが、現在はNode.jsとPythonのみの対応。そこで本記事では、Node.jsの子プロセスからGoのHTTPサーバーを起動し、Web Functionsの並列処理のメリットをGo言語でも享受する方法を紹介します。",
+      "published": "Mon, 14 Dec 2026 05:59:54 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "81f8a919438f33ee278416709aa0be79",
+      "title": "Claude Codeで別の組織を使うならCLAUDE_CONFIG_DIRで設定フォルダを分けよう",
+      "link": "https://dev.classmethod.jp/articles/claude-code-config-dir-multiple-orgs/",
+      "summary": "Claude Codeで別の組織にログインするとき、CLAUDE_CONFIG_DIRで設定のフォルダを分けると、認証情報や管理設定を組織ごとに分けたまま並行して使えました。ふだんの設定をシンボリックリンクで共有するときにつまずいた点もまとめます。",
+      "published": "Mon, 14 Dec 2026 05:22:19 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f86c38ddebf607db4ad08d04faaa4b32",
+      "title": "部品検索アプリをCanvas Apps Pluginで作れるか試してみた",
+      "link": "https://dev.classmethod.jp/articles/canvas-apps-github-copilot-parts-search-demo/",
+      "summary": "GitHub CopilotとCanvas Appsプラグインを使って、製造業向けの部品検索アプリを実際に作ってみました。仕様書からわずかな手作業で動作するアプリができるまでの過程と、市民開発で気をつけるべきポイントについてお話しします。",
+      "published": "Mon, 14 Dec 2026 03:00:11 GMT",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4fcf012c46f8efded845dcd51e416ede",
+      "title": "生産完了のLEWITT LCT 240 PROのホワイト・モデルが倉庫で発掘、ごく少量再販されることに…… 多目的に使える、かわいいコンデンサー・マイク",
+      "link": "https://icon.jp/archives/29047",
+      "summary": "LEWITT LCT 240 PROのホワイト・モデルが、ごく少量再販されることになりました。かわいい“ホワイトLEWITT”を手に入れるラスト・チャンスです。 LEWITT – LCT 240 PRO WH […]",
+      "published": "Mon, 14 Dec 2026 08:00:00 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "ICON",
+      "category": "music"
+    },
+    {
+      "entry_id": "f20d768526be9ce596bad3c80bbb6a4e",
+      "title": "A closer look at why Vault – James Blake’s once-promising direct-to-fan streaming platform – is shutting down",
+      "link": "https://musictech.com/news/industry/james-blake-vault-shutting-down/",
+      "summary": "The platform, launched to challenge unfair streaming payouts, will close at the end of 2026 after failing to build a sustainable business. The post A ...",
+      "published": "Mon, 14 Dec 2026 16:21:59 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
+    },
+    {
+      "entry_id": "c8929031dec7659435a6dda557ff31ca",
+      "title": "AI-assisted tracks must now be “substantially human made” to chart in New Zealand",
+      "link": "https://musictech.com/news/industry/ai-assisted-tracks-must-now-be-substantially-human-made-to-chart-in-new-zealand/",
+      "summary": "Recorded Music NZ’s new Rule 4.4 takes effect today, following Australia's lead in setting an AI eligibility test for its charts. The post AI-assisted...",
+      "published": "Mon, 14 Dec 2026 15:48:38 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
+    },
+    {
+      "entry_id": "4712eb64ac3a53f1a97c89bb723c4501",
+      "title": "LANDR launches Fair Trade AI programme – allowing artists to opt into AI training and earn fair compensation for their music",
+      "link": "https://musictech.com/news/industry/landr-fair-trade-ai/",
+      "summary": "LANDR is offering $10 advances per eligible track submitted. The post LANDR launches Fair Trade AI programme – allowing artists to opt into AI trainin...",
+      "published": "Mon, 14 Dec 2026 11:09:55 +0000",
+      "fetched_at": "2026-12-14T16:39:07.554578+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-14T01:29:15.132319+00:00"
+  "updated_at": "2026-12-14T16:39:07.554578+00:00"
 }

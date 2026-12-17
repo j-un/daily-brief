@@ -1,26 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "0cd950ea3723ee66751362d355e62ed5",
-      "title": "急増する bot に、AWS WAF でどう向き合ったか - Uzabase for Engineers",
-      "link": "https://tech.uzabase.com/entry/2026/12/10/134619",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 急増する bot に、AWS WAF でどう向き合ったか",
-      "published": "16 Dec 2026 02:55 +0000",
-      "fetched_at": "2026-12-16T06:51:38.595288+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
-      "entry_id": "2c7ad00bf4802c482a199bfe30a2d215",
-      "title": "2026年、NewsPicksの年間AWSコストを予算内に保つためにやったこと - Uzabase for Engineers",
-      "link": "https://tech.uzabase.com/entry/2026/12/10/174500",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 2026年、NewsPicksの年間AWSコストを予算内に保つためにやったこと",
-      "published": "16 Dec 2026 01:55 +0000",
-      "fetched_at": "2026-12-16T06:51:38.595288+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "1c52570e17adf99967d98e1f6fe6aacf",
       "title": "LINE Developer Community は「L-Developer Community」として活動を続けます｜LINE Developer Community",
       "link": "https://note.com/linedc/n/ndda490783fce?app_launch=false",
@@ -859,7 +839,387 @@
       "fetched_at": "2026-12-17T07:56:23.440649+00:00",
       "feed_name": "CDM Create Digital Music",
       "category": "music"
+    },
+    {
+      "entry_id": "377981894879489f5441a0d76bf7362c",
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry | CNCF",
+      "link": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "published": "17 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e44d2b4075721ac44e7533a14e510f4d",
+      "title": "Is your language runtime part of the app or part of the platform? | CNCF",
+      "link": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Is your language runtime part of the app or part of the platform?",
+      "published": "17 Dec 2026 08:55 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d8064bf9e42383a3065c990b0fb592d4",
+      "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+      "link": "https://news.ycombinator.com/item?id=50933620",
+      "summary": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm ...",
+      "published": "Thu, 17 Dec 2026 10:19:50 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "75dad829bd0bc00791858037c32f6225",
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for ...",
+      "published": "Thu, 17 Dec 2026 09:18:12 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "36862b914ce508e976f84efcf97438bb",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "summary": "Article URL: https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/ Comments URL: https://news.ycombinator.com/item?id=5093...",
+      "published": "Thu, 17 Dec 2026 05:55:27 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7752fb865a66fe3e7f875a1a14489b35",
+      "title": "A woman buried in France 23k years ago carried Siberian DNA",
+      "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+      "summary": "Article URL: https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ic...",
+      "published": "Thu, 17 Dec 2026 01:49:38 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9067184443066606628a8723df28d207",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/...",
+      "published": "Wed, 16 Dec 2026 20:07:25 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "542c45d3c00fd9664becc064e496dc96",
+      "title": "AWS Ops Agent for FinOps (プレビュー): AWS Organizations 内の組織全体のコストを分析し、AWS Ops Agent にコストに関する質問をする",
+      "link": "https://aws.amazon.com/jp/blogs/news/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent/",
+      "summary": "2026 年 12 月 14 日、AWS FinOps Agent は、AWS Ops Agent ファミリー […]",
+      "published": "Thu, 17 Dec 2026 08:35:09 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "d7fb793bcef487edfc34fb3c39eaf8de",
+      "title": "AI駆動開発実践ガイドブック",
+      "link": "https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/e2a06143-ed29-4f1d-9c31-0f06fca67afc/d6556305/20261217_resources_standard_guidelines_guideline_01.pdf",
+      "summary": "DS-930 デジタル社会推進実践ガイドブック AI 駆動開発実践ガイドブック ― AI を活用した政府情報システム開発の実践的な指針 ― 2026 年（令和 8 年） デジタル庁 戦略・組織グループ Informative 改定履歴 改定年月日 版 改定内容 2026年12月17日 1.0 初版公...",
+      "published": "2026-12-17T06:08:15Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "231c6502aa99178df6dfb7bbca4b6537",
+      "title": "Gmailで外部のメールアドレスを差出人とする機能の終了が撤回",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2165702.html",
+      "summary": "",
+      "published": "2026-12-17T08:07:05Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7017baf5c824ac67bde92c87eb781534",
+      "title": "盗難トレーラーから2億ドル超のエヌビディア半導体発見 | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261217de93195",
+      "summary": "アメリカ西部のカリフォルニア州で、警察が、盗難に遭ったトレーラー2台から半導体大手エヌビディアの半導体を発見しました。積んでいた半導体の推定価格はあわせて2億ドル、日本円にして320億円を超えるという…",
+      "published": "2026-12-17T09:17:10Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "030a37bc252bf0d398071b4933a6805d",
+      "title": "AI 時代前後に公開された脆弱性 2 万件ずつ分析してみた",
+      "link": "https://www.mechanica-inc.com/slides/20261216-ai-era-vulnerability-causes/",
+      "summary": "AI の前と後 5,000 10,000 15,000 2020 年 2021 年 2022 年 2023 年 2024 年 2025 年 2026 年 月平均 2,363 件 月平均 14,244 件 公開された脆弱性（件／月） 37 種類に分類 Broken Authentication Mis...",
+      "published": "2026-12-17T06:28:40Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "fedead041c6f82cb2ffb49c4d0ae5d63",
+      "title": "Rex というターミナルが最高だった",
+      "link": "https://tellme.tokyo/post/2026/12/16/rex/",
+      "summary": "Rex 自体は、waitlist に登録して public testing の頃から触ってはいた。ただ、その頃の印象は「ちょっと見た目が良くて便利なターミナル」くらいだった。それが変わったのは、12月3日に iPhone と iPad のアプリが 1.0 として出てから。 今回の記事では、Rex に...",
+      "published": "2026-12-17T12:44:13Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4f3a4468d49c6ef9aa6bc082eff75504",
+      "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀 - Qiita",
+      "link": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778",
+      "summary": "この記事は ローカル LLM Advent Calendar 2026🎄 の 18 日目の記事 です。 こんにちは、自宅サーバーのメモリを抜き差ししながらベンチマークを回し続けているアーキテクトのやまぱん！です 😅 補足コメントや質問、いいね、拡散、ぜひお願いします 🥺！ 間違っていたら 優しく 教...",
+      "published": "2026-12-17T06:36:19Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d3f150cd1d29ae948bd16369d931b412",
+      "title": "Rethinking Claude Code best practices / claude.dev Blog",
+      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "summary": "Our best practices for Claude Code have shifted a lot this year. They used to be about the prompt; you wanted to make sure that you were prompting the...",
+      "published": "2026-12-17T01:34:42Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "fb0445dec363f617fef098214056c62e",
+      "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
+      "link": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
+      "summary": "は世界で最も包括的なクラウドである AWS を利用することで、イノベーションを加速し、コストを削減して、より効率的にスケールできます",
+      "published": "2026-12-17T08:03:11Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "403ffb05027cdb3c61f79775dcc2a7f8",
+      "title": "タイムズカー運営元、行政指導に異論 「そのまま受け入れることは困難」",
+      "link": "https://japan.cnet.com/article/35256520/",
+      "summary": "委員会によると、パーク24は不正アクセスに悪用されたシステムの脆弱性を2022年ごろから把握していた。脆弱性診断で「中」や「Low」（低）などと判定されていたことや、大規模なシステム改修が必要だったことなどから、脆弱性を修正せず、代替措置も講じていなかったという。 委員会はまた、タイムズモビリティが...",
+      "published": "2026-12-17T07:00:11Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e76bc607e616f320886258db3ebad0d0",
+      "title": "AI利用？海外視察の写真“改ざん”消えた人物…議会事務局が認める 職員「自分の判断で画像を修正した」福岡県議会（KBC九州朝日放送） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/a2c6f73ba9b1f231ed3b13b0c4043327851c5c8f",
+      "summary": "2つの写真を比較これはいったい、どういうことなのでしょうか。 KBCが議会事務局に確認したところ、去年3月の韓国視察の報告書の画像を、議会事務局の職員が改ざんし、写っていた人を消していたことを認めました。 関係者によりますと、消された左端の男性は、当時、議会事務局の幹部だった安武弘光氏です。ほかに消...",
+      "published": "2026-12-17T10:02:50Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "daf0177477a03eb9ad0d4bd234c48f1f",
+      "title": "DeNA、日本語TTS「Irodori-TTS」の蒸留モデルを公開。最大7.4倍高速化",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2165629.html",
+      "summary": "",
+      "published": "2026-12-17T07:38:17Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "05a9b3442e3364a81c8173ef37b353af",
+      "title": "まかすな危険？ Safariの適応型ダークモード - ICS MEDIA",
+      "link": "https://ics.media/entry/261217/",
+      "summary": "みなさんは普段、ダークモードでウェブサイトを閲覧していますか？ 筆者はダークモードを愛用していますが、対応していないウェブサイトを開くと、画面がまぶしく感じることがあります。 2026年12月にリリースされたSafari 27.3に「適応型ダークモード（Adaptive Dark Mode）」が追加...",
+      "published": "2026-12-17T13:45:34Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b4ee77e48d3aaf0c216918b012562aeb",
+      "title": "PHP「緊急」脆弱性でサービス一時停止、官民に広がる シャドバやコドモン、図書館や消防サイトも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+      "summary": "プログラミング言語「PHP」の開発元が12月17日（日本時間）、深刻度「緊急」を含む脆弱性を修正するプログラムを同日午後11時～11時半に公開すると予告したことを受け、ゲームから公的機関のサイトまで、官民の多くのサービスが対応のために一時停止すると予告している。 PHPの「緊急」脆弱性の修正は、10...",
+      "published": "2026-12-17T08:12:55Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e922a9f0a2ac9d3e707644add4176b47",
+      "title": "AdobeがPhotoshopやLightroomの生成AI機能を一括で無効化できる設定を追加",
+      "link": "https://gigazine.net/news/20261217-adobe-generative-ai/",
+      "summary": "Adobeは2026年12月16日に、LightroomやPhotoshopなどのCreative Cloudアプリに搭載された「AIによる生成機能」をすべてオフにする新しい設定を導入すると発表しました。 Expanding choice, control and transparency over...",
+      "published": "2026-12-17T04:33:19Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a3c87700614b9fe92db4a4e35badd308",
+      "title": "Apple Vision Proの在庫がほぼすべての店舗で尽きかけとの報道、従業員からは「すでに終わった製品」との声も",
+      "link": "https://gigazine.net/news/20261217-apple-vision-pro-out-stock/",
+      "summary": "Apple初の複合現実(MR)ヘッドセットである「Apple Vision Pro」の在庫が尽きかけているとBloombergが報じています。 Apple Vision Pro: Headset Out of Stock at 99% of Stores for Online Pickup (AAP...",
+      "published": "2026-12-17T03:14:38Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "390cbf06065b95ed793451040faa8880",
+      "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
+      "link": "https://gigazine.net/news/20261217-muse-video-image/",
+      "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。 Introducing Muse Video 2 and Mus...",
+      "published": "2026-12-17T02:25:08Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "915d1ae406d3e415b034aa986769e5fc",
+      "title": "ゲームみたいに動ける世界を作れるAI「HappyOyster 1.5」が登場",
+      "link": "https://gigazine.net/news/20261217-happyoyster-1-5/",
+      "summary": "中のキャラクターをリアルタイムで動かせる世界を生成するAI「HappyOyster 1.5」がリリースされました。前モデルに比べて映像品質と動きの自然さが向上しているとのことです。 ​‬﻿⁢​⁢⁡⁡‍⁡​⁢‌⁢‬‍‍‌​⁢‍‌‬﻿‌‍﻿﻿﻿‌⁢​⁢‬⁡﻿⁣‬⁣⁣‍⁢​‬‍‌﻿‬‬⁣​⁡⁣‬‍‌﻿﻿⁡...",
+      "published": "2026-12-17T04:33:51Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3602ddd73372643bc5bde5c03f84ad7c",
+      "title": "当社が金融機関向けに提供しているシステムへの不正アクセスによるお客さま情報の漏えいについて｜SBIネオバンキングシステム株式会社",
+      "link": "https://www.sbineobanking.co.jp/news/20261217",
+      "summary": "このたび、当社が金融機関向けに提供しているバンキングアプリにおいて、第三者による不正アクセスが発生し、当該システムからデータを不正取得されたことを確認いたしました。また、不正取得されたデータには、一部のご利用者様の個人情報が含まれていたことも確認しております。 ご利用者様ならびに提供先金融機関をは....",
+      "published": "2026-12-17T09:35:21Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "941ac6feaeca0cf7e374701916d35b23",
+      "title": "バッファロー、外付けSSD最大6割値下げ 半導体バブルの最中になぜ？",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+      "summary": "バッファローは12月16日、外付けSSD30製品やカードリーダー・ライター3製品の値下げを発表した、最低でも現行価格から0.9％、最高で60.1％値下げする。いわゆる半導体バブルが指摘される中だが、調達環境の変化や企業努力によって価格見直しの余地が生まれたという。 外付けSSDでは、希望小売価格を設...",
+      "published": "2026-12-17T10:36:32Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3ea87d9ed0df870ba343de1e28547950",
+      "title": "コードレビューSkillsを作った話 - freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/freee-qa-adventcalendar-2026-day17",
+      "summary": "こんにちは。freee申告のQAを担当しているninoです。 freee QA Advent Calendar 2026 17日目です。 この記事ではエンジニアが実装したコードをレビューするSkillsについてお話しします。 税務申告とfreee申告 私がQAを担当している「freee申告」は、法人...",
+      "published": "2026-12-17T01:35:09Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bdfcafdf3ff2193ae32c95f0d599f3d",
+      "title": "自分の個人情報の流出履歴をSpotifyの年間まとめ風に振り返れる「Pwned Rewind」が登場",
+      "link": "https://gigazine.net/news/20261217-pwned-rewind/",
+      "summary": "2026年12月16日、 メールアドレスやパスワードなどの個人情報が過去に流出していないかを確認できるウェブサービス「Have I Been Pwned」に、音楽ストリーミングサービスのSpotifyが年末に公開する年間まとめ「Spotify Wrapped」のような形式で個人情報の流出履歴を振り返...",
+      "published": "2026-12-17T08:27:59Z",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "bccd4b4a288c48026919e358d3ff5b58",
+      "title": "GitHub - google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions · GitHub",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 google-gemini / gemini-skills ⭐ 5,644 (+242) 🗒 Python Skills for the Gemini API, SDK and model/agent interactions",
+      "published": "17 Dec 2026 12:17 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "374c6ff9f531cb4493aeb504b6828c05",
+      "title": "CodePipelineの実行モード（SUPERSEDED / QUEUED / PARALLEL）の違いを、3回続けて起動して確かめてみた",
+      "link": "https://dev.classmethod.jp/articles/202612-mitsuguchi-codepipeline-kensho/",
+      "summary": "CodePipeline V2の実行モード（SUPERSEDED / QUEUED / PARALLEL）を、同じパイプラインで3回連続起動して比較検証しました。ステージごとの開始・終了時刻を実測し、各モードでの実行の追い越しやキューイングの動きを明らかにします。",
+      "published": "Thu, 17 Dec 2026 14:07:27 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "7d5f4c9985764008c82805116a016ba0",
+      "title": "re:Growth 2026 大阪で「IAM for agents and workloads で大量のエージェントに身分証を配ろう」というタイトルで登壇しました #AWSreInvent #regrowth_osaka",
+      "link": "https://dev.classmethod.jp/articles/regrowth2026-osaka-iam-for-agents/",
+      "summary": "re:Invent 2026で「IAM for agents and workloads で大量のエージェントに身分証を配ろう」 というタイトルで登壇しました。IAM agent and workload identity と AWS Private CAのサービス関連モードの連携について解説しまし...",
+      "published": "Thu, 17 Dec 2026 12:58:14 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c338d30e539151eb034c675919f7809b",
+      "title": "Azureの予算で課金は止まる？1円の予算でVMを動かし、アラートまでの時間と「停止済み」VMの料金を確かめた",
+      "link": "https://dev.classmethod.jp/articles/azure-budget-spending-limit/",
+      "summary": "Azureの予算を超えても課金は止まりません。1円の予算でVMを動かし、アラートが出るまでの時間、予算を超えた後のVMの起動、停止（割り当てあり）の料金を確かめました。予算と支出制限の違いと、個人検証での使い方も整理します。",
+      "published": "Thu, 17 Dec 2026 12:36:59 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "53a2d3b2f733041fd079aa243bfc92ea",
+      "title": "ゲームのプレイ映像をプレイヤーの端末からAmazon IVSに直接送って配信してみた",
+      "link": "https://dev.classmethod.jp/articles/game-client-video-amazon-ivs-api-gateway/",
+      "summary": "プレイヤーのMacで描いたゲームの画面をffmpegでエンコードし、Amazon IVSに直接送って配信しました。ストリームキーはAPI GatewayとLambdaで作ったAPIから受け取り、プレイヤーの端末にキーを渡すときの本番での扱いも考えてみました。",
+      "published": "Thu, 17 Dec 2026 12:23:48 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d97f98f2949cbffca1101fe6e4c408db",
+      "title": "Chrome DevToolsのコメントで要素やリクエストをコーディングエージェントに渡す。エージェントに届く中身を確かめた",
+      "link": "https://dev.classmethod.jp/articles/chrome-devtools-agent-comments/",
+      "summary": "Chrome 159のDevToolsでは、Elementsの要素やNetworkのリクエストにコメントを付けてコーディングエージェントへ送れます。chrome-devtools-mcpを使い、エージェントに届く内容と、返信がDevToolsにどう表示されるかを確かめました。",
+      "published": "Thu, 17 Dec 2026 12:03:15 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d14beab475c20421001c092017f835ba",
+      "title": "ゲームのキー入力をEC2に送って観戦映像を描画し、Amazon IVSで配信してみた",
+      "link": "https://dev.classmethod.jp/articles/ec2-gpu-spectator-video-amazon-ivs/",
+      "summary": "プレイヤーの端末からはゲームのキー入力だけを送り、EC2のGPUインスタンスで同じ試合を動かして観戦映像を描画し、Amazon IVSで配信しました。入力してから視聴者の画面に出るまでの遅延も、IVS PlayerとAVPlayerで比べてみました。",
+      "published": "Thu, 17 Dec 2026 11:10:04 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c792e74289f5f388adb03c35e98777bd",
+      "title": "Unitree Go2向けに複数階対応の自律探索の仕組みをつくってみた（シミュレーター編）",
+      "link": "https://dev.classmethod.jp/articles/unitree-go2-multi-floor-exploration-sim/",
+      "summary": "Unitree Go2に自律探索と地図作成機能を搭載する準備を進めています。今回は自作のシミュレーターで2階建ての探索に成功し、実機ではセンサーから地図までの処理を検証しました。",
+      "published": "Thu, 17 Dec 2026 07:56:25 GMT",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a5054ffe84b0bd2867570b64760da140",
+      "title": "世界的に大ヒット中のCDプレーヤー、teenage engineering EP/BC-1が待望の再入荷…… お得なDJバンドルやマシンライブ・セットも数量限定で販売",
+      "link": "https://icon.jp/archives/29122",
+      "summary": "長らく品切れ状態だったteenage engineering EP/BC-1が待望の再入荷。お得なバンドルも数量限定で販売されています。 teenage engineering – EP/BC-1 先月発売さ […]",
+      "published": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "fetched_at": "2026-12-17T14:49:36.678730+00:00",
+      "feed_name": "ICON",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-17T07:56:23.440649+00:00"
+  "updated_at": "2026-12-17T14:49:36.678730+00:00"
 }

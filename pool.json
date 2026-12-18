@@ -1,26 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "3053186204ea5782362e3497887d6ec8",
-      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "link": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "published": "17 Dec 2026 02:55 +0000",
-      "fetched_at": "2026-12-17T07:56:23.440649+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
-      "entry_id": "8975bae55ec93c11d77f24f9671feff9",
-      "title": "いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
-      "link": "https://eng-blog.iij.ad.jp/archives/38324",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 いつでも Gmail から脱出できるようにメールをバックアップしておく | IIJ Engineers Blog",
-      "published": "15 Dec 2026 08:55 +0000",
-      "fetched_at": "2026-12-17T07:56:23.440649+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "fb0445dec363f617fef098214056c62e",
       "title": "[AI-Driven Modernization] 仕様書とアプリの動きからAIエージェントがE2Eテストを作る「E2E Testing Skill」を公開しました | Amazon Web Services",
       "link": "https://aws.amazon.com/jp/blogs/news/announce-aidm-ets/",
@@ -709,7 +689,457 @@
       "fetched_at": "2026-12-18T07:34:32.949013+00:00",
       "feed_name": "ICON",
       "category": "music"
+    },
+    {
+      "entry_id": "6bf431da1a179f8eb237150bb26cbeef",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://thenewstack.io/the-container-is-dying-says-vercels-cto-blame-the-flood-of-ai-found-cves/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Vercel CTO: The container is dying",
+      "published": "18 Dec 2026 10:55 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ffd970e4e2c8061f85a7276f6d774d15",
+      "title": "Secure your repository in two minutes with gh secure - The GitHub Blog",
+      "link": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Secure your repository in two minutes with gh secure",
+      "published": "18 Dec 2026 08:55 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "67c9a79fabb96a689c3c09e2319b4cb0",
+      "title": "Show HN: Everything Is Shit Now",
+      "link": "https://enshittification.peng.ly/",
+      "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 466 # Comments: 210",
+      "published": "Fri, 18 Dec 2026 12:24:05 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ab8e148462f412a702cf01b62806b522",
+      "title": "IP address retention by ISPs approved in Germany",
+      "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?i...",
+      "published": "Fri, 18 Dec 2026 11:30:32 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2820abffa5e934e43a63925d0a7aeef2",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 224 # Comments: 86",
+      "published": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "db13f65e9a740a0b34590ac919a09c4b",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "link": "https://github.com/jonathanmuller/NoModem",
+      "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 407 # Comments: 108",
+      "published": "Fri, 18 Dec 2026 05:40:48 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2c72a38575fc728391ff8416860a4592",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "summary": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 176 # Comments: 90",
+      "published": "Fri, 18 Dec 2026 05:30:04 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5e5911d8ea24754cd058cd1056af1c4f",
+      "title": "The Hacker News community in your city",
+      "link": "https://meet.hn",
+      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) ...",
+      "published": "Fri, 18 Dec 2026 04:55:30 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3704cc733bbf43df04cc398510a1f820",
+      "title": "My first hardware project in Shenzhen",
+      "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "summary": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 166 # Comments: 7...",
+      "published": "Fri, 18 Dec 2026 03:26:32 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d7d574e60bf2d558e12168d56739e4f4",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "link": "https://arxiv.org/abs/2612.26424",
+      "summary": "Article URL: https://arxiv.org/abs/2612.26424 Comments URL: https://news.ycombinator.com/item?id=50946331 Points: 149 # Comments: 35",
+      "published": "Fri, 18 Dec 2026 02:53:49 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "395c6cefe820cc249f5140dd9ecb7a4a",
+      "title": "Mathocalypse Tracker",
+      "link": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "summary": "Article URL: https://defensesindepth.bio/mathocalypse-tracker/ Comments URL: https://news.ycombinator.com/item?id=50945279 Points: 185 # Comments: 144",
+      "published": "Fri, 18 Dec 2026 00:33:39 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "13391963736691bd8e88cd6569caf7a3",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "link": "https://www.pi.website/blog/pi1",
+      "summary": "Article URL: https://www.pi.website/blog/pi1 Comments URL: https://news.ycombinator.com/item?id=50945268 Points: 136 # Comments: 53",
+      "published": "Fri, 18 Dec 2026 00:32:18 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8c319b239d83570320858de94492169d",
+      "title": "Mojo v1.3.0",
+      "link": "https://mojolang.org/releases/v1.3.0/",
+      "summary": "Article URL: https://mojolang.org/releases/v1.3.0/ Comments URL: https://news.ycombinator.com/item?id=50940786 Points: 154 # Comments: 61",
+      "published": "Thu, 17 Dec 2026 19:02:31 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d928657b932554ec32ba334f732d8f2e",
+      "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を",
+      "link": "https://ascii.jp/elem/000/004/462/4462158/",
+      "summary": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面など...",
+      "published": "2026-12-18T07:42:34Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6b7a6ad0380007f32cf418cb3707d7e8",
+      "title": "JR東日本、「えきねっと」への不正アクセスで1万3336人分のJRE IDが漏えい JRE IDによるログインや一部機能が停止中",
+      "link": "https://internet.watch.impress.co.jp/docs/news/2166125.html",
+      "summary": "",
+      "published": "2026-12-18T08:08:13Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e93b9d209d85b041c77a879c980f855c",
+      "title": "30分でわかるデータ指向アプリケーションデザイン 第2版",
+      "link": "https://xerial.org/slides/2026-12-17-ddia2-in-30min/",
+      "summary": "クラウドネイティブ ローカルディスクだけではなく、オブジェクトストアの上にデータシステムを組み立てる考え方を全体に織り込む 全面的に書き直し 一貫性と合意の章（第10章）はほぼ全面的に。原書は約60ページ増えた 追加された話題 同期エンジンとローカルファースト、ワークフローエンジンと耐久性のある実行...",
+      "published": "2026-12-18T07:38:26Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "69fc8934dc7b224afe0c4161e47296dc",
+      "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+      "summary": "ファミリーマートは、スマートフォンのアプリで登録した写真や書類などを店舗のコピー機で印刷できるサービスが不正アクセスを受け、36万件あまりの印刷データが漏えいしたおそれがあると発表しました。 漏えい…",
+      "published": "2026-12-18T11:33:36Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9a3a0923d035e89a6e50b1e9f1638a2c",
+      "title": "「VirtualBox」元開発者が“新しい名前”での存続を検討、『消えてしまうのは見たくない』／Oracleの公式声明ではないが……期待できそう【やじうまの杜】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/yajiuma/2166091.html",
+      "summary": "",
+      "published": "2026-12-18T10:58:14Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "47df2175e182f55a9b71b6c21b2583a3",
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "link": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "summary": "はじめに こんにちは。今回は、AIを使ってソフトウェア開発を進める中で増え続ける「認知負荷」をどう下げているか、自分が実践している工夫や考え方について書いてみます。 この記事で想定しているのは、次のような開発現場です。 扱う情報の8割くらいがAIによって生成されており、人間が直接読むにはつらい量と粒...",
+      "published": "2026-12-18T08:05:40Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f3103dca92957e2489366790ff6d22e2",
+      "title": "PHP脆弱性で即日終了したゲーム「ワールドクエスト」 運営者に聞いた当時の葛藤──決断までの20分",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004113/",
+      "summary": "10月21日、Webサイトで広く使われるプログラミング言語「PHP」に深刻な脆弱性が見つかり、国内の多くのWebサービスやゲームが相次いで緊急メンテナンスに入った。各社が修正版の適用を急ぐ中、2011年に始まった旅行ゲーム「ワールドクエスト」は、その日のうちにサービスの終了を決めた。 なぜ修正ではな...",
+      "published": "2026-12-18T08:33:33Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c6b25c4481f88e39b6c8e483fb065db9",
+      "title": "サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+      "summary": "「.jp」ドメインを管理する日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。対象の中に、人命や重要インフラなどに重大な影響を及ぼしかねない証明書が混じっている可能性があることを踏まえ、利用状況を精査するための延期だ...",
+      "published": "2026-12-18T11:48:45Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "20cac2546047a2ea7968b30cc55e89a3",
+      "title": "デザインハーネスの設計パターン｜こぎそ",
+      "link": "https://note.com/kgsi/n/n39ef074ef515",
+      "summary": "「デザインハーネスの概念はわかったけど、具体的にどうすればいいか？」 デザインハーネスという定義自体は広がってきたものの、実際の設計パターンの解説はまだ十分とは言えず、最近よくこの質問を受けます。デザインハーネスは、AIの出力品質を保つために「制約する・コンテキストを渡す・検証する・フィードバックす...",
+      "published": "2026-12-18T08:25:01Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d6eaede424bfac455d8d8a58f3630486",
+      "title": "Yahoo! JAPAN ID、新規登録にLINEアカウントが原則必須に",
+      "link": "https://japan.cnet.com/article/35256616/",
+      "summary": "LINEを使っている人は、普段使っているLINEアカウントでログインして手続きを進める。アカウントを持っていない人は、LINEアプリをインストールし、アカウントを新たに作成する。Yahoo! JAPAN IDの登録と同時に連携が完了する。 LINEヤフーは2023年10月、利用者が任意で設定できる仕...",
+      "published": "2026-12-18T09:19:16Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "542c8fcebf2f3120f8ad8a792819ba5a",
+      "title": "【速報】米アンソロピック、AIで数万の生物学仮説",
+      "link": "https://www.47news.jp/15396329.html",
+      "summary": "【ワシントン共同】米アンソロピックは17日、AIを使って既存のゲノムデータなどを分析し、数万もの生物学上の仮説を導いたと発表した。このうち有望な数百の仮説には、最大1億ドルを助成し、研究者に検証を依頼する。",
+      "published": "2026-12-18T04:44:45Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d0fd07402463cc10268e75f4c2d96d97",
+      "title": "メルカリやメルペイなどの顧客情報流出か 7216人分の氏名や住所など APIの設定ミスで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004193/",
+      "summary": "メルカリは12月18日、同社およびグループ会社のメルペイ、メルコインが提供するサービスの利用状況を管理する社内システムから、情報が外部に流出した可能性があると発表した。APIの設定不備により、一部の記録が外部からアクセスできる状態になっていたという。対象には、顧客7216人分の氏名や住所、電話番号な...",
+      "published": "2026-12-18T09:43:00Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "646be09e5ba94d35ec8e486ee9715fc5",
+      "title": "Terraform Monorepo: How to Structure Code and State",
+      "link": "https://stategraph.com/blog/terraform-monorepo",
+      "summary": "Say you have a repository that holds multiple Terraform root modules, a shared VPC module that three of them consume, and a pull request that sets out...",
+      "published": "2026-12-18T01:45:07Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2f052f7a6349c36227a14856d988c615",
+      "title": "小型立体ディスプレイと新オーディオ技術。ソニーが狙う「ビジネスのタネ」【西田宗千佳のRandomTracking】",
+      "link": "https://av.watch.impress.co.jp/docs/series/rt/2165075.html",
+      "summary": "",
+      "published": "2026-12-18T01:51:07Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f9366666154118df33ed20f56ffd5879",
+      "title": "東大、Linuxのプログラム読み込みを最大11倍に高速化 WindowsやmacOSの技術を導入",
+      "link": "https://xenospectrum.com/linux-program-loading-11x-glibc/",
+      "summary": "この記事のポイント何が起きた: 東京大学の植山類氏と品川高廣氏が12月15日、Linuxのプログラム読み込みを2.7〜11倍速くする手法の論文を公開したなぜ重要か: 手法は他のOSで使われてきた仕組みが中心で、普及には性能より、変更の約6割が入るglibcの採用が大きく影響する次に見るべき点: mf...",
+      "published": "2026-12-17T13:58:44Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8634b909ec976654cdd9921e99a63f5f",
+      "title": "メルカリ、一部APIが意図せず外部からアクセスできる状態だった。ユーザー情報流出の可能性",
+      "link": "https://internet.watch.impress.co.jp/docs/news/2166126.html",
+      "summary": "",
+      "published": "2026-12-18T08:07:37Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d5865f3abbb92f449a00db012b90adb2",
+      "title": "1Passwordの自動入力機能に情報漏えいのおそれ 設定確認を - 週刊アスキー",
+      "link": "https://weekly.ascii.jp/elem/000/004/462/4462158/",
+      "summary": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面など...",
+      "published": "2026-12-18T06:07:37Z",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e62dc3fcff83f34019368f1d0a1330e9",
+      "title": "GitHub - unitycatalog/unitycatalog: Open, Multi-modal Catalog for Data & AI · GitHub",
+      "link": "https://github.com/unitycatalog/unitycatalog",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 unitycatalog / unitycatalog ⭐ 3,799 (+137) 🗒 Java Open, Multi-modal Catalog for Data & AI",
+      "published": "18 Dec 2026 14:17 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "58b170177d996a1c3f07370efc6b248d",
+      "title": "GitHub - NVIDIA/physicsnemo: PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models · GitHub",
+      "link": "https://github.com/NVIDIA/physicsnemo",
+      "summary": "📦 NVIDIA / physicsnemo ⭐ 3,652 (+37) 🗒 Python PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-...",
+      "published": "18 Dec 2026 13:17 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b396c7653e12e2255a35d92ee40c35f6",
+      "title": "GitHub - Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent. · GitHub",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "summary": "🎉 Celebrating！ 🎉 (500+ new stars) 📦 Leonxlnx / cinetic ⭐ 3,324 (+812) 🗒 TypeScript Cinematic launch films and motion design from code, directed by you...",
+      "published": "18 Dec 2026 12:17 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "87aa84a44e6e2a3fd87297c947a0a296",
+      "title": "95B の MoE 「Mistral 5 Nano Preview」 を NVIDIA DGX Spark で試してみた",
+      "link": "https://dev.classmethod.jp/articles/dgx-spark-mistral-5-nano-first-touch/",
+      "summary": "公開翌日の Mistral 5 Nano Preview を、コミュニティの GGUF と llama.cpp の fork で DGX Spark に載せました。生成は 36.1 tok/s、262K の入力も通り、思考の強さ high で 15 課題 45/45。max は正答が増えず出力が約 ...",
+      "published": "Fri, 18 Dec 2026 13:25:55 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "6a5d35f0ef4c9e29a22fc1a808b20dc9",
+      "title": "iOSアプリ開発の気になる変更まとめ（2026/12/18）：Xcode 27.3正式リリース、サブスクリプションのGroup Purchasesほか",
+      "link": "https://dev.classmethod.jp/articles/ios-dev-weekly-changes-20261218/",
+      "summary": "Xcode 27.3とiOS 27.3の正式リリースで追加されたコーディングエージェント向けスキルや、サブスクリプションのシートをまとめて販売できるGroup Purchases、App Replacementを整理した。iOS 27.4 betaで中間証明書をAIAから取得しなくなる変更にも触れた...",
+      "published": "Fri, 18 Dec 2026 12:41:42 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3654542fd0f6634a1bfc7e179984976a",
+      "title": "Claude Code v2.1.352 の主要アップデート - /code-review --stack の追加と MCP ツールのパラメーター単位の権限ルール",
+      "link": "https://dev.classmethod.jp/articles/20261218-cc-updates-v2-1-352/",
+      "summary": "Claude Code v2.1.352 の主要アップデートを解説。積み重ねたブランチを 1 回でレビューする /code-review --stack と、MCP ツールのパラメーター単位の deny・ask ルールが追加されました。レビューから修正・リベースまでを実機で検証し、破壊的変更 10 ...",
+      "published": "Fri, 18 Dec 2026 10:22:20 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "41601ed2aa7c7249503e7200d3517c62",
+      "title": "re:Growth 2026 東京で「Lambda Web FunctionsのCode Talkセッションがすごくよかったので真似したい！」というタイトルで登壇しました #cmregrowth",
+      "link": "https://dev.classmethod.jp/articles/regrowth-2026-tokyo-lambda-web-functions/",
+      "summary": "re:Growth 2026 東京で、Lambda Web FunctionsのCode Talkセッションを真似して作ったライブクイズのデモを交えて登壇した内容をまとめます。",
+      "published": "Fri, 18 Dec 2026 09:36:45 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "6af2ff49102ecdc9328a32a3c7dca798",
+      "title": "【動画紹介】AIエージェントを支える技術基盤の進化｜AWS re:Invent 2026 Technical Innovations Keynote",
+      "link": "https://dev.classmethod.jp/articles/reinvent-2026-technical-innovations-keynote-video-recap/",
+      "summary": "AWS re:Invent 2026のTechnical Innovations Keynoteで、AIエージェントを支えるAWSの技術基盤について紹介します。半導体やストレージなど、最新のインフラ技術がどのように活用されているのか、その詳細を解き明かします。",
+      "published": "Fri, 18 Dec 2026 09:00:00 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "edd604dc4e858b0b12fa72c3e8a48f8d",
+      "title": "Amazon EKS の Pod から Workload Identity 連携で BigQuery に直接アクセスしてみた",
+      "link": "https://dev.classmethod.jp/articles/eks-workload-identity-federation-bigquery-direct-access/",
+      "summary": "",
+      "published": "Fri, 18 Dec 2026 08:36:42 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "92c820bcc72336aaaa63b822de922e0a",
+      "title": "Amazon Connect Customer AIエージェントでClaude Haiku 5.5とSonnet 5.5を選択できるようになりました",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-ai-agent-claude-haiku-sonnet-5-5/",
+      "summary": "Amazon Connect Customer AIエージェントで利用できるようになったClaude Haiku 5.5とSonnet 5.5について、ACXDとオーケストレーションタイプでの選択肢の違いと、クロスリージョン推論の処理範囲を確認しました。",
+      "published": "Fri, 18 Dec 2026 08:34:49 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5dbc1932ebd225d2149a6ba13e8bef0c",
+      "title": "【動画紹介】AIを支えるデータ基盤｜AWS re:Invent 2026 Data & AI Keynote",
+      "link": "https://dev.classmethod.jp/articles/reinvent-2026-data-and-ai-keynote-video-recap/",
+      "summary": "AWS re:Invent 2026のData & AI Keynoteで発表された、AIエージェントを支えるデータベースや分析基盤について、12分の振り返り動画で解説します。",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9073fc408bfa45ef200d6239cb092f4c",
+      "title": "[レポート] AI エージェントが攻撃者に操作されても被害を広げない権限設計を学ぶ Builders' Session に参加しました #SEC344 #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/reinvent2026-sec344-agent-zero-trust/",
+      "summary": "re:Invent 2026 の SEC344 で、AgentCore で動くマルチエージェントの経費精算アプリに、認証情報の使用場所の制限、JWT の検証、トークン交換、Cedar のポリシー、高リスク操作の拒否を加え、操作されたエージェントの被害を抑える方法を学びました。",
+      "published": "Fri, 18 Dec 2026 07:51:28 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "dc7a76f96269bd6eabdceaf3488cbe8f",
+      "title": "Amazon Connect Customer で従来のウェブクローラー統合の新規作成サポートが終了しました",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-customer-web-crawler-integration-end-of-new-creation/",
+      "summary": "Amazon Connect Customer で、従来のウェブクローラー統合の新規作成サポートが2026年11月11日に終了しました。コンソール画面とドキュメントの状況、移行先である Amazon Bedrock Managed Knowledge Base についてまとめます。",
+      "published": "Fri, 18 Dec 2026 07:45:24 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "474374f73f2692dad495d9fd7abb3a21",
+      "title": "SCP で、Audit アカウント以外から Amazon GuardDuty を停止・無効化できないようにしてみた",
+      "link": "https://dev.classmethod.jp/articles/myan-aws-scm-guardduty-deny-disable-20261218/",
+      "summary": "前回、Organizations のポリシーでメンバーアカウントの GuardDuty を有効にしました。今回は、SCP を使ってメンバーアカウントから GuardDuty を止められないようにする方法を紹介します。Audit アカウント以外からは操作を拒否する設定を試してみました。",
+      "published": "Fri, 18 Dec 2026 07:41:31 GMT",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3506f38c4e30b7f1729d9a6c3dcacf11",
+      "title": "Aphex Twin is releasing his first ever biography in 2027",
+      "link": "https://musictech.com/news/music/aphex-twin-biography/",
+      "summary": "It's set for release next autumn and is brilliantly named Aphex Twin and the Portal to Acid Cornwall: Selected Ambient Words. The post Aphex Twin is r...",
+      "published": "Fri, 18 Dec 2026 12:45:59 +0000",
+      "fetched_at": "2026-12-18T14:32:42.455286+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-18T07:34:32.949013+00:00"
+  "updated_at": "2026-12-18T14:32:42.455286+00:00"
 }

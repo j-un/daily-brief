@@ -29,7 +29,287 @@
       "fetched_at": "2026-12-17T14:49:36.678730+00:00",
       "feed_name": "はてなブックマーク - テクノロジー",
       "category": "main"
+    },
+    {
+      "entry_id": "ed339662475c1acb4a0a500fd2e5dec9",
+      "title": "Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography | Cloudflare Blog",
+      "link": "https://blog.cloudflare.com/pq-your-domain/",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Ahead of the deadline: how Cloudflare is upgrading your domain's cryptography",
+      "published": "17 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cfbacc5f7d76c8b101f8b4d70b44bec4",
+      "title": "Pangram Bounty Claimed",
+      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 148 # ...",
+      "published": "Thu, 17 Dec 2026 22:46:08 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fa37c7bfddd243dd7703c2f39311d544",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "link": "https://blog.magnolia-ca.eu/hello/",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 143 # Comments: 15",
+      "published": "Thu, 17 Dec 2026 20:30:57 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2125f74fd3b105f3713b2cfdd3a163b0",
+      "title": "AWS と OpenAI が実現した、フロンティアモデル向けのより安全なトレーニング環境",
+      "link": "https://aws.amazon.com/jp/blogs/news/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
+      "summary": "本記事では、AWS と OpenAI が共同で実施した、フロンティアモデルのトレーニング環境のストレステストを紹介します。OpenAI は AI エージェントに通常より高いアクセス権限を与え、約 2.5 週間にわたってサンドボックスからの脱出と実際のインターネットへの到達を試みさせました。その間、A...",
+      "published": "Thu, 17 Dec 2026 23:48:33 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "ef57673366441317a6991d9fe7b667a5",
+      "title": "AWS IAM Cross Organization Delegation and Access (CODA) による顧客アカウントへの期限付きアクセスの管理",
+      "link": "https://aws.amazon.com/jp/blogs/news/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
+      "summary": "本記事では、IAM の新機能である AWS IAM Cross Organization Delegation and Access (CODA) を使用して、マネージドサービスプロバイダー (MSP) などのサービスプロバイダーが、自組織外の顧客アカウントへの期限付きアクセスを管理する方法を紹介し...",
+      "published": "Thu, 17 Dec 2026 23:47:55 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "5f23f6a4a5744e8fc2b19fbc12fc065d",
+      "title": "データレジデンシー要件に準拠した AI アシスタントを Amazon Bedrock AgentCore で構築",
+      "link": "https://aws.amazon.com/jp/blogs/news/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "summary": "本記事では、Amazon Bedrock AgentCore を使用して、データベースのデータに基づいて質問に回答する AI アシスタントを構築する方法を紹介します。このアシスタントでは、プロンプト、モデル出力、クエリ結果を処理するサービスを 1 つの AWS リージョンで実行します。インドの補助金...",
+      "published": "Thu, 17 Dec 2026 23:45:16 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "766e878175e5d61cb274681d7626db8b",
+      "title": "AWS アカウントでセキュリティイベントが疑われる場合の対応",
+      "link": "https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
+      "summary": "本記事では、AWS アカウントでセキュリティイベントが疑われるときの対応を、初動から復旧、事前の備えまで紹介します。まず、状況に応じて AWS Security Incident Response や AWS サポートの窓口でケースを作成し、証拠を保全します。最初の 1 日は、キーの無効化やインスタ...",
+      "published": "Thu, 17 Dec 2026 23:13:15 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "3ac7b8f5783ae8c55242467e8f6766fd",
+      "title": "AWS Organizations のメンバーアカウントにおけるルートユーザーアクセスの保護",
+      "link": "https://aws.amazon.com/jp/blogs/news/secure-root-user-access-for-member-accounts-in-aws-organizations/",
+      "summary": "本記事では、AWS Identity and Access Management (IAM) のルートアクセスの一元管理を使用して、AWS Organizations のメンバーアカウントのルートユーザーアクセスを保護する方法を紹介します。ルート認証情報の管理で長期的なルート認証情報を削除する方法と...",
+      "published": "Thu, 17 Dec 2026 23:11:06 +0000",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "036c0961a6b0e163584f32d3ab11c55d",
+      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+      "summary": "AWS announces the ability to build an entire data lake pipeline in SQL with Apache Iceberg materialized views. A materialized view precomputes a query...",
+      "published": "Thu, 17 Dec 2026 22:56:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "83cc200147bd4044d95fd3d5ef28c66d",
+      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
+      "summary": "Amazon Connect now offers Answering Machine Detection (AMD) for agent-initiated outbound calls and agent-first callbacks. Previously available only fo...",
+      "published": "Thu, 17 Dec 2026 21:10:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "8f56877a599451363f67b14f822d4c21",
+      "title": "AWS User Experience Customization is now available in the AWS GovCloud (US) Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-uxc-aws-regions-aws-govcloud-us",
+      "summary": "AWS User Experience Customization (UXC) is now available in the AWS GovCloud (US-East) and AWS GovCloud (US-West) Regions. With UXC, account administr...",
+      "published": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "5ed22664f51d0ad31f1ea283ceb09c4c",
+      "title": "Amazon SageMaker AI Flexible Training Plans now support cross-account sharing with AWS RAM",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-ram-sharing/",
+      "summary": "Amazon SageMaker AI Flexible Training Plans now integrate with AWS Resource Access Manager (AWS RAM), so you can share a training plan you own with ot...",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "c6447c850059fd9540570ba95ab9a907",
+      "title": "Amazon SageMaker Flexible Training Plans now support training and inference on same capacity",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-training-plans-fungibility/",
+      "summary": "Amazon SageMaker AI Flexible Training Plans can now be associated with more than one SageMaker AI resource type. You can run SageMaker training jobs, ...",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "08b3730fb9194ab7a3ed5694c977d967",
+      "title": "Amazon SES Mail Manager now logs SMTP relay rejections",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ses-mail-manager-smtp-relay-logs/",
+      "summary": "Amazon Simple Email Service (SES) Mail Manager rule set logs now identify each recipient that a destination mail server rejects during an SMTP relay a...",
+      "published": "Tue, 15 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "cf64ca04d98cc159b95799a5e047cd6c",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
+      "summary": "Applications running Apache Flink 2.2 and later on Amazon Managed Service for Apache Flink now have at least 70% less downtime during updates, mainten...",
+      "published": "Mon, 14 Dec 2026 22:31:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "f69e975855143ad24e9e0c78acef83a1",
+      "title": "AWS Advanced Rust Driver Wrapper is generally available",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/",
+      "summary": "The Amazon Web Services (AWS) Advanced Rust Driver Wrapper is now generally available for use with Amazon RDS and Amazon Aurora PostgreSQL and MySQL-c...",
+      "published": "Thu, 10 Dec 2026 19:00:00 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "158bb05a87848c0dda49c12ac26bba03",
+      "title": "なんとかbookで安くてうまい！自作OSテスト環境構築のススメ - /var/log/hikalium",
+      "link": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
+      "summary": "この記事は OS自作アドベントカレンダー2026の7番目の素数の日のために書かれました。他の記事も面白いのでぜひ読んでみてください！ 自作OS Advent Calendar 2026 - Adventar はじめに なんとかbookといえば…そうですねChromebookですね？いいですね？（迫真...",
+      "published": "2026-12-17T09:14:28Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7e8c06db09abe484dcdb4a326149d720",
+      "title": "e2e を選ぶ理由 ── 成り立ち・コンセプト・Playwright との違いから整理する｜Hideaki Isono",
+      "link": "https://note.com/hideaki_isono/n/n1ac7f7496349",
+      "summary": "この記事は e2e Advent Calendar 2026 の17日目の記事です。 開発本部でQA組織とデザイン組織のマネージャーをやっている磯野です。 AI にアプリの実装を頼むとき、テストコードも一緒に書いてもらう。画面の変更でテストが壊れたら、その修正も AI に頼む。そこまでできるなら、今...",
+      "published": "2026-12-17T03:29:04Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1e5e412d5f94215e2017a2b390fb9438",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "link": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "summary": "Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、C...",
+      "published": "2026-12-17T16:29:41Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "716e03a2fbb10e208b9df945b519afd4",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "link": "https://gigazine.net/news/20261218-opensky/",
+      "summary": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。 G...",
+      "published": "2026-12-17T22:00:42Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9e8be4a894084b926e0a3d08c1069140",
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "link": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Websites, built for frontends Static ...",
+      "published": "2026-12-17T23:06:53Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "48534443e7e8045f0e2478d82bd00ae5",
+      "title": "12月に修正されたPHPの脆弱性についてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
+      "summary": "2026年12月17日、PHPを開発するThe PHP Groupは5系統のセキュリティリリース(PHP 8.6.1、8.5.14、8.4.29、8.3.38、8.2.37)を公開し、複数の脆弱性を修正しました。ここでは関連する情報をまとめます。 どんな脆弱性が修正されたの? The PHP Gro...",
+      "published": "2026-12-17T22:58:25Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "22082f50528828f667d7e4c167a96917",
+      "title": "コナミの通販サイト、顧客情報23年分・最大224万件流出か 配送情報やゲームのデジタルコードも",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004169/",
+      "summary": "コナミデジタルエンタテインメントは12月17日、オンラインショッピングサービス「コナミスタイル」が16日に不正アクセスを受け、顧客の個人情報最大約224万件と、配送情報のべ最大約600万件が流出した可能性があると発表した。 加えて、PCゲームや追加ダウンロードコンテンツ用のデジタルコードの一部（販売...",
+      "published": "2026-12-17T23:53:08Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "64533e2e3351b9d313f7c3a918cfa2b7",
+      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "summary": "米Anthropicは12月17日（現地時間）、AIアシスタント「Claude」のデスクトップアプリに、声で文章を入力、編集できる新機能「クイック入力」（英語名は「quick write」）をβ版として追加したと発表した。PCで使っているほぼ全てのアプリやWebサイトが対象で、無料プランでも利用でき...",
+      "published": "2026-12-17T22:19:10Z",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c66abe1d1c9f2671a1fa32b1ec20389f",
+      "title": "AWS CloudTrail に「AWS Internal」と記録されていても、IAM ユーザーのパスワード変更では実際の送信元 IP が評価されます",
+      "link": "https://dev.classmethod.jp/articles/cloudtrail-aws-internal-iam-password-change-source-ip/",
+      "summary": "AWS マネジメントコンソールのサインイン時にパスワード変更が送信元 IP 制限で拒否される理由について、CloudTrail のログと IAM ポリシーの評価の違いを踏まえながら解説します。",
+      "published": "Fri, 18 Dec 2026 00:55:09 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c6ce6eb8cbe50484584979b7cc15b46b",
+      "title": "【Terraform】FivetranでS3からSnowflakeへの連携を構築してみた",
+      "link": "https://dev.classmethod.jp/articles/terraform-fivetran-s3-to-snowflake-single-apply/",
+      "summary": "Fivetran の Terraform provider を使い、S3 から Snowflake へのデータ同期をコードで構築してみました。認証方式の選択から実装、デプロイまでの全体像を紹介します。",
+      "published": "Fri, 18 Dec 2026 00:34:27 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4bf4fb779c4179147737b6a0692709f1",
+      "title": "SolidCraft を Claude Code から動かして、Bambu Lab X2D のデュアルノズルで 2 色の工具箱を 3D プリントしてみた",
+      "link": "https://dev.classmethod.jp/articles/reona-solidcraft-x2d-tool-board/",
+      "summary": "3Dプリンタで使う工具を安全に保管できる工具箱を作りました。AIと連携した設計ツール「SolidCraft」で寸法測定と試験片の確認だけで本体を設計し、デュアルノズル機能を使って黒のPLAと黄色のTPUで2色印刷。設計から印刷、つまずきの対策などをご紹介します。",
+      "published": "Fri, 18 Dec 2026 00:00:16 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "fd845b3cd92a1d085fff0b577c7f8377",
+      "title": "[アップデート] Amazon RDS で復元やリードレプリカ作成のときに暗号化有無と KMS キーを指定できるようになりました",
+      "link": "https://dev.classmethod.jp/articles/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+      "summary": "昨今のセキュリティ事情で暗号化見直しているところも多いのではないだろうか",
+      "published": "Thu, 17 Dec 2026 23:48:47 GMT",
+      "fetched_at": "2026-12-18T01:06:05.486508+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-17T23:10:17.155467+00:00"
+  "updated_at": "2026-12-18T01:06:05.486508+00:00"
 }

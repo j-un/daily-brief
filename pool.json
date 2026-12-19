@@ -1459,7 +1459,367 @@
       "fetched_at": "2026-12-18T20:14:55.969119+00:00",
       "feed_name": "MusicTech",
       "category": "music"
+    },
+    {
+      "entry_id": "5753f7b6832cd20b623380d2c2cb6fe7",
+      "title": "マネージャーの定常業務を Claude Code の自作スキルと /loop で回す - BASEプロダクトチームブログ",
+      "link": "https://devblog.thebase.in/entry/2026/12/11/110000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 マネージャーの定常業務を Claude Code の自作スキルと /loop で回す",
+      "published": "18 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "019f2be0639c525c5b999f4f4cdf09d1",
+      "title": "Immich v4.0",
+      "link": "https://immich.app/blog/v4.0.0-release",
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 106 # Comments: 30",
+      "published": "Fri, 18 Dec 2026 21:51:46 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3687b2cfb10051a0d9bf688bde478924",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "link": "https://portwatch-vi.xyz/",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 148 # Comments: 98",
+      "published": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "22816baf8de2b53b33c9dadbaaef1085",
+      "title": "Luigi Mangione sentenced to 35 years in prison",
+      "link": "https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/",
+      "summary": "Article URL: https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/ Comments URL: https://news...",
+      "published": "Fri, 18 Dec 2026 21:27:37 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2a6f02f7aea19708e2f9214890a4218b",
+      "title": "Muse Glimmer 1.5",
+      "link": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 237 # Comments: 80",
+      "published": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "989fd2f549278c33d9422a0968bb23c2",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Poi...",
+      "published": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a71ae02fc1f80db4c146bd146258f1ca",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 175 # Comm...",
+      "published": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a827f560d3189e9cf186e0e07b45ceac",
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "link": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "summary": "Article URL: https://twitter.com/NeelNanda5/status/2134011578966216936 Comments URL: https://news.ycombinator.com/item?id=50956920 Points: 130 # Comme...",
+      "published": "Fri, 18 Dec 2026 20:30:37 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "91a8e75a98223d8bd815ffbecb67ba5f",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "link": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 177 # Comments: 65",
+      "published": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bf6490fa4bb8b19b2c78c59350c8f13e",
+      "title": "M 7.1 – East of Hokkaido, Japan",
+      "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+      "summary": "Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive Comments URL: https://news.ycombinator.com/item?id=50955630 Points...",
+      "published": "Fri, 18 Dec 2026 18:48:12 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "715eb6065e23e32ff27ee894dee6ed7a",
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "summary": "Article URL: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc Comments URL: https://ne...",
+      "published": "Fri, 18 Dec 2026 18:16:57 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "68df6201f695c88567fade4bec8e5a61",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "link": "https://github.com/emberian/swarmholler",
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can se...",
+      "published": "Fri, 18 Dec 2026 18:04:36 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b0c4d372d7fc41a747fbb056e7089fd7",
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "link": "https://news.ycombinator.com/item?id=50954030",
+      "summary": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc...",
+      "published": "Fri, 18 Dec 2026 16:59:32 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "830f1899ac9663431832367a5761b8d7",
+      "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "summary": "Article URL: https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/ Comments URL: https://news.ycombinator.com/...",
+      "published": "Fri, 18 Dec 2026 14:57:47 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c9a56d2a4248f88a06421a95591e9d6c",
+      "title": "Approve for me：安全性と自律性のバランスを取る",
+      "link": "https://aws.amazon.com/jp/blogs/news/balancing-safety-autonomy/",
+      "summary": "承認の確認が何度も続くと、多くのユーザーは習慣で「はい」を押すか、すべてのツールを信頼する設定にして安全策ごと外してしまいます。Kiro の Approve for me は、ルールで決まらない操作を LLM による安全性の分類器に回し、安全だと判断したものは自動で実行し、安全でないと判断したものは...",
+      "published": "Fri, 18 Dec 2026 23:29:24 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "6f72b7284f2118cca90c018215da0f57",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "summary": "AWS Control Tower Account Factory for Terraform (AFT) is now available in the AWS European Sovereign Cloud. AFT is an AWS solution that automates acco...",
+      "published": "Fri, 18 Dec 2026 22:43:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "b406de5fa26211331f25ba3deabd269f",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of yo...",
+      "published": "Fri, 18 Dec 2026 19:32:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "6ba070556191b641606c7f261a7ab590",
+      "title": "Amazon Aurora DSQL now supports PostgreSQL triggers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/",
+      "summary": "Amazon Aurora DSQL now supports PostgreSQL triggers. A trigger runs a function automatically when an INSERT, UPDATE, or DELETE changes a table or view...",
+      "published": "Fri, 18 Dec 2026 19:23:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "d4bd9ea54fdaae73979053490071ff4d",
+      "title": "Amazon RDS for Db2 now supports major version upgrades to Db2 12.1",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Db2 now supports in-place major version upgrades from Db2 11.5 to Db2 12.1.5 and later.​ ​​​You ca...",
+      "published": "Fri, 18 Dec 2026 08:08:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "0d81a933b6b2bb87e450382259a0c0df",
+      "title": "Amazon Bedrock adds Claude Opus 5.5 in-region support in South Korea (Seoul)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/",
+      "summary": "Amazon Bedrock now adds in-region inference support for Claude Opus 5.5 in the Asia Pacific (Seoul) Region. Customers in regulated industries, includi...",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "88297909ef3291d03e85765c9edfc9c9",
+      "title": "Amazon VPC IPAM policies now support Network Load Balancers",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/",
+      "summary": "Amazon Virtual Private Cloud (VPC) IP Address Manager (IPAM) policies now let you control which public IPv4 addresses your internet-facing Network Loa...",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "ed9a3e1c0bc96262488c7cace091948a",
+      "title": "AWS Interconnect - last mile launches partner discovery service",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-discovery/",
+      "summary": "Today, AWS announced a discovery service for AWS Interconnect - last mile. You can now see which last mile providers can connect your location to AWS,...",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "91534c06282fc9a11d74a9e3c067403b",
+      "title": "AWS Deadline Cloud now supports ComfyUI",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-deadline-cloud-now-supports-comfyui/",
+      "summary": "AWS Deadline Cloud now supports ComfyUI with a new submitter that lets you send ComfyUI workflows to Deadline Cloud as render jobs. Deadline Cloud is ...",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "08c3120ee1f80f143b709aa3d507ef00",
+      "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+      "link": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+      "summary": "1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...",
+      "published": "2026-12-17T14:01:23Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f8cc6f7baa4f4edb52d452c9db319d02",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "summary": "ReleaseDecember 18, 2026•2 minutes read GitHub Apps now trust Actions workflows as credentials As part of our continued efforts to strengthen GitHub A...",
+      "published": "2026-12-18T19:31:57Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "48bcda315bbf14180c3627f62c927335",
+      "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+      "link": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+      "summary": "運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデ...",
+      "published": "2026-12-16T05:16:13Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "96dc56dfb3247e862317bf103f9607d1",
+      "title": "置き配後の盗難、原則として宅配業者の補償対象外 国交省が指針",
+      "link": "https://japan.cnet.com/article/35256619/",
+      "summary": "国土交通省は12月18日、受取人の指定通りに「置き配」した荷物が盗まれても、宅配業者は原則として補償しないとの指針を公表した。玄関先など指定の場所に荷物を置いた時点で、受取人への引き渡しが完了するためだ。",
+      "published": "2026-12-18T11:14:40Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c7dce970e034c28b07e63dbe0596fef4",
+      "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+      "summary": "カバヤ食品（岡山市）は18日、同社が運用するサーバーに外部から不正アクセスがあったと発表した。被害拡大防止のためネットワークを遮断し、主力の「タフグミ」を含む全商品の出荷を停止した。17日午前8時ごろに外部からの不正アクセスを確認し、基幹システムと関連するネットワークを遮断した。オンライン受注",
+      "published": "2026-12-18T16:01:49Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4bf5b5bdb90eb7be2822925da5be036f",
+      "title": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+      "link": "https://www.family.co.jp/info/info_20261218.html",
+      "summary": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 2026年12月18日 お客さま各位 株式会社ファミリーマート シャープマーケティングジャパン株式会社 このたび、株式会社ファミリーマートが、シャープマーケティングジャパン株式...",
+      "published": "2026-12-18T15:30:02Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "345a4b9f56f5103a0287eb1c9cba45cf",
+      "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+      "summary": "",
+      "published": "2026-12-18T10:44:03Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5070aa3e3b2c56326eed98938ff3fd8a",
+      "title": "1Password Autofill Leaked Name, Email & Card Digits",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web PageDecember 17, 2026 We found that 1Password's autofill menu leaked your...",
+      "published": "2026-12-17T23:03:49Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "167f3fffabb6c4feff1b087d27392167",
+      "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開 | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+      "summary": "自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。 ノエトラ…",
+      "published": "2026-12-18T11:40:10Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7041a9d11eca4b17b647a8ff16525477",
+      "title": "カバヤ食品に不正アクセス 全商品の出荷停止（共同通信） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+      "summary": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門機関と連携し、個人情報の流出の有無などについて調査している。 17日午前8時ごろ、同社が運用するサーバ...",
+      "published": "2026-12-18T14:46:43Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9a14059aa4e205262a3b8ba061d29fae",
+      "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
+      "link": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+      "summary": "こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ...",
+      "published": "2026-12-18T08:24:30Z",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "37a4b68ef2a70fb05d6e3effdaf978bf",
+      "title": "ドメイン参加済みの EC2 Windows インスタンスから AMI を作成し、別のインスタンスとしてドメインに参加させる方法",
+      "link": "https://dev.classmethod.jp/articles/ec2-windows-domain-joined-ami-clone-sysprep/",
+      "summary": "ドメイン参加済みの EC2 Windows インスタンスを AMI から複製すると、元のインスタンスと AD 上で競合します。 この記事では、隔離用のセキュリティグループでドメインから外し、Sysprep を実行してから別名でドメインに参加させることで、元のインスタンスに影響を与えずに複製する手順を...",
+      "published": "Fri, 18 Dec 2026 22:00:06 GMT",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "1907088e8b196d8f94d28057d02f9151",
+      "title": "Baby Audio made an open grid for connecting their DSP, and it’s free now",
+      "link": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/",
+      "summary": "BA-Connect is an \"open-world\" playground for combining pattern makers, sound sources, drums, synths, granular sources, modulation, and a deep collecti...",
+      "published": "Fri, 18 Dec 2026 20:12:00 +0000",
+      "fetched_at": "2026-12-19T00:18:38.947035+00:00",
+      "feed_name": "CDM Create Digital Music",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-18T20:14:55.969119+00:00"
+  "updated_at": "2026-12-19T00:18:38.947035+00:00"
 }

@@ -59,7 +59,317 @@
       "fetched_at": "2026-12-19T00:58:02.874515+00:00",
       "feed_name": "はてなブックマーク - テクノロジー",
       "category": "main"
+    },
+    {
+      "entry_id": "83c82842f94aff91558001ce525ce2df",
+      "title": "@matsuu.bsky.social on Bluesky",
+      "link": "https://bsky.app/profile/matsuu.bsky.social/post/3n4yrkci3qs2x",
+      "summary": "本日は嫁さんが乗ってるアマオケ、みなとみらいストリングオーケストラの第6回演奏会を聴きに横浜みなとみらいホールへ来ています。 * P.ウォーロック カプリオール組曲 * F.ディーリアス 2つの水彩画 * S.バーバー 弦楽のためのアダージョ",
+      "published": "19 Dec 2026 05:27 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7f041423f52fbb6b92c96b6529d3394d",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "link": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "summary": "自分はaws sso login時に--profileを指定する慣習がなかった(--sso-sessionのみ指定する)ので逆にそういうもんだと思っていたんだが、ドキュメントをみると-profileを指定する方法も書いてるのね。ややこしい。",
+      "published": "19 Dec 2026 02:29 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3c5bc98c2ec987c0ec2b75d3114a5c84",
+      "title": "Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/cloudflare-security-audit-skill",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化 | gihyo.jp",
+      "published": "19 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ffc0e853907264872978efc0497846dc",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://blog.jxck.io/entries/2026-12-12/dot-web-gtld.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 新しい gTLD の .web ドメインについて | blog.jxck.io",
+      "published": "19 Dec 2026 05:55 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "dee53ec7e6d064a1bde03c5f00ffc9ca",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://blog.jxck.io/entries/2026-12-11/migrate-to-pqc.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 PQC 移行の難しさと自前で持たない暗号化 | blog.jxck.io",
+      "published": "19 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7366f40aa7f9797af32281f207d5c9b5",
+      "title": "@netmarkjp.bsky.social on Bluesky",
+      "link": "https://bsky.app/profile/netmarkjp.bsky.social/post/3n4ym5dskuk2t",
+      "summary": "家庭内で奥さんに渡したいメモがあったけどPC間だとLINEできないから、、、ということで、試行錯誤の末に自分のmuse→家庭内Slack→奥さんのmuseという仕組みができた。 最初から直接、家庭内Slackでよかった。",
+      "published": "19 Dec 2026 03:50 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ba5a1317056705eabd7dd9b840c7cd9a",
+      "title": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有してい…",
+      "link": "https://blog.jxck.io/entries/2026-12-10/ec-to-pqc.html",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 AI 時代の「暗号化」の危機と、急がれる PQC 移行 | blog.jxck.io",
+      "published": "19 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4d8457aa08b8f51ee6ff138c78c2d7be",
+      "title": "「またこのバグか……」を仕組みで減らしたい",
+      "link": "https://zenn.dev/bitkey_dev/articles/c10f771552d761",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 「またこのバグか……」を仕組みで減らしたい",
+      "published": "19 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6595e662b13fd55d2a6850ab37f0cffc",
+      "title": "Ask HN: How can one help improve open models?",
+      "link": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombi...",
+      "published": "Sat, 19 Dec 2026 03:07:18 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1abea68a9dccdf2faa0f10c29d1fddc2",
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 406 #...",
+      "published": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "699afaeaacf86f443e9c994704412dd7",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 164 # Comments...",
+      "published": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d9a4231d39ad6c90d9fafa25e19407da",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 130 # Comme...",
+      "published": "Fri, 18 Dec 2026 16:48:29 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fb27bfb079f70b49afa35d0518ab1cc2",
+      "title": "Kiro の評価に使うベンチマークに潜む欠陥をどう見つけるか",
+      "link": "https://aws.amazon.com/jp/blogs/news/hidden-defect-benchmarks/",
+      "summary": "Kiro チームがエージェントの評価に使うベンチマークのタスクに潜む欠陥を、どう見つけて修復しているかを紹介します。ロールアウト前の実行チェックとレッドチーミング、ロールアウト後の診断からなるレフェリーシステムの仕組みと精度、約 20 万件の社内タスクをチェックして得られた知見、Kiro ユーザーに...",
+      "published": "Sat, 19 Dec 2026 03:57:01 +0000",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "3043e4776cd13d9dfc70774a7a298e07",
+      "title": "「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 | Gadget Gate",
+      "link": "https://gadget.phileweb.com/post-140022/",
+      "summary": "テクノロジー いや、机上に並べるの大変ですやん 「シュレッダーにかければ安心」はもう古い？ GPT-6.3 Astraが細断書類4枚を約20分で復元 Image:Thijs Simonian(X) OpenAIのAIモデル「GPT-6.3 Astra」を使い、シュレッダーで細断された4枚の書類を復元...",
+      "published": "2026-12-18T06:25:31Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b8792c82676e21a6fd2adb7bdbc9bac4",
+      "title": "なぜチームで共有したスキル（SKILL.md）は使われないのか | DevelopersIO",
+      "link": "https://dev.classmethod.jp/articles/why-shared-ai-skills-go-unused/",
+      "summary": "共有されたスキル、使っていますか？ 私の職場では最近、Claude Code などの AI エージェントの「スキル（SKILL.md）」を作って共有しようという動きがあります。 しかし共有用のリポジトリやプラグインを用意してスキルを集めてみても、ほとんど使われていないように感じます。私がチームに共有...",
+      "published": "2026-12-15T00:50:52Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "629a3e684294067e4f3f30f83d396b1d",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "summary": "米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版...",
+      "published": "2026-12-18T23:06:05Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cf7137abaf01fb68ce226bdbec739147",
+      "title": "『ぷよぷよ』は100年続くべきだ。いちファンから開発者となり、シリーズを20年担当してきた総合プロデューサー・細山田水紀氏が語る35年の歩みとこれから",
+      "link": "https://news.denfaminicogamer.jp/interview/261218h",
+      "summary": "「『ぷよぷよ』の権利をセガが受け継いだときには、コンパイルさんからゲームデータも設定資料も仕様も何もいただいていなかったんです」（細山田水紀氏）。 「ぷよぷよ」生誕35周年を記念して、電ファミニコゲーマーはシリーズ総合プロデューサーを務めるセガの細山田水紀氏にインタビューを実施。冒頭の発言は、そのと...",
+      "published": "2026-12-19T00:46:34Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "40eb8a78365fda2c2583bf5122e849d3",
+      "title": "TP-Link Systemsが社名を「Arqorem」に変更",
+      "link": "https://24wireless.info/tp-link-systems-name-change-to-arqorem",
+      "summary": "https://www.tp-link.com/us/press/news/22658/ TP-Link Systems Inc.は2026年12月18日、同日付で社名を「Arqorem」に変更したことを発表しました。 TP-Link Systems Changes Its Name to Arqo...",
+      "published": "2026-12-19T03:26:37Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "345a4b9f56f5103a0287eb1c9cba45cf",
+      "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
+      "link": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+      "summary": "",
+      "published": "2026-12-18T10:44:03Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6df02671e190cfb7e9263ae700244aee",
+      "title": "Anthropic、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/rattle-research-preview",
+      "summary": "Anthropic⁠⁠、プログラミング言語「Rattle」を研究プレビューとして公開 ――x86-64版Linux向け実行ファイルの動作まで形式検証 Anthropicは、プログラミング言語「Rattle」の研究プレビューをGitHubで公開した。Rattleでは、x86-64版Linux向けに生成...",
+      "published": "2026-12-19T04:13:16Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "777d4d681974837aa184702b6697147f",
+      "title": "全二重ビデオに対応した GPT-Live-1.2 のご紹介",
+      "link": "https://openai.com/ja-JP/index/introducing-gpt-live-1-2/",
+      "summary": "全二重ビデオにネイティブ対応した、OpenAI 史上最も賢く、最も自然な声で話す音声モデル、GPT‑Live‑1.2 を発表します。 GPT‑Live‑1.2 により、従来の GPT‑Live モデルでおなじみの自然なやり取りはそのままに、ChatGPT が聞く・話す・見るを同時にこなせるようになり...",
+      "published": "2026-12-18T16:49:47Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "db2c2491013613dfbfe34fef69f141e4",
+      "title": "e-honサイトの一時停止について│全国書店ネットワーク e-hon",
+      "link": "https://www.e-hon.ne.jp/Sorry.html",
+      "summary": "2026年12月18日 不正アクセスによるe-honサイト一時停止および個人情報漏えいのおそれに関するお詫びとお知らせ【第2報】 お客様ならびに関係者の皆様へ 先般お知らせいたしました、当社が運営するECサイト「全国書店ネットワークe-hon」（以下「本サイト」といいます）への不正アクセスにつきまし...",
+      "published": "2026-12-18T02:20:20Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "629f012561b35eb61697223d9d12abbc",
+      "title": "価値のないエンジニアにならないために【26新卒AI研修 登壇資料】 | iret.media",
+      "link": "https://iret.media/214814",
+      "summary": "この記事は、2026/04/06 に実施した 26 卒向け 生成 AI 研修にて登壇した内容と当日もらったQ＆Aを紹介します。 社内の DocBase 共有したところとても反響をいただき、自分の記事の中で今年一番 “いいね” をいただきました。 ぜひ社外の方にも読んでいただきたいと思い執筆しています...",
+      "published": "2026-12-18T04:03:50Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1719bc795f75bfec85e4424defd97b6c",
+      "title": "仕事ができる人の「具体的ムーブ」大全｜もとやま",
+      "link": "https://note.com/yusuke_motoyama/n/n4678447e172b",
+      "summary": "仕事ができる人の「考え方」を語った本はたくさんあります。 ・まずは目的を具体的に押さえる ・ゴールから逆算する ・相手の立場にたって考える ・何をやるかより「どの順でやるか」にこだわる ・わかりやすく話す/書く などなど。 ただ、1つひとつは言うは易く行うは難しで、「相手の立場にたって考えなさい」と...",
+      "published": "2026-12-12T10:03:40Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e6ffc350654138f90cf5249ba3fdba18",
+      "title": "ポスト量子暗号（PQC）への移行・24.04のテストと22.04の計画，Ubuntu 27.04（tenacious）の開発：初期セットアップUIの変更，Ubuntu StudioとEdubuntuの方向性 | gihyo.jp",
+      "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/18",
+      "summary": "Ubuntu Weekly Topics ポスト量子暗号（PQC）への移行⁠⁠・24.04のテストと22.04の計画⁠⁠，Ubuntu 27.04（tenacious）の開発⁠⁠：初期セットアップUIの変更⁠⁠，Ubuntu StudioとEdubuntuの方向性 ポスト量子暗号（PQC）への移行⁠...",
+      "published": "2026-12-18T02:05:10Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9c7932fdea752a60ca137120520108f1",
+      "title": "複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+      "summary": "複合機のメールが止まっても「仕様通り」 Exchange OnlineのSMTP基本認証、1月末から無効化：ITニュースピックアップ MicrosoftはExchange OnlineのSMTP AUTH基本認証を2027年1月末から順次無効化するとあらためて告知した。遮断後の緊急要請は受け付けない...",
+      "published": "2026-12-18T02:10:23Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2c36eed8cb9da4dfa471e308c8b6b1c3",
+      "title": "今年使ったGo周りの技術スタック",
+      "link": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+      "summary": "はじめに 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるか...",
+      "published": "2026-12-17T09:31:17Z",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b2be1db7ba896d18676a933cb15122fb",
+      "title": "AI Builder Daysにて「AI-native SDLCを教えてみて気づいたAI時代の開発プロセスの変え方」というテーマで登壇しました！ #AIBuildersDay2026",
+      "link": "https://dev.classmethod.jp/articles/ai-native-sdlc-learn/",
+      "summary": "AI Builder DaysでAI-native SDLCについて発表した際の資料と、そこから気づいたAI時代の開発プロセスの変え方についてシェアします。",
+      "published": "Sat, 19 Dec 2026 06:51:06 GMT",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b42c0d3fdbb7192e7a6f74e2cab06068",
+      "title": "Amazon Connect の着信フローからZendeskの音声 AI エージェントを呼んで、日本語で会話してみた",
+      "link": "https://dev.classmethod.jp/articles/amazon-connect-zendesk-contact-center-voice-ai-agent/",
+      "summary": "Zendesk Contact Center の音声 AI エージェントを、Amazon Connect の着信フローから呼んで日本語で電話してみました。Amazon Connect 側に何ができ、外部の AI エージェントとどうつながっているのか（A2A・音声ストリーミング）を中から見ていきます。",
+      "published": "Sat, 19 Dec 2026 05:58:31 GMT",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "f8b0c4fac224c87e56d1a74a71f59d32",
+      "title": "AWS HealthOmics のために Seqera Cloud のアカウントを作成してアクセストークンを発行してみる",
+      "link": "https://dev.classmethod.jp/articles/aws-healthomics-seqera-cloud-access-token/",
+      "summary": "HealthOmics で Seqera Containers を使う前に、Seqera Cloud のアクセストークンを用意しておきましょう。",
+      "published": "Sat, 19 Dec 2026 01:47:41 GMT",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "679ac1d3a79902ab1280fa2f90664e66",
+      "title": "[アップデート] Amazon Aurora DSQL が PostgreSQL のトリガーにも対応しました",
+      "link": "https://dev.classmethod.jp/articles/aurora-dsql-triggers/",
+      "summary": "ついにトリガーも！！",
+      "published": "Sat, 19 Dec 2026 01:36:54 GMT",
+      "fetched_at": "2026-12-19T07:16:08.251365+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-19T00:58:02.874515+00:00"
+  "updated_at": "2026-12-19T07:16:08.251365+00:00"
 }

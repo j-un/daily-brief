@@ -1639,7 +1639,267 @@
       "fetched_at": "2026-12-21T20:38:28.109712+00:00",
       "feed_name": "MusicTech",
       "category": "music"
+    },
+    {
+      "entry_id": "60497d719e8281ca58e75bcf27d999c4",
+      "title": "Starship Flight 16",
+      "link": "https://www.spacex.com/launches/starship-flight-16",
+      "summary": "Article URL: https://www.spacex.com/launches/starship-flight-16 Comments URL: https://news.ycombinator.com/item?id=50997451 Points: 182 # Comments: 61",
+      "published": "Mon, 21 Dec 2026 21:10:34 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "496954e10d379a9eb5eacd33df850f89",
+      "title": "Portugal's largest bank shuts website and app after cyberattack",
+      "link": "https://www.cgd.pt/",
+      "summary": "Article URL: https://www.cgd.pt/ Comments URL: https://news.ycombinator.com/item?id=50997270 Points: 138 # Comments: 59",
+      "published": "Mon, 21 Dec 2026 20:57:27 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "421eb017ae78ca6fe41147b4577a7be4",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "link": "https://www.jonat.li/writing/share-your-traces",
+      "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 421 # Comments: 114",
+      "published": "Mon, 21 Dec 2026 20:45:25 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1f71b050f1ddf6bc6b92f241e6a8c544",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "link": "https://commontraces.org/",
+      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 248 # Comments: 30",
+      "published": "Mon, 21 Dec 2026 19:52:37 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6970173c2095c69eb2ac777e6779609d",
+      "title": "AWS WAF コンソールの新しいルール管理エクスペリエンス: ルールの確認・編集・並べ替えを効率化",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+      "summary": "本記事では、AWS WAF コンソールでオプトインして利用できる新しいルール管理エクスペリエンスを紹介します。フルページのルールテーブルには、保護パック (ウェブ ACL) のルールがデフォルトで評価順に表示されます。各ルールの優先度、アクション、WCU 使用量に加え、保護パックのデフォルトアクショ...",
+      "published": "Mon, 21 Dec 2026 23:44:06 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "625625bc3d9c7778770a3d607fc9350e",
+      "title": "実行されるバイトを信頼する: LLM と自動推論でマシンコードレベルの形式的検証を自動化",
+      "link": "https://aws.amazon.com/jp/blogs/news/trusting-the-bytes-automated-formal-verification-at-the-machine-code-level/",
+      "summary": "本記事では、LLM を活用してマシンコードレベルの形式的検証を自動化した取り組みを紹介します。対象は、ポスト量子暗号 ML-KEM の実装である mlkem-native と、署名規格 ML-DSA を実装した姉妹ライブラリの mldsa-native です。GCC と Clang でコンパイルした...",
+      "published": "Mon, 21 Dec 2026 23:27:39 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "50ba3d03dd8f053bc4c84a637eecfed0",
+      "title": "Amazon Scholar が自動推論で 100 年近く前の幾何学の問題を解決",
+      "link": "https://aws.amazon.com/jp/blogs/news/amazon-scholar-solves-century-old-problem-with-automated-reasoning/",
+      "summary": "本記事では、Amazon Scholar でカーネギーメロン大学教授の Marijn Heule が、ベルリン工科大学の Manfred Scheucher 氏とともに、100 年近く前に提起された幾何学の「ハッピーエンド問題」の未解決ケースを解決した成果を紹介します。SAT ソルバーによる自動推論...",
+      "published": "Mon, 21 Dec 2026 23:24:21 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "0313751794d4b3e425aaf3bb1717886f",
+      "title": "Landing Zone Accelerator on AWS の Universal Configuration と LZA Compliance Workbook のご紹介",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-landing-zone-accelerator-on-aws-universal-configuration-and-lza-compliance-workbook/",
+      "summary": "Landing Zone Accelerator on AWS (LZA) の最新サンプルセキュリティベースライン「Universal Configuration」と、AWS Artifact で利用可能な「LZA Compliance Workbook」を紹介します。LZA Compliance ...",
+      "published": "Mon, 21 Dec 2026 23:23:38 +0000",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "c702d848f8159e55b1c679bfd6775954",
+      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+      "summary": "AWS now offers Claude Sonnet 5.6 and Claude Opus 5.6, the latest Claude models for everyday coding and professional work, on Amazon Bedrock in the AWS...",
+      "published": "Mon, 21 Dec 2026 20:25:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "0690cf20497345eac146eba60c3224e8",
+      "title": "Amazon Connect Customer adds 50 new voices for agentic self-service",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-50-new-voices/",
+      "summary": "Amazon Connect Customer adds 50 new voices for agentic self-service across 36 existing locales, bringing the total to more than 200 voice options. Wit...",
+      "published": "Mon, 21 Dec 2026 20:13:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "46086ed2a012b81fe39a5284e5ccde92",
+      "title": "Amazon Connect Customer Profiles now supports Amazon Connect Customer Global Resiliency",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-profiles-global-resiliency/",
+      "summary": "Amazon Connect Customer Profiles supports global resiliency for your customer data stored within Amazon Connect Customer. You configure Customer Profi...",
+      "published": "Mon, 21 Dec 2026 20:00:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "cc6e782109428a3dda9175be70c8ff08",
+      "title": "Amazon Connect Customer now supports four new locales for agentic voice experiences",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-4-new-locales/",
+      "summary": "Amazon Connect Customer now supports four new locales for agentic voice, with 18 new natural-sounding voices across Catalan (ca-ES), Basque (eu-ES), G...",
+      "published": "Mon, 21 Dec 2026 18:30:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "a4d37afee66527d9702a4ce388debc03",
+      "title": "AWS Storage Gateway now supports LDAPS for Active Directory on S3 File Gateway",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/storage-gateway-ldaps-s3-file-gateway/",
+      "summary": "AWS Storage Gateway now supports LDAP over TLS (LDAPS) between Amazon S3 File Gateway and Microsoft Active Directory for SMB file shares. This encrypt...",
+      "published": "Mon, 21 Dec 2026 13:00:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "e91232b6bab07e4a7156a6232d9d48fc",
+      "title": "Amazon SQS now supports up to 100 message attributes",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-sqs-100-message-attributes/",
+      "summary": "Amazon Simple Queue Service (Amazon SQS) now supports up to 100 message attributes per message, increased from 10, so you can attach richer metadata t...",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "1fad06b451a62e0edcf7571ef39687b4",
+      "title": "Amazon WorkSpaces Personal now supports restore and rebuild from multiple snapshots",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-restore-rebuild-snapshots/",
+      "summary": "Amazon WorkSpaces Personal now lets administrators choose from snapshots taken over the last 5 days when they restore or rebuild a WorkSpace. If a fau...",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "896a18a88c0b087d57594eeaaa027f9e",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "summary": "AWS Transit Gateway now supports Policy-Based Routing (PBR), giving network administrators granular control over how traffic is forwarded across their...",
+      "published": "Mon, 14 Dec 2026 18:23:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "ec6cf6c96c7a1ca1382874eb15f49c81",
+      "title": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載",
+      "link": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "summary": "JetBrains、既存IDE製品群の後継となる「JetBrains Focus」発表。基本無料ですべてのプログラミング言語に対応、AIエージェント標準搭載 JetBrainsは、既存のJetBrains IDE製品群の後継となる「JetBrains Focus」を発表しました。 After 26 ...",
+      "published": "2026-12-21T15:51:38Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "85beaf347a5eb8fbd130ab9893723c27",
+      "title": "三井住友信託銀行で最大約377万件の顧客情報漏えいか 振込先の口座番号やキャッシュカードの暗証番号も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004263/",
+      "summary": "三井住友信託銀行は12月21日、確定拠出年金（DC）の資産残高の確認や積立貯蓄の申し込みなどに使うWebサービス「三井住友信託ライフガイド」とその関連システムの一部が不正アクセスを受け、顧客情報が漏えいした可能性があると発表した。対象は最大約377万件の顧客情報で、うち850件分にはキャッシュカード...",
+      "published": "2026-12-21T11:53:28Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6168fbcdd2cc4af0b642d05690eaa211",
+      "title": "OpenAIのAIエージェントたち、仕事を後回しに「結婚式」を開催 「娘」まで誕生",
+      "link": "https://japan.cnet.com/article/35256708/",
+      "summary": "半導体の仕組みを詩で説明、やがて創作自体が目標に OpenAIが公表した暫定報告書によると、実験が始まったのは12月17日。社員が社内研究用のAIモデル「EIM1」を使って数十のAIエージェントを立ち上げ、半導体とその上で動くプログラムの性能を高める作業を任せた。AI同士が作業の進め方を相談するため...",
+      "published": "2026-12-21T07:05:30Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8226fd274e1abba287abab8cf778ee62",
+      "title": "AI文字起こしツール「Notta」、サイバー攻撃でサービス停止 顧客データへの影響を調査中",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004260/",
+      "summary": "AI文字起こしツール「Notta」を提供するNotta（東京都千代田区）は12月21日、外部からのサイバー攻撃を検知したため、同サービスの提供を停止していると発表した。21日中は停止を継続し、1～2日以内のサービス再開を目指す。顧客データへの影響についても調査を進めているという。 同社は20日、We...",
+      "published": "2026-12-21T14:41:17Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "db0d423e2358f5aa99c8cf2527a4d7bc",
+      "title": "三井住友銀行アプリ「iOS 18以上」に緊急引き上げ 影響を受ける端末は（山口健太） - エキスパート - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/expert/articles/58fbfc756ba66c66fad5d83927d6cbecc422ec50",
+      "summary": "12月23日よりiOS 18未満は順次サポートを終了するという（三井住友銀行のWebサイトより、筆者撮影） 12月21日、三井住友銀行は「iOS 18未満」の端末のサポートを順次終了し、「iOS 18以上」に引き上げることを発表しました。 12月23日からは順次適用するという慌ただしさですが、なぜこ...",
+      "published": "2026-12-21T08:39:37Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c6990c00df714e528802513813121f07",
+      "title": "AIの不正、ヒトが見抜けるのは「あと半年〜1年」--Google DeepMind研究チーム責任者が退社 開発減速求める",
+      "link": "https://japan.cnet.com/article/35256672/",
+      "summary": "Google DeepMindでAIの判断の仕組みを研究するチームを率いていたニール・ナンダ氏が、Googleを退社し、各国政府にAI開発のペースを落とすよう求めた。12月18日付の英紙ガーディアンへの寄稿で、開発が速すぎて、AIが不正を働く兆候を見抜く技術の研究が追いつかないとの見方を示した。",
+      "published": "2026-12-20T22:52:09Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "39d3b709b0b055581e50dbe4ed8bd2af",
+      "title": "音声会話AI「GPT-Live-1.2」をOpenAIが発表、聞き取りと発話を同時に行う全二重モデルのベンチマークで世界一",
+      "link": "https://gigazine.net/news/20261221-gpt-live-1-2/",
+      "summary": "「OpenAI史上最も賢く、最も自然な声で話す」という音声モデル「GPT‑Live‑1.2」が発表されました。 Introducing GPT-Live-1.2 with full-duplex video | OpenAI https://openai.com/index/introducing-...",
+      "published": "2026-12-21T03:13:48Z",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8b041602f4ab35b7646c6eb334e62178",
+      "title": "入社して半年が経ったので、ジョインブログに書いた目標を振り返ってみた",
+      "link": "https://dev.classmethod.jp/articles/202612-hayashi-six-months-after-joined/",
+      "summary": "クラスメソッドに入社して半年が経ちました。ジョインブログに書いた4つの目標と、この半年で感じたことを振り返ります。",
+      "published": "Mon, 21 Dec 2026 22:13:51 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "853192fce602688003d3de7500e6135d",
+      "title": "Claude Code v2.1.354 の主要アップデート - Opus 5.6・Sonnet 5.6 の追加と既定モデルの変更",
+      "link": "https://dev.classmethod.jp/articles/20261222-cc-updates-v2-1-354/",
+      "summary": "Claude Code v2.1.354 の主要アップデートを解説。Claude Opus 5.6 と Sonnet 5.6 が追加され、多くのプランで既定になりました。5.6 への切り替わり、5.5 に固定する方法、Amazon Bedrock 東京リージョンの対応状況を確認し、破壊的変更 19 ...",
+      "published": "Mon, 21 Dec 2026 22:07:39 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b9925d4b90c8262b0a42240331f3e8f5",
+      "title": "テクサポにAIエージェントを導入して分かった、AI施策を始める前に考えておきたいこと",
+      "link": "https://dev.classmethod.jp/articles/things-to-consider-before-ai-initiatives-tech-support/",
+      "summary": "この1年で、テクサポにAI導入を推進する施策としてAIエージェントを構築し導入した体験を得ることができました。そのうまくいった・いかなかったことの両面を振り返りながら、改めて施策を始める時点でこんなこと考えておけばよかったなと思ったことをまとめてみました。",
+      "published": "Mon, 21 Dec 2026 22:00:00 GMT",
+      "fetched_at": "2026-12-21T23:46:46.615290+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-21T20:38:28.109712+00:00"
+  "updated_at": "2026-12-21T23:46:46.615290+00:00"
 }

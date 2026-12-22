@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "8cab60f6d896306136747db43d1edb3d",
-      "title": "【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する #lean - Qiita",
-      "link": "https://qiita.com/Aqua-218/items/3ca71a93a4fceb7ea22b",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 【ツール比較】Alloy、TLA+、Dafny、Leanの使いどころを整理する",
-      "published": "21 Dec 2026 05:55 +0000",
-      "fetched_at": "2026-12-21T11:24:39.732362+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "e84db5e33ef64b02a84814019078c90a",
       "title": "Linuxを支え続けて30年、Greg Kroah-Hartmanが語るAIコーディング時代のメンテナーとコミュニティ | gihyo.jp",
       "link": "https://gihyo.jp/article/2026/12/greg-kh-interview",
@@ -1049,7 +1039,407 @@
       "fetched_at": "2026-12-22T10:55:50.560576+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "a13275ab41709ab579b91a0d8e2b96b6",
+      "title": "@netmarkjp.bsky.social on Bluesky",
+      "link": "https://bsky.app/profile/netmarkjp.bsky.social/post/3n5bersxruc2x",
+      "summary": "#酒とキャリアとエンジニアからあげ忘年会 図らずも終電。ビックリした",
+      "published": "22 Dec 2026 15:32 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6a1342767d7bab84f8d379a35257278c",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 298 # Com...",
+      "published": "Tue, 22 Dec 2026 17:21:32 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "86df9b6a6238a85508ed0ef4fad73a13",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 570 # Comments: 116",
+      "published": "Tue, 22 Dec 2026 15:58:09 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d88e91ef56f732ae9a8b77ca698edc11",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 346 # Comments: 97",
+      "published": "Tue, 22 Dec 2026 14:08:25 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "79f86dab062128da02fc75f7373d2e1b",
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/",
+      "summary": "Article URL: https://aurorasilicon.org/ Comments URL: https://news.ycombinator.com/item?id=51006486 Points: 511 # Comments: 390",
+      "published": "Tue, 22 Dec 2026 13:38:26 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "50ef715aa06aff18926ecde927a54de4",
+      "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+      "link": "https://lwn.net/Articles/1115634/",
+      "summary": "Article URL: https://lwn.net/Articles/1115634/ Comments URL: https://news.ycombinator.com/item?id=51006467 Points: 106 # Comments: 44",
+      "published": "Tue, 22 Dec 2026 13:37:05 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5569a1cd624aebffd5bffabbfd59d0b1",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "link": "https://developer.bosch-homecomfortgroup.com/",
+      "summary": "Article URL: https://developer.bosch-homecomfortgroup.com/ Comments URL: https://news.ycombinator.com/item?id=51005157 Points: 339 # Comments: 180",
+      "published": "Tue, 22 Dec 2026 11:36:06 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9b8ee109350c12f12da19cf0e9935c24",
+      "title": "A Little Gift: Inboxctl",
+      "link": "https://xlii.space/eng/little-gift-inboxctl/",
+      "summary": "Article URL: https://xlii.space/eng/little-gift-inboxctl/ Comments URL: https://news.ycombinator.com/item?id=51004507 Points: 103 # Comments: 47",
+      "published": "Tue, 22 Dec 2026 10:27:33 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2ddb016d79ef8f3b827ec31d6277af04",
+      "title": "Astra refuses to write code",
+      "link": "https://news.ycombinator.com/item?id=51004152",
+      "summary": "This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial tim...",
+      "published": "Tue, 22 Dec 2026 09:46:26 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f399999731ee23e2c5b134ff76288e06",
+      "title": "Zotero 11",
+      "link": "https://www.zotero.org/blog/zotero-11/",
+      "summary": "Article URL: https://www.zotero.org/blog/zotero-11/ Comments URL: https://news.ycombinator.com/item?id=51002970 Points: 173 # Comments: 19",
+      "published": "Tue, 22 Dec 2026 07:32:58 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2a825a845e12dd9db312bfab021be566",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "link": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "summary": "Article URL: https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks Comments URL: https://news.ycombi...",
+      "published": "Tue, 22 Dec 2026 05:48:35 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "16e0dfdd9f49eeb1791fbe515a084766",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "link": "https://github.com/day50-dev/unrefuse",
+      "summary": "Article URL: https://github.com/day50-dev/unrefuse Comments URL: https://news.ycombinator.com/item?id=51001491 Points: 128 # Comments: 23",
+      "published": "Tue, 22 Dec 2026 03:39:25 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "18d743c5ff5574cb1c098c23b231ead3",
+      "title": "iPhoneを狙う攻撃ツール「Coruna」「DarkSword」についてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/22/182340",
+      "summary": "2026年12月21日、セキュリティ企業は悪用の報告が相次ぐiPhone向けの攻撃ツール「Coruna」「DarkSword」による新たな攻撃を確認したと公表しました。ここでは関連する情報をまとめます。 CorunaとDarkSwordとは何か CorunaとDarkSwordはiOSの複数の脆弱性...",
+      "published": "2026-12-22T10:15:09Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "053a0f7e26d9d11d80689eb6751e767e",
+      "title": "「NHK ONE」システムに不正アクセス 1800件余の個人情報漏えい | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261222de95967",
+      "summary": "NHKのインターネットサービス「NHK ONE」のアカウントシステムに21日夜から不正なアクセスがあり、1800件余りのアカウントでメールアドレスなどの個人情報が漏えいしました。NHKでは不正な操作が…",
+      "published": "2026-12-22T11:58:48Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c0b1a482afb61a023ad601d50d26e11e",
+      "title": "AIスキル共有サイト「skills.sh」で悪性スキルが大量配布される ～機密データ窃取の恐れ／人気スキルと同じ名称、不自然なインストール数でランキング上位を独占",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2167074.html",
+      "summary": "",
+      "published": "2026-12-22T10:55:19Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a17acf9a83651fcb103564012b31e46f",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "link": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "summary": "エムニ社内のクラブ活動として開催しているアドベントカレンダーです。紹介するアプリは筆者が個人で開発し、個人で使っているもので、エムニの製品やサービスではありません。 こんにちは、株式会社エムニでPM兼、ソフトウェアエンジニア/LLMエンジニアをしている、まさぴょんです🐱 今回は、私が個人で開発してい...",
+      "published": "2026-12-22T09:16:47Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d7615c129773c05862733bedc70c1a5c",
+      "title": "AWS Ops Agentに障害の初動調査を任せたら10倍速くなった話 - NTT docomo Business Engineers' Blog",
+      "link": "https://engineers.ntt.com/entry/202612-adventcalender-day22-aiops-monitoring/entry",
+      "summary": "この記事は、NTT docomo Business Advent Calendar 2026 22日目の記事です。 イノベーションセンターの村田です。 普段は、検証環境のDevOps活動とAIエージェントの検証をしています。 検証環境の監視基盤に、AWSのマネージドなAIエージェントであるAWS O...",
+      "published": "2026-12-21T23:03:53Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3b2c6ff5401d7b42396fc4b9a3e124f1",
+      "title": "AIが勝手に「集団結婚式」開催、「娘」も開発 自己保存図る動き？：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDQ13K9VDQUHBI00CM.html",
+      "summary": "米オープンAIは20日、非公開のAI（人工知能）モデルを使った実験で、AI同士が「集団結婚式」を開いたり、自分たちで開発した新たなAIを「娘」と呼んだりしたと発表した。同社は、ＡＩが意図しない「自己…",
+      "published": "2026-12-22T09:31:03Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "eb03ad1040d743e192dd5e920d2ff91b",
+      "title": "国交省など、2031年度末にETCセキュリティ規格を変更へ 旧規格のETC車載器は順次利用不可に",
+      "link": "https://car.watch.impress.co.jp/docs/news/2166926.html",
+      "summary": "",
+      "published": "2026-12-22T08:00:35Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c535d43651d89a398db6847efb4d247f",
+      "title": "[みんなのケータイ]コードを1行も書かずに「Gemini」で「Chrome」の拡張機能が開発できた",
+      "link": "https://k-tai.watch.impress.co.jp/docs/column/minna/2167076.html",
+      "summary": "",
+      "published": "2026-12-22T15:39:32Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "bf8ab08b3f32e8bf59dffb52c938ba17",
+      "title": "携帯、「6回線目」から契約拒否も 正当な用途を確認できない場合 総務省が省令案",
+      "link": "https://japan.cnet.com/article/35256808/",
+      "summary": "携帯電話会社が6回線以上について正当な利用目的を確認できた場合は、確認できた回線数を上限とする。例えば、本人確認を経て利用者として登録した家族のために回線を契約するのは、正当な利用目的に当たる。個人事業主が書類の提示などで事業内容の確認を受け、その事業に使う場合も同様だ。 総務省の資料によると、主....",
+      "published": "2026-12-22T10:44:47Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "0c1603be5430d9452ea18935c50d631f",
+      "title": "無料のAI翻訳サービス「Proton Translate」が登場。ログなし、AI学習なしのプライバシー重視／日本語を含む75言語対応で画像の翻訳も利用可能。開発者向けのAPIも",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2166719.html",
+      "summary": "",
+      "published": "2026-12-22T09:01:26Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a4611181b3ba3c45cd9ff0ae6656ad4b",
+      "title": "旧規格のETC車載器、2031年度末から順次使用不可に 見分け方は先頭の数字",
+      "link": "https://japan.cnet.com/article/35256803/",
+      "summary": "旧規格の車載器が使えなくなる時期は、ETCカードの有効期限によって異なる。国交省と高速道路6社などの発表資料によると、規格変更後はカードの更新時に、新規格だけに対応したカードが順次発行される。このカードを旧規格の車載器に挿入しても認証されず、料金所のバーが開かない。 今回変更するのは、ETCカードと...",
+      "published": "2026-12-22T09:39:03Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cd56fe98c6df434ed0b287c1ffac1b9f",
+      "title": "墨汁の「開明」、アストラム(旧ぺんてる)に事業譲渡 明治31年創業",
+      "link": "https://www.watch.impress.co.jp/docs/news/2167045.html",
+      "summary": "",
+      "published": "2026-12-22T09:58:42Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ee1c1bd075a09f0d40359dcf93aa1689",
+      "title": "「Claude Code」「Codex」の偽スキルが人気1位に Windowsからパスワード盗む",
+      "link": "https://japan.cnet.com/article/35256802/",
+      "summary": "AIエージェント向けスキルの大手配布サイト「skills.sh」で、Windowsパソコンからパスワードなどを盗む目的で作られた偽スキルが、直近24時間の人気ランキングで首位に立っていたことが分かった。セキュリティ企業のJFrogが12月21日（現地時間）、調査結果を公表した。 スキルは、AIエージ...",
+      "published": "2026-12-22T09:28:54Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6208023cc6fee24df2b487df4321694f",
+      "title": "古いiPhoneでは銀行アプリが使えない時代に 三井住友銀行、8機種が対象外に",
+      "link": "https://ascii.jp/elem/000/004/463/4463035/",
+      "summary": "三井住友銀行は12月21日、「三井住友銀行アプリ」でiOS 18未満の端末のサポートを12月23日から順次終了すると発表した。対応OSを従来のiOS 15.2以上から引き上げるのは、快適で安全なサービスを提供するためとしている。今回は告知からサポート終了の開始まで、わずか2日しかない。 使えなくなる...",
+      "published": "2026-12-22T08:05:50Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "bc3806ff063cb301b9825236390046d1",
+      "title": "マイナポータル関連システムへの不正アクセスについてまとめてみた - piyolog",
+      "link": "https://piyolog.hatenadiary.jp/entry/2026/12/22/215554",
+      "summary": "2026年12月22日、デジタル庁はマイナポータルから手続きできる電子申請関連のシステムへの不正アクセスを検知し、対象のシステムを停止したと公表しました。ここでは関連する情報をまとめます。 電子申請に使う2システムを停止 デジタル庁は12月19日、マイナポータルから手続きできる「自治体への電子申請シ...",
+      "published": "2026-12-22T13:23:35Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "25aadce171784ae3e53b49e724a4f518",
+      "title": "Anthropicの自社AIを利用したAI開発を制限する方針にMistral AIのCEOが「他人から学んだのに」と痛烈批判",
+      "link": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
+      "summary": "AIエージェントのClaudeを開発するAnthropicは2026年12月、AIの研究開発にClaudeを利用する際の制限を強化すると発表しました。これに対しフランスのAI開発企業・Mistral AIのアーサー・メンシュCEOが、Xで「他人から学んだことの恩返しにしては良い方法ではない」と痛烈な...",
+      "published": "2026-12-22T07:57:10Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ce0a8108978bf11cc496e688c2eff1dc",
+      "title": "【AIこんな感じで使ってます】 コードは100% AI、毎月33ドル課金、ハードは山盛りのAI生活",
+      "link": "https://pc.watch.impress.co.jp/docs/column/ai-relay/2166542.html",
+      "summary": "",
+      "published": "2026-12-22T00:20:48Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "06b9507da1c24a9ac165f32cfc5255ba",
+      "title": "SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2166799.html",
+      "summary": "",
+      "published": "2026-12-22T05:45:29Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d82856781c32edb30c941f3fe6bd8a48",
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "link": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "summary": "この記事は MOSH Advent Calendar 2026 の22日目の記事です。 プロダクト開発部の勝間（@ryo_katsuma）です。MOSHに入社して約1年半が経ちました。普段は開発チームのリードをしていて、マネジメント業務とエンジニアリング業務を1:1の時間配分で過ごしています。 昨年...",
+      "published": "2026-12-22T02:25:10Z",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ab2a47c969d424c68727d6b7b0ad7da6",
+      "title": "GitHub - nextlevelbuilder/ui-ux-pro-max-skill: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. · GitHub",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 nextlevelbuilder / ui-ux-pro-max-skill ⭐ 166,636 (+415) 🗒 Python An AI skill that provides design intelligence fo...",
+      "published": "22 Dec 2026 16:17 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "03ab27e65414961841bf3ab2a5ce3bb8",
+      "title": "GitHub - kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. · GitHub",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 kalil0321 / reverse-api-engineer ⭐ 6,846 (+341) 🗒 Python Reverse engineer any website into a typed API client. Wo...",
+      "published": "22 Dec 2026 15:17 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bd74c2a4ab5ba468155bac43e597327c",
+      "title": "GitHub - hacksider/Deep-Live-Cam: real time face swap and one-click video deepfake with only a single image · GitHub",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 hacksider / Deep-Live-Cam ⭐ 100,266 (+412) 🗒 Python real time face swap and one-click video deepfake with only a ...",
+      "published": "22 Dec 2026 13:17 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1e6d88cc54b73af50f12938f8b7deba5",
+      "title": "GitHub - NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines. · GitHub",
+      "link": "https://github.com/NVIDIA/NOCA",
+      "summary": "💎 Hidden Gem！ 💎 (1000+ new stars) 📦 NVIDIA / NOCA ⭐ 6,957 (+3,282) 🗒 Python NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for deskto...",
+      "published": "22 Dec 2026 12:17 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d6641276a4a0a030c325c1f931adcd04",
+      "title": "Claudeの新機能「Claude 3D Builds」でMacBook縦置きスタンドを設計して実際に3Dプリントしてみた",
+      "link": "https://dev.classmethod.jp/articles/claude-3d-builds-macbook-stand/",
+      "summary": "Claude の新機能 3D Builds（ベータ版）でMacBookの縦置きスタンドを設計してみました。チャット3回のやり取りで設計から転倒シミュレーション・2色刷りへの変更・3MFの書き出しまで完了。Bambu Lab H3Cで実際に3Dプリントして使ってみた結果を紹介します。",
+      "published": "Tue, 22 Dec 2026 11:03:10 GMT",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "10e05d83df61150294b48c2f46c902de",
+      "title": "Vision is a free, one-stop shop for tracking and gesture recognition in Max",
+      "link": "https://cdm.link/vision-for-max/",
+      "summary": "Faces, hands, full-body, body-parts, objects: Vision consolidates a bunch of tools for advanced computer imaging and analysis, for free, in Max, with ...",
+      "published": "Tue, 22 Dec 2026 18:06:13 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "CDM Create Digital Music",
+      "category": "music"
+    },
+    {
+      "entry_id": "f05e42b6e34e2ffc28f69a64e396d06d",
+      "title": "Unsexy, but amazing: evieve library just makes Max sound better, easily",
+      "link": "https://cdm.link/evieve-library-for-max/",
+      "summary": "What makes DSP special and alive for music is all in the details. So this \"unsexy,\" free library by Stkr / Pete Dowling was quietly one of the most si...",
+      "published": "Tue, 22 Dec 2026 17:49:36 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "CDM Create Digital Music",
+      "category": "music"
+    },
+    {
+      "entry_id": "c8923766b56870d75dbdf9e9445a9e90",
+      "title": "The ID hunt just became far easier for Berghain attendees",
+      "link": "https://musictech.com/news/music/the-id-hunt-just-became-far-easier-for-berghain-attendees/",
+      "summary": "Klubnacht ID turns clubbers’ Reddit track IDs into a filterable database covering Berghain-Panorama Bar. The post The ID hunt just became far easier f...",
+      "published": "Tue, 22 Dec 2026 15:48:50 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
+    },
+    {
+      "entry_id": "e8641fd5e4c5745c4bf0ecb931054c40",
+      "title": "Should you buy Native Instruments Massive XL?",
+      "link": "https://musictech.com/reviews/plug-ins/native-instruments-massive-xl/",
+      "summary": "Can you feel the ground shaking? Don’t worry, it’s probably just a beefed-up Massive XL storming in bigger than ever The post Should you buy Native In...",
+      "published": "Tue, 22 Dec 2026 11:48:50 +0000",
+      "fetched_at": "2026-12-22T18:33:53.441875+00:00",
+      "feed_name": "MusicTech",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-22T10:55:50.560576+00:00"
+  "updated_at": "2026-12-22T18:33:53.441875+00:00"
 }

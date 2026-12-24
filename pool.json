@@ -1,4 +1,75 @@
 {
-  "articles": [],
-  "updated_at": "2026-12-24T23:06:08.082579+00:00"
+  "articles": [
+    {
+      "entry_id": "0b70426f830a655b5d40b6ccd76d5266",
+      "title": "Strands Box の紹介: Dogwood を活用した AI エージェント向けサンドボックス",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-strands-box-ai-agent-sandboxes-powered-by-dogwood/",
+      "summary": "AI エージェントの自律性を活かしながら、危険なコマンドの実行や認証情報への意図しないアクセスをどう防ぐか。本記事では、AWS がデベロッパープレビューとしてリリースしたオープンソースのサンドボックス Strands Box を紹介します。OS レベルの分離と Dogwood で記述するきめ細かなポ...",
+      "published": "Thu, 24 Dec 2026 23:09:19 +0000",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "f23d5899f4c3a6550fc20459719446a8",
+      "title": "Dogwood Local Engine の紹介: 時系列条件に基づくエージェントアクションのガバナンス",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-the-dogwood-local-engine-temporal-governance-for-agent-actions/",
+      "summary": "Dogwood Local Engine は、AI エージェントのツール呼び出しを、過去のアクションの結果や順序、タイミングといった時系列条件に基づいて許可または拒否するオープンソースのエンジンです。本記事では、「直近 15 分以内にテストが成功し、それ以降に失敗したテスト実行がない場合に限り gi...",
+      "published": "Thu, 24 Dec 2026 23:08:05 +0000",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "d0b4d38a14754f087b5e58c4a8ed1e39",
+      "title": "Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the December 2026 Monthly Recommended Patch (MRP) for Oracle Database version ...",
+      "published": "Fri, 18 Dec 2026 04:15:00 GMT",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "045d168a3dbaa767655a2d5cc490839e",
+      "title": "JavaのWebアプリケーション開発で品質をどこまで自動チェックできるか調べてみた | 豆蔵デベロッパーサイト",
+      "link": "https://developer.mamezou-tech.com/blogs/2026/12/24/java-quality-checks/",
+      "summary": "こんにちは、デジタルアーキテクチャ事業部の伊藤です。 先日、AI-DLC（AWSが公開している、AIエージェントに開発を進めさせる手順のルール集）というツールを使い、中身をまったく知らない既存のアプリケーションに機能を足してもらいました。Excelをアップロードして明細を登録する機能です。フロントエ...",
+      "published": "2026-12-24T04:38:27Z",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "34843ee2d9b7cda8161ad96c888c44ae",
+      "title": "AV1より圧縮効率が約30％高い動画コーデック「AV2」のオープンソースエンコーダー「SVT-AV2」の開発版が公開される",
+      "link": "https://gigazine.net/news/20261225-svt-av2/",
+      "summary": "AOMediaのソフトウェア実装ワーキンググループ(SIWG)はAV2ビデオコーディングフォーマットに対応するオープンソースソフトウェアエンコーダー「SVT-AV2」の開発版を一般公開しました。 AOMedia Software Implementation Working Group Closes...",
+      "published": "2026-12-24T22:06:31Z",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d67839d40ef6186e951ddc35779f909a",
+      "title": "実装して体感する『AIが買い物をする未来』 / 開発者向けブログ・イベント | GMO Developers",
+      "link": "https://developers.gmo.jp/technology/89555/",
+      "summary": "AIに買い物を任せる時代がそこまで来ている AIが買い物をする未来に向けた技術の進展 AIエージェントがユーザーの希望に応じて商品を探索・比較し、購入までを支援する「エージェンティックコマース（Agentic Commerce）」という新しい購買の形が注目されています。 Meta社が2026年10月...",
+      "published": "2026-12-23T22:11:49Z",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "27e753ad93082a39aa3549a45599c3ae",
+      "title": "教えて先輩！ ラムダノート鹿野さん、高尾さんインタビュー —— テックブログの編集パートナーとして、ラムダノートさんに加わっていただきました！ - SmartHR Tech Blog",
+      "link": "https://tech.smarthr.jp/entry/2026/12/24/110932",
+      "summary": "こんにちは。SmartHRのDevRel（Developer Relations）ユニットのnattyです。2026年7月から、このテックブログの編集をinaoさんと一緒にしています。 この記事は、2023年8月に誕生したDevRelユニットの3周年記念企画の第二弾です。第一弾では「開発者コミュニテ...",
+      "published": "2026-12-24T21:21:22Z",
+      "fetched_at": "2026-12-24T23:51:10.893347+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    }
+  ],
+  "updated_at": "2026-12-24T23:51:10.893347+00:00"
 }

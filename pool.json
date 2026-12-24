@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "d3f150cd1d29ae948bd16369d931b412",
-      "title": "Rethinking Claude Code best practices / claude.dev Blog",
-      "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Rethinking Claude Code best practices",
-      "published": "23 Dec 2026 02:55 +0000",
-      "fetched_at": "2026-12-23T08:06:34.498886+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "13277ea878c7bb3b8ea6e85619b92a95",
       "title": "システム開発で失敗しない技術文書作成 | 技術評論社",
       "link": "https://gihyo.jp/book/2027/978-4-297-15505-6",
@@ -629,7 +619,537 @@
       "fetched_at": "2026-12-24T04:20:14.554236+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "6fc8dc59c84e46de5b265e0b475decea",
+      "title": "1年前に見送った DynamoDB の同名リストアを、グローバルテーブルの切り離しで検証した - KAKEHASHI Tech Blog",
+      "link": "https://kakehashi-dev.hatenablog.com/entry/2026/12/15/090000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 1年前に見送った DynamoDB の同名リストアを、グローバルテーブルの切り離しで検証した",
+      "published": "24 Dec 2026 08:55 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4b205e41b2a21b8d82815b3503816835",
+      "title": "社内の誰もがアプリを安全に公開できる基盤を Kubernetes で作っている - KAKEHASHI Tech Blog",
+      "link": "https://kakehashi-dev.hatenablog.com/entry/2026/12/16/090000",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 社内の誰もがアプリを安全に公開できる基盤を Kubernetes で作っている",
+      "published": "24 Dec 2026 06:55 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b7590d66196ad8fbca03e74f99cbaaf9",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points:...",
+      "published": "Thu, 24 Dec 2026 11:45:46 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9f1062f56dec2371e33660297ae30f7a",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: h...",
+      "published": "Thu, 24 Dec 2026 11:35:41 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "df4b07de0064e092351ceeb91a4c14bc",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombina...",
+      "published": "Thu, 24 Dec 2026 11:33:09 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "aa22856a0c0f57f660b72c87b53b83ce",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "summary": "Article URL: https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/ Comments URL: https://news.ycombin...",
+      "published": "Thu, 24 Dec 2026 11:23:22 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "434dc6ddb15d77032eba22786ed7df41",
+      "title": "Samsung moves SmartThings API access behind paywall",
+      "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/31...",
+      "published": "Thu, 24 Dec 2026 08:12:25 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d2309711210428e975b034a9fd937c49",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "link": "https://www.fermionresearch.com/research/neutrino-2/",
+      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 452 # Comments: ...",
+      "published": "Thu, 24 Dec 2026 06:01:58 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a5d44c2775a6398ab88338543c33f04f",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.co...",
+      "published": "Thu, 24 Dec 2026 05:23:39 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d313c2dad86cf06f6fb4ecc0c5b2d9bb",
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "link": "https://news.ycombinator.com/item?id=51031812",
+      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.We've opened numerous support tick...",
+      "published": "Thu, 24 Dec 2026 01:38:28 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f95851951e2672b9f1d52af8b31d8ec6",
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 145 # Comments: 53",
+      "published": "Wed, 23 Dec 2026 22:12:22 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4ed7f85b06bbc6e719a4f0a860fd42bb",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "link": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com...",
+      "published": "Wed, 23 Dec 2026 21:04:41 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "37c32e851113b0381262ad1386fc02d3",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "link": "https://hexagonmath.org/2612.06298v1",
+      "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 124 # Comments: 24",
+      "published": "Wed, 23 Dec 2026 20:45:35 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b406de5fa26211331f25ba3deabd269f",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "summary": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering. Each of the three peered Regions has its own endpoint and a full copy of yo...",
+      "published": "Fri, 18 Dec 2026 19:32:00 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "24c316b7b2c6414711aae579d84a887b",
+      "title": "AWS Lambda now supports layers with tag-based access control for all layer versions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-lambda-layers-resource-tags-abac/",
+      "summary": "AWS Lambda now supports layers as an AWS resource. A layer is the parent of its layer versions. Platform and security teams can create, view, update, ...",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "82b40614201b86c681827ebcf52704f3",
+      "title": "【重要】「お名前.com デスクトップクラウド」サービス終了について｜[2026/12/24]｜ドメイン取るならお名前.com",
+      "link": "https://www.onamae.com/news/article/11744/",
+      "summary": "このたびは、「お名前.com デスクトップクラウド」への不正アクセスにより、 お客様に多大なるご迷惑とご心配をおかけしておりますこと、あらためて深くお詫び申しあげます。 当社は、本サービスの再開に向けて検討を重ねてまいりました。 その結果、お客様の安全を最優先とする観点から 「お名前.com デスク...",
+      "published": "2026-12-24T10:53:59Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f489d674969acf02af9e26f7f6aafe1c",
+      "title": "気象庁、アップル子会社のiTunesとマイクロソフトに天気予報の業務許可",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167794.html",
+      "summary": "",
+      "published": "2026-12-24T10:01:21Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "67828128c1b0247fe2a298da70134f8b",
+      "title": "GMO、不正アクセス受けたクラウドサービス終了 データは返却せず：朝日新聞",
+      "link": "https://www.asahi.com/articles/ASVDS34FYVDSULFA01NM.html",
+      "summary": "GMOインターネットグループ傘下のGMOインターネットは24日、大規模な不正アクセスを受けて10月から停止していたクラウドサービス「お名前.comデスクトップクラウド」を同日付で終了したと発表した。…",
+      "published": "2026-12-24T10:34:27Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "099b2d672160ce988232cb887318bf7f",
+      "title": "無能なふりをして「？？？」などと煽りまくるとClaudeが著作権保護の制限を突破してエルヴィス・プレスリーの歌詞を出力することが判明",
+      "link": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "summary": "AI研究者がClaudeに著作権で保護された歌詞を出力させることに成功しました。Claudeの回答を理解できないふりを続けると、最終的に「折れた」とのことです。 Claude can’t help singing verbatim lyrics to Elvis songs - Mindgard h...",
+      "published": "2026-12-24T05:06:03Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "dad98c326faa7cf1564c313b8f9a3bd3",
+      "title": "【重要なお知らせ】外部からの不正アクセスによる情報漏えいに関するお知らせとお詫び",
+      "link": "https://www.dospara.co.jp/event/info-261223.html",
+      "summary": "株式会社サードウェーブ（東京都千代田区 代表取締役社長：永井正樹）は、当社システムが外部からの不正アクセスを受け、お客さまに関する情報の一部が外部に漏えいした可能性があることをお知らせいたします。皆さまに多大なるご心配とご迷惑をおかけしていますことを深くお詫び申し上げます。 なお、本件は、2026年...",
+      "published": "2026-12-24T04:10:20Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2bb2f2840457a973b10a2100d440ed74",
+      "title": "ドスパラ、727万人超の情報漏えいのおそれ じゃんぱらも78万件",
+      "link": "https://www.watch.impress.co.jp/docs/news/2167689.html",
+      "summary": "",
+      "published": "2026-12-24T05:37:45Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "34c0b05960dcd181a8ad5eaa126a8505",
+      "title": "「メルカリモバイル」サービス終了へ",
+      "link": "https://k-tai.watch.impress.co.jp/docs/news/2167771.html",
+      "summary": "",
+      "published": "2026-12-24T07:55:22Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4e722b8b6657e78200fbbdce01e63904",
+      "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
+      "link": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
+      "summary": "日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 書き言葉に強い日本語 TTS モデルと、読みの評価ベンチマーク SpeechFreq-Yomi https://pub.s...",
+      "published": "2026-12-24T03:01:59Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "efbbfea406713ef049d9aca1cfe2923d",
+      "title": "密かにすごい「HMDでの3D映画」。今年はついにMetaでも本格展開",
+      "link": "https://av.watch.impress.co.jp/docs/topic/pb2026/2167147.html",
+      "summary": "",
+      "published": "2026-12-24T03:56:43Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "ae90eb06c8e41d65c525afc2c4b0beb3",
+      "title": "ChatGPTとCodexで音声生成AIが利用可能になり効果音やBGMなどを作成可能に",
+      "link": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
+      "summary": "OpenAIはChatGPTとCodexのサウンド生成を改善したことを2026年12月24日に発表しました。ChatGPTとCodexで音声生成専用に構築されたモデルを利用できるようになり、既存のプロジェクトに音声を追加したり、最初から音声を念頭に置いて新しいものを作ったりできます。 We’ve i...",
+      "published": "2026-12-24T09:44:22Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "01f6cf58c45ebe1bc4c82800c717cacc",
+      "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた - every Tech Blog",
+      "link": "https://tech.every.tv/entry/2026/12/22/201913",
+      "summary": "この記事は every Tech Blog Advent Calendar 2026 の 25 日目の記事です。 目次 はじめに 理由 1: ソフトウェア開発の基本 難しい場面の扱いは、先に決めておく レビューで見つかったことを、ルールとテストに移す 決めたことと、その理由を書き残す 型とテストで守...",
+      "published": "2026-12-24T01:00:08Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "490cf075834f8f7881cd42fe333dd0f1",
+      "title": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも - AUTOMATON",
+      "link": "https://automaton-media.com/articles/newsjp/20261224-486873/",
+      "summary": "NVIDIAグラボの“SSD酷使”不具合、今度は「NVIDIA アプリ」で発生中とのユーザー報告。知らぬ間に消耗してるかも 「NVIDIA Overlay」を起動するたびに、SSDに大量のデータが書き込まれる不具合が生じている可能性があると、ユーザーから報告されている。 NVIDIAが提供する「NV...",
+      "published": "2026-12-24T05:23:22Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d6abe49bcc6979f82ab2ce0364070d69",
+      "title": "GIFアニメの画質をほぼ維持したままファイルサイズを約30％削減できるRust製エンコーダー「Supergif」を使ってみた",
+      "link": "https://gigazine.net/news/20261224-supergif/",
+      "summary": "GIFアニメの画質を維持しながらファイルサイズを削減できるというGIFエンコーダー「Supergif」が公開されました。既存のGIF規格との互換性を維持したまま圧縮効率を高められるとのことで、実際にSupergifとFFmpegで同じ動画を変換し、ファイルサイズや画質、変換時間を比較してみました。 ...",
+      "published": "2026-12-24T08:06:02Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8d7f23829a0ac328c72ad894e0ac973f",
+      "title": "360万行規模のコードでも変更チェックが約0.2秒で済む高速プログラミング言語「Blood」",
+      "link": "https://gigazine.net/news/20261224-blood-language/",
+      "summary": "高速な動作と開発のしやすさを両立させたオープンソースのプログラミング言語「Blood」が公開されています。Bloodはコードの変更チェックやテストを高速に実行できるほか、デスクトップアプリやウェブアプリの開発に必要なライブラリも豊富に備えています。 Blood: a stupidly fast la...",
+      "published": "2026-12-24T11:02:33Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b60e9c534c5d67916bf8b213057baae7",
+      "title": "Aitria、アポロ8号のコードをAI解析しPythonへ再構成",
+      "link": "https://ai.watch.impress.co.jp/docs/news/2167692.html",
+      "summary": "",
+      "published": "2026-12-24T05:31:52Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e771338e2748672b6544a8fa0364eab5",
+      "title": "「AIに質問するだけのエンジニアに価値はない」 KDDI傘下、新卒向けAI研修資料を公開",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+      "summary": "KDDIグループのKDDIアイレット（東京都港区）が、2026年4月に実施した新卒社員向けAI研修の資料を公式ブログで公開している。「AIに質問するだけのエンジニアに価値はない」として、AI時代に求められる能力やAIの活用方法などを紹介している。 資料では、AI登場以前のITエンジニアの価値は「知識...",
+      "published": "2026-12-24T04:56:04Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "0f4de3aeab0f0fd2c50a9da06fc2350b",
+      "title": "AIによってやる気をなくしてしまったエンジニアの生き残り戦略",
+      "link": "https://tubone-project24.xyz/2026/12/23/back-from-parental-leave-ai-coding/",
+      "summary": "なんだかな。 #Table of Contents 育休を半年取りました、その後 今思えばバイブコーディング…だった？ 戻ったら誰も手でコードを書いてなかった モデルもヤバいことになってた 仕様を読むのがめちゃくちゃしんどい チーム開発だから仕方ない…？ 仕様駆動開発と向き合う 読みやすさも気になり...",
+      "published": "2026-12-24T11:09:55Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2132616c4677fe241e2793936a118544",
+      "title": "音声指示でMacを自動操作できるAIツール「Hover」が登場、人間の代わりにマウス操作や文字入力を実行可能",
+      "link": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
+      "summary": "フランスに拠点を置くAI開発企業のH CompanyがMac自動操作ツール「Hover」を発表しました。 Meet (Holo) Hover: our latest open source project that reminds us that humans are not made to cli...",
+      "published": "2026-12-24T03:32:06Z",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d29312cdd3b35e1ac6c06e2046feda0c",
+      "title": "GitHub - mlflow/mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. · GitHub",
+      "link": "https://github.com/mlflow/mlflow",
+      "summary": "📦 mlflow / mlflow ⭐ 29,418 (+14) 🗒 Python The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes t...",
+      "published": "24 Dec 2026 12:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3a282443f1fc7fd956f65af1165f85d0",
+      "title": "GitHub - apache/kafka: Apache Kafka - A distributed event streaming platform · GitHub",
+      "link": "https://github.com/apache/kafka",
+      "summary": "📦 apache / kafka ⭐ 34,435 (+17) 🗒 Java Apache Kafka - A distributed event streaming platform",
+      "published": "24 Dec 2026 11:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6e7bfea2850d1ffdd1293f93e30dd306",
+      "title": "GitHub - electron/electron: :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS · GitHub",
+      "link": "https://github.com/electron/electron",
+      "summary": "📦 electron / electron ⭐ 124,502 (+17) 🗒 C++ Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "published": "24 Dec 2026 10:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2ca2df989642b59e1c4754e513f68947",
+      "title": "GitHub - pydantic/pydantic: Data validation using Python type hints · GitHub",
+      "link": "https://github.com/pydantic/pydantic",
+      "summary": "📦 pydantic / pydantic ⭐ 30,114 (+34) 🗒 Python Data validation using Python type hints",
+      "published": "24 Dec 2026 08:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f9a66018c970cece426acbafb5b9ff34",
+      "title": "GitHub - mongodb/mongo: The MongoDB Database · GitHub",
+      "link": "https://github.com/mongodb/mongo",
+      "summary": "📦 mongodb / mongo ⭐ 28,772 (+7) 🗒 C++ The MongoDB Database",
+      "published": "24 Dec 2026 07:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "578d9af6de19105268cf1e116e75b015",
+      "title": "GitHub - mrdoob/three.js: JavaScript 3D Library. · GitHub",
+      "link": "https://github.com/mrdoob/three.js",
+      "summary": "🔥 Hot Repo！ 🔥 (100+ new stars) 📦 mrdoob / three.js ⭐ 122,270 (+150) 🗒 JavaScript JavaScript 3D Library.",
+      "published": "24 Dec 2026 06:17 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "003141689c909de074231313c93cada5",
+      "title": "[レポート] Amazon Leo で考える回線が途切れるエッジのためのレジリエンスパターン #ARC322 #AmazonLeo #AWSreInvent",
+      "link": "https://dev.classmethod.jp/articles/amazon-leo-disconnected-edge-resilience-patterns-arc322-awsreinvent-medium/",
+      "summary": "re:Invent 2026 の ARC322 のレポートです。Amazon Leo の衛星回線で、Leo が自動で対処することと利用者が設計で決めることを、拠点の冗長化や AWS との接続、事例とあわせて紹介します。",
+      "published": "Thu, 24 Dec 2026 09:50:20 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0c8306795bb2ba18cd65468d6d7af11b",
+      "title": "Alteryx Designer 2026.3 から、Alteryx One アプリにサインイン済みであれば Alteryx Designer のライセンス有効化が不要になりました",
+      "link": "https://dev.classmethod.jp/articles/tsnote-alteryx-designer-2026-3-license-activation-alteryx-one-signin/",
+      "summary": "Alteryx Designer 2026.3 から、Alteryx One アプリへのサインイン後、Alteryx Designer 側での別途ライセンス有効化が不要になりました。この変更内容について、これまでの動作と比較しつつ実際に確認してみました。",
+      "published": "Thu, 24 Dec 2026 08:14:19 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "cf52089aeee3978178588b802044f652",
+      "title": "既存の Azure アカウントを別の組織のサブスクリプションに紐付ける手順",
+      "link": "https://dev.classmethod.jp/articles/azure-subscription-guest-access/",
+      "summary": "すでに Azure のアカウントを持っている人を別の組織に招待し、サブスクリプションを使えるようにする手順を画像でまとめました。Microsoft Entra ID での外部ユーザーの招待と承諾、共同作成者ロールの割り当て、招待された人の画面での表示確認までを、順を追って説明します。",
+      "published": "Thu, 24 Dec 2026 07:42:18 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c94dec964b51d46e22c7a4a3e00d529d",
+      "title": "CloudWatch LogsのIAMポリシーでARN末尾が `:*` だけの場合、2027/4/26以降に拒否される操作が出てくるそうなので情報を整理してみた",
+      "link": "https://dev.classmethod.jp/articles/cloudwatch-logs-iam-log-group-arn/",
+      "summary": "2027年4月に予定されているCloudWatch Logs のIAM権限判定の変更について、公式ドキュメントをベースにまとめました。ロググループとログストリームのARN指定が厳密化され、現在のポリシーが通らなくなる可能性があります。影響を受けるかの判定方法と修正案を紹介します。",
+      "published": "Thu, 24 Dec 2026 07:20:12 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9cde7665e15547e1c6d3ad7369a8d914",
+      "title": "クラスメソッドに入社して半年、一度振り返ってみる",
+      "link": "https://dev.classmethod.jp/articles/2026-yutakainoue-half-year-review/",
+      "summary": "スターバックスデジタルテクノロジー部にジョインして半年。大きな裁量を得られた環境で、ブログ執筆や資格取得、チーム全体でのAIキャッチアップなど、さまざまなことに挑戦できた経験をふり返ります。",
+      "published": "Thu, 24 Dec 2026 07:08:08 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "2136ba456c5d41c4c7aee5fb62a6abbc",
+      "title": "Azure Blob Storageで誤って削除したファイルを論理削除機能で復元する",
+      "link": "https://dev.classmethod.jp/articles/azure-blob-soft-delete/",
+      "summary": "Azure Blobの論理削除を有効にしてから、同じBlobを削除し、通常一覧と削除済み一覧の違いを確かめました。バージョン管理なしの構成でundeleteを実行し、元の内容と一致するまでを紹介します。ポータルでは保持設定を確認しています。",
+      "published": "Thu, 24 Dec 2026 07:01:51 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0980f100b092bf84aeea6ef3b36b5464",
+      "title": "dbt v2 の static analysis で off / baseline / strict の検出範囲と継承を dbt platform で試してみた",
+      "link": "https://dev.classmethod.jp/articles/dbt-v2-static-analysis-modes-inheritance/",
+      "summary": "dbt v2のstatic analysisは、SQLを実行する前にエラーを検出する機能です。本記事では、dbt platform のStudio IDEで、`off`、`baseline`、`strict`の3つのモードがどの誤りを検出するか、また親子のmodelでモードがどう引き継がれるかを試し...",
+      "published": "Thu, 24 Dec 2026 07:01:46 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "20774513d6f3f441efc96d42735ae2fa",
+      "title": "Azure Blob Storageで古い編集による上書きをETagで防ぐ",
+      "link": "https://dev.classmethod.jp/articles/azure-blob-etag-if-match/",
+      "summary": "Azure Blob Storageの同じファイルを2人が編集すると、後の保存で先に保存した変更が消えることがあります。Azure CLIでETagを条件に保存し、古いETagを指定したREST APIの応答がHTTP 412になり、先の変更が残ることを確かめました。",
+      "published": "Thu, 24 Dec 2026 06:54:57 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "b9f33c969ae7310dc3accb608b69bf55",
+      "title": "[登壇レポート] Hibiya Tech #7 で「HashiCorp の CI への攻撃と HCP Terraform への不正アクセスを振り返る」という内容で登壇しました #hibiyatech",
+      "link": "https://dev.classmethod.jp/articles/hibiya-tech-7-hcsec-2026-64/",
+      "summary": "",
+      "published": "Thu, 24 Dec 2026 06:50:45 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "555f5c1075765354860c57a4d2b1eb30",
+      "title": "UXって何だろう？ 番外編② 〜使いやすさとかデザインって、結局なんだろう〜",
+      "link": "https://dev.classmethod.jp/articles/whatsuxex2/",
+      "summary": "デザインって結局、何をしているのでしょう？それは「相手の立場を想像すること」。画面は最後に出てくるもので、その前に繰り返し行われる想像と検証の積み重ね。今回は、想像の力と限界、そしてそれをどう補うのかについて考えます。",
+      "published": "Thu, 24 Dec 2026 05:27:27 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "1226c60210d0ae0762d8bdf9264ddc9b",
+      "title": "iPhone DuoでArrangementViewを試す",
+      "link": "https://dev.classmethod.jp/articles/ios27-1-iphone-duo-arrangement-view/",
+      "summary": "iPhone Duo向けに追加された`ArrangementView`というコンテナについて、split と overlay の2つのスタイルを実際にシミュレーターで試してみました。それぞれの表示方法と使い分けのポイントをまとめます。",
+      "published": "Thu, 24 Dec 2026 05:27:10 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3c8870536c970b5bc275e5125e51b8d5",
+      "title": "[アップデート] Amazon SES のバウンス通知で自動返信を AutoReply として識別できるようになりました",
+      "link": "https://dev.classmethod.jp/articles/amazon-ses-autoreply-bounce-subtype/",
+      "summary": "Amazon SES のバウンス通知で、不在通知などの自動返信を AutoReply として識別できるようになりました。実際に通知の内容を確認し、SNS のフィルターポリシーで AutoReply だけを除外する方法も検証しました。",
+      "published": "Thu, 24 Dec 2026 04:51:58 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0a3791d4873866ef3a8deb9385e4121c",
+      "title": "AI エージェントに任せるゲーム QA とソフトウェアファクトリー：「AWS ゲーム開発者 2026年を振り返る会」参加レポート",
+      "link": "https://dev.classmethod.jp/articles/aws-game-dev-2026-recap-ai-development/",
+      "summary": "AWS ゲーム開発者 2026年を振り返る会に参加しました。このウェビナーでは、AI を使ったゲームの自動QAとソフトウェアファクトリーについて紹介されていたので、その内容と感想をお伝えします。",
+      "published": "Thu, 24 Dec 2026 04:19:27 GMT",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d6c80a73bcbf178ae572a9f50d9be3e0",
+      "title": "NI MASSIVEの機能とUIを拡張するフロント・エンド、“GIGANTIC”が登場…… サンプラー／グラニュラー・エンジンも搭載、プリセットは完全互換",
+      "link": "https://icon.jp/archives/29232",
+      "summary": "オリジナルMASSIVEの機能とUIを拡張するプラグイン、GIGANTICが間もなくリリースされます。 The Signal Supply – GIGANTIC Native Instrumentsが2006 […]",
+      "published": "Thu, 24 Dec 2026 10:00:00 +0000",
+      "fetched_at": "2026-12-24T12:59:48.467407+00:00",
+      "feed_name": "ICON",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-24T04:20:14.554236+00:00"
+  "updated_at": "2026-12-24T12:59:48.467407+00:00"
 }

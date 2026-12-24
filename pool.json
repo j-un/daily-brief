@@ -1519,7 +1519,197 @@
       "fetched_at": "2026-12-24T19:43:50.710611+00:00",
       "feed_name": "CDM Create Digital Music",
       "category": "music"
+    },
+    {
+      "entry_id": "469a925ee337dbc470da0753d7f83bca",
+      "title": "Tell HN: Merry Christmas",
+      "link": "https://news.ycombinator.com/item?id=51042923",
+      "summary": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), no...",
+      "published": "Thu, 24 Dec 2026 21:21:53 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "654d4bfa0c21575c78233409f51a5772",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "link": "https://github.com/openai/codex/issues/70477",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 399 # Comments: 163",
+      "published": "Thu, 24 Dec 2026 20:02:13 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1368fc9fd3abf3dc48a9a88c50ac84a1",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 153 # Comme...",
+      "published": "Thu, 24 Dec 2026 19:48:05 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b5f86a07a00d2cef4eb9bea7bf12baf8",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: ht...",
+      "published": "Thu, 24 Dec 2026 17:05:01 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3d4d5fcd3ecc8ecd0ce681b0e47ec27b",
+      "title": "Amazon Bedrock AgentCore で自然言語から Dogwood ポリシーを作成",
+      "link": "https://aws.amazon.com/jp/blogs/news/authoring-dogwood-policies-from-natural-language-in-amazon-bedrock-agentcore/",
+      "summary": "本記事では、自然言語で書かれたポリシードキュメントを Dogwood ポリシーに変換する、Amazon Bedrock AgentCore の AgentCore policy が提供する Policy Authoring を紹介します。リテール銀行のカスタマーサービスエージェントを例に、ツールの引...",
+      "published": "Thu, 24 Dec 2026 23:06:09 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "49da9742b6fe1e22d17427c7a9012dac",
+      "title": "Amazon Bedrock AgentCore の時系列ポリシーによる AI エージェントの保護",
+      "link": "https://aws.amazon.com/jp/blogs/news/securing-ai-agents-with-temporal-policies-in-amazon-bedrock-agentcore/",
+      "summary": "本記事では、Amazon Bedrock AgentCore の時系列ポリシーで AI エージェントを保護する方法を紹介します。時系列ポリシーは、エージェントの行動履歴 (トラジェクトリ) をセッション単位で参照し、現在のリクエストを評価するステートフルな認可ルールです。エージェント自身のコードの外...",
+      "published": "Thu, 24 Dec 2026 23:05:02 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "9cef931b4c71f2225d2c3ae2f636cc16",
+      "title": "Dogwood の紹介: AI エージェントの実行時検証",
+      "link": "https://aws.amazon.com/jp/blogs/news/introducing-dogwood-runtime-verification-for-ai-agents/",
+      "summary": "AWS は、AI エージェントとそのツール向けに設計されたオープンソースのガバナンス言語 Dogwood をリリースしました。Dogwood は既存の Cedar ポリシーと互換性があります。過去のイベント履歴を参照する時系列条件によって、ツール呼び出しの順序、事前承認、レート制限などのルールを表現...",
+      "published": "Thu, 24 Dec 2026 23:04:03 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "cfb983a57168e521c642b7c679c88c7d",
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "summary": "Amazon Relational Database Service (Amazon RDS) for SQL Server now supports the latest Cumulative Updates (CU) and General Distribution Release (GDR) ...",
+      "published": "Thu, 24 Dec 2026 08:30:00 GMT",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "e0e43aa90f8e97db9aa7785b60514110",
+      "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話 - ホワイトヘルスケア - テックブログ",
+      "link": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+      "summary": "こんにちは！ホワイトヘルスケアの石田です。 2026年12月24日、Claude Code を作った Boris Cherny さんが、今の自分の使い方を X に投稿して大バズりしていました。その 1 つ目が、これです。 I do 95% of my work in Projects 作業の 95%...",
+      "published": "2026-12-24T16:32:08Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "263d41c36f688287484a50b671f9b8ae",
+      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "summary": "米Metaは12月23日、パーソナルAIエージェント「Muse」と連携する日本のサービスに、freeeや「一休.com」など7社が新たに加わると発表した。都内で開催した説明会で、日本法人Facebook Japanの味澤将宏代表取締役が、日本での提供開始から2カ月の利用状況とあわせて説明した。Met...",
+      "published": "2026-12-24T11:40:25Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9ecaad1b69343207e0f8d664145467f9",
+      "title": "「人類を終わらせる。」AIから宣告文が届く日 27年、共存への仮想実験 - 日本経済新聞",
+      "link": "https://www.nikkei.com/telling/DGXZTS00023000R11C26A2000000/",
+      "summary": "日本経済新聞は急速な人工知能（AI）の進化と、それに向き合う人間社会の課題を浮き彫りにする連載「AI事変」を始めます。AI災害による破局を避け、新たなテクノロジーと共存共栄するために何が必要か。世界各地でファクツ（事実）と解決策を探っていきます。◇◇◇AIが暴走し、人類を危機に追い込みかねない「AI...",
+      "published": "2026-12-24T20:46:07Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2a53e279d6e4aac53e6af7257abdac12",
+      "title": "ノートPCサイズのオープンモデルは11カ月遅れで最先端AIに追いつく、2027年半ばには「Claude Fable 5」レベルのAIをノートPCで実行可能か",
+      "link": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
+      "summary": "AIの進歩やインフラについて調査する非営利研究機関Epoch AIの研究者であるエイブリー・ヤン氏が、「ノートPCで動作する小型で高性能なオープンウェイトモデルは、約11カ月遅れで最先端AIモデルに追いつく」との調査結果を報告しました。 Laptop-sized open models match ...",
+      "published": "2026-12-24T10:19:53Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b0b030f3eafa21c434ff49d7755166b8",
+      "title": "まずどこを見ればいい？ はじめての人に向けた「はてなパークス」楽しみ方ガイド - はてなパークス開発ブログ",
+      "link": "https://hatenaparks.hatenastaff.com/entry/2026/12/24/150000",
+      "summary": "こんにちは、はてなパークス開発チームです。 「はじめてアクセスしてみたけど、どこから見ればいいかわからない」「スレッドをひとつ読んでみたけれど、ほかに何があるの？」という人に向けて、はてなパークスの楽しみ方をまとめました。 はてなパークスは、読むだけでも楽しめますが、書き込むことで自分の好きなもの....",
+      "published": "2026-12-24T06:19:32Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "95d42432d55541c5fb11f2d92242a6bd",
+      "title": "老舗・無償の定番PDF加工ソフト「pdf_as」がメジャー更新、Rust/Tauri 2で全面刷新／OCR、MCPサーバー機能も拡充、デザインもモダンに",
+      "link": "https://forest.watch.impress.co.jp/docs/news/2167512.html",
+      "summary": "",
+      "published": "2026-12-24T02:32:44Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bddb94f8435f09f40e0010426ca836e",
+      "title": "あなたの『Amazon Kindle Paperwhite』は最新モデルへの買い替え時？ 歴代モデル徹底比較【山口真弘のおすすめ読書タブレット比較】",
+      "link": "https://forest.watch.impress.co.jp/docs/bookwatch/tabletrecom/2166698.html",
+      "summary": "",
+      "published": "2026-12-24T07:07:05Z",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "32417d782202dbfddf81bdc1e0580c2b",
+      "title": "GitHub - anthropics/sandbox-runtime: A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container. · GitHub",
+      "link": "https://github.com/anthropics/sandbox-runtime",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 anthropics / sandbox-runtime ⭐ 8,110 (+429) 🗒 TypeScript A lightweight sandboxing tool for enforcing filesystem a...",
+      "published": "24 Dec 2026 21:17 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "dee4724c200e604eba1c3e1c70cc9bf1",
+      "title": "[アップデート] Kiro で Claude Sonnet 5.6 が実験的プレビューで追加されたので Kiro Enterprise モデルアクセス機能から有効化した",
+      "link": "https://dev.classmethod.jp/articles/kiro-model-sonnet56/",
+      "summary": "実験的にプレビューで Sonnet 5.6",
+      "published": "Thu, 24 Dec 2026 21:43:41 GMT",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "a3a21739843d640ed4bc27dd22c01b76",
+      "title": "AWS re:Invent ふりかえり勉強会「クラスメソッド re:Growth 2026 大阪」のまとめ #AWSreInvent #regrowth_osaka",
+      "link": "https://dev.classmethod.jp/articles/regrowth-2026-osaka-summary/",
+      "summary": "AWS re:Invent 2026の最新アップデートをキャッチアップしたい方へ！クラスメソッド re:Growth 2026 大阪で行われた勉強会の登壇資料、ブログ、アーカイブ動画をセッションごとにまとめて紹介します。",
+      "published": "Wed, 23 Dec 2026 13:13:25 GMT",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "5e473065f198219d171ce9ae0eb0fc86",
+      "title": "The best Christmas music is played on the Yamaha Electone organ",
+      "link": "https://cdm.link/a-very-electone-xmas/",
+      "summary": "Yamaha's storied Electone line comes into its own every Christmas, because no production or prompt can match the spectacle of someone perform orchestr...",
+      "published": "Thu, 24 Dec 2026 22:32:58 +0000",
+      "fetched_at": "2026-12-24T23:06:08.082579+00:00",
+      "feed_name": "CDM Create Digital Music",
+      "category": "music"
     }
   ],
-  "updated_at": "2026-12-24T19:43:50.710611+00:00"
+  "updated_at": "2026-12-24T23:06:08.082579+00:00"
 }

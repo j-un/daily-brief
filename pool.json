@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "38ca3d55759956040eb72edeec905cdc",
-      "title": "守りを固めたら、自分たちの運用が詰んだ話（依存関係サプライチェーン対策の失敗録） - ANDPAD Tech Blog",
-      "link": "https://tech.andpad.co.jp/entry/2026/12/15/100000",
-      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 守りを固めたら、自分たちの運用が詰んだ話（依存関係サプライチェーン対策の失敗録）",
-      "published": "22 Dec 2026 23:55 +0000",
-      "fetched_at": "2026-12-23T00:04:38.382681+00:00",
-      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "d3f150cd1d29ae948bd16369d931b412",
       "title": "Rethinking Claude Code best practices / claude.dev Blog",
       "link": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
@@ -19,7 +9,627 @@
       "fetched_at": "2026-12-23T08:06:34.498886+00:00",
       "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
       "category": "main"
+    },
+    {
+      "entry_id": "13277ea878c7bb3b8ea6e85619b92a95",
+      "title": "システム開発で失敗しない技術文書作成 | 技術評論社",
+      "link": "https://gihyo.jp/book/2027/978-4-297-15505-6",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 システム開発で失敗しない技術文書作成 | 技術評論社",
+      "published": "24 Dec 2026 03:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9b9142b7a482e64957b0184ba880969f",
+      "title": "Proxmox仮想化環境構築入門 | 技術評論社",
+      "link": "https://gihyo.jp/book/2027/978-4-297-16097-5",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Proxmox仮想化環境構築入門 | 技術評論社",
+      "published": "24 Dec 2026 02:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7b52a97bb2b93667ff4200288d4add7d",
+      "title": "［図解］ITコンサル 現場で使える100の仕事術 | 技術評論社",
+      "link": "https://gihyo.jp/book/2027/978-4-297-16127-9",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 ［図解］ITコンサル 現場で使える100の仕事術 | 技術評論社",
+      "published": "24 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "0c3ca1df1c8e3ec0fbeaa562cc35bccc",
+      "title": "Google WorkspaceアカウントでAntigravityが利用可能に ―AIツールをまとめて確認、起動できる「AI discovery hub」も提供開始 | gihyo.jp",
+      "link": "https://gihyo.jp/article/2026/12/google-antigravity-for-workspace-account",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 Google WorkspaceアカウントでAntigravityが利用可能に ―AIツールをまとめて確認、起動できる「AI discovery hub」も提供開始 | gihyo.jp",
+      "published": "24 Dec 2026 01:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2468611eeed436758afd8a8f7dab15eb",
+      "title": "メールとチャットを同じ通知として扱うには - enechain Tech Blog",
+      "link": "https://techblog.enechain.com/entry/notification-channel-abstraction",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 メールとチャットを同じ通知として扱うには",
+      "published": "23 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e6ffc350654138f90cf5249ba3fdba18",
+      "title": "ポスト量子暗号（PQC）への移行・24.04のテストと22.04の計画，Ubuntu 27.04（tenacious）の開発：初期セットアップUIの変更，Ubuntu StudioとEdubuntuの方向性 | gihyo.jp",
+      "link": "https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/18",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 ポスト量子暗号（PQC）への移行・24.04のテストと22.04の計画，Ubuntu 27.04（tenacious）の開発：初期セットアップUIの変更，Ubuntu StudioとEdubuntuの方向性 | ...",
+      "published": "23 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c37c1601e0e3de90a8f00b08c19df726",
+      "title": "A sonnet for another machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 140 # Com...",
+      "published": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2adaa692b1a7baf0eac5ff09685a48db",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 306 # Comments: 1...",
+      "published": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "96f427cfc47d81ac2e27b490fcc024e3",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 160 # Comments: 56",
+      "published": "Wed, 23 Dec 2026 23:51:07 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2d33edce73e3f257d321c77ab3416de6",
+      "title": "I Stand with ASML",
+      "link": "https://lithowar.com/stand-with-asml/",
+      "summary": "Article URL: https://lithowar.com/stand-with-asml/ Comments URL: https://news.ycombinator.com/item?id=51030446 Points: 139 # Comments: 87",
+      "published": "Wed, 23 Dec 2026 23:10:10 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "81af0872f72163c77d32e00a34e6c763",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news....",
+      "published": "Wed, 23 Dec 2026 21:18:15 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "eda94bbf6bcef11630aa38f766f63896",
+      "title": "Paged Out Issue #10 [pdf]",
+      "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 168 # Comments: ...",
+      "published": "Wed, 23 Dec 2026 20:57:30 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "578b2772b9e15eae8455a83a3adabd9a",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "link": "https://news.ycombinator.com/item?id=51028704",
+      "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page an...",
+      "published": "Wed, 23 Dec 2026 20:49:18 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1be9e64f3141fefcc5b5bce4da12c9ff",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points...",
+      "published": "Wed, 23 Dec 2026 20:02:11 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5eac95ed2f4f950255088d5a92e142cb",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points...",
+      "published": "Wed, 23 Dec 2026 19:56:25 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3a7b0b34454a2ea87387b27fa2080f3c",
+      "title": "Inference engineering for decision models",
+      "link": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
+      "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points...",
+      "published": "Wed, 23 Dec 2026 17:15:15 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5d8d33163b00d6f11df9e7b8f0447a50",
+      "title": "Is technological stagnation behind construction's poor productivity?",
+      "link": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+      "summary": "Article URL: https://www.construction-physics.com/p/is-technological-stagnation-behind Comments URL: https://news.ycombinator.com/item?id=51023871 Poi...",
+      "published": "Wed, 23 Dec 2026 14:52:28 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "42b6f45ad848b9dbdd5c4a7323036d33",
+      "title": "【寄稿】展示会まで約 2 か月、PM が頼ったのは「伴走」だった：AWS の実案件の経験が浅い 2 名と Kiro で PoC を仕上げるまで",
+      "link": "https://aws.amazon.com/jp/blogs/news/ntt-technocross-kiro-poc-in-two-months/",
+      "summary": "展示会まで約 2 か月、チームには AWS の実案件とプログラム開発の経験が浅い中途入社の 2 名がいました。NTTテクノクロスは、Kiro と社内の有識者の伴走で 2 名に開発を引き継ぎ、LLM の利用料を見える化する PoC を期日どおりに仕上げました。PM が下した 5 つの判断と、設計書から...",
+      "published": "Thu, 24 Dec 2026 03:27:43 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "0912e02e4cf2438c2b7693e6d39bb448",
+      "title": "Amazon Redshift のメタデータ検出機能を発表: AWS Context で AI エージェントによるデータの検索とクエリを支援",
+      "link": "https://aws.amazon.com/jp/blogs/news/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/",
+      "summary": "Amazon Redshift で自動検出を有効にすると、メタデータが AWS Glue Data Catalog に自動で発行されるようになりました。AWS Context はこのメタデータとビジネス上の定義を使い、AI エージェントが正しいテーブルを見つけて、既存の権限の範囲内でクエリできるよう...",
+      "published": "Thu, 24 Dec 2026 02:22:25 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "5156163ecdbb0c47d16c54f54ca23069",
+      "title": "CloudHSM から AWS KMS へ非対称キーを移行する方法",
+      "link": "https://aws.amazon.com/jp/blogs/news/how-to-migrate-asymmetric-keys-from-cloudhsm-to-aws-kms/",
+      "summary": "2023 年 6 月、AWS は AWS Key Management Service (AWS KMS) に、RSA や楕円曲線暗号 (ECC) のプライベートキーなどの非対称キーマテリアルをインポートする機能を追加しました。本記事では、CloudHSM CLI を使用して、署名用の ECC プラ...",
+      "published": "Wed, 23 Dec 2026 23:21:03 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "67f4b89e1f590d701a3103cdfc0e6ef0",
+      "title": "AI が生成する数学の証明を自動推論で検証してハルシネーションを防止",
+      "link": "https://aws.amazon.com/jp/blogs/news/mathematical-proof-powered-by-ai-and-no-hallucinations/",
+      "summary": "本記事では、AI エージェントが生成した数学の証明を証明支援系 Isabelle で自動検証し、ハルシネーションを防ぐ手法を紹介します。AutoCorrode 検証スイートで公開されている I/Q、I/R、Isabelle Assistant を使うと、AI エージェントを Isabelle に接続...",
+      "published": "Wed, 23 Dec 2026 23:02:04 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "Amazon Web Services ブログ",
+      "category": "main"
+    },
+    {
+      "entry_id": "d24b088800a85418608ea16440a62373",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "summary": "Amazon Elastic Container Service (Amazon ECS) Service Connect now supports Federal Information Processing Standard (FIPS) mode on AWS Fargate, Amazon ...",
+      "published": "Wed, 23 Dec 2026 22:23:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "0aaed8bb6bbecd83c8a9d7dcf020426f",
+      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+      "summary": "AWS announces in-place upgrades for Windows 11 Bring Your Own License (BYOL) WorkSpaces, so customers can move to a newer Windows version in place. Us...",
+      "published": "Wed, 23 Dec 2026 20:37:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "b2bf541d547f2c6fe920a2d4bd35b51e",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "summary": "The new AWS experience is now available in four additional AWS Regions: Europe (Ireland) eu-west-1, Europe (London) eu-west-2, Asia Pacific (Mumbai) a...",
+      "published": "Wed, 23 Dec 2026 18:11:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "9400b3776d60546b4ffdee5194cffa2b",
+      "title": "Claude Fable 5.2 and Mythos 5.2 now available on Amazon Bedrock with EU cross-Region inference",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-fable-mythos-bedrock-eu/",
+      "summary": "We're excited to announce that Anthropic's Claude Fable 5.2 and Claude Mythos 5.2 are now available on Amazon Bedrock with Europe (EU) geographic cros...",
+      "published": "Wed, 23 Dec 2026 16:00:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "9f41ef14ce488a6e6dac54850d7fd45b",
+      "title": "Amazon EC2 C8id instances now available in Europe (Ireland) and Europe (London)",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-c8id-instances-europe-regions/",
+      "summary": "Amazon EC2 C8id instances with up to 22.8 TB of local NVMe-based SSD block-level storage are now available in Europe (Ireland) and Europe (London). C8...",
+      "published": "Tue, 22 Dec 2026 15:37:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "4a6add853acef0df6fab848e8b74abab",
+      "title": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
+      "summary": "AWS Continuum for penetration testing now checks whether the HTTPS endpoints in your web application accept post-quantum key exchange over TLS 1.3. Po...",
+      "published": "Wed, 16 Dec 2026 22:37:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "b907dae2954f84ee9f109dfd0f154a2e",
+      "title": "Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific (Thailand) region",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/",
+      "summary": "Amazon EC2 High Memory U7i-8TB instances (u7i-8tb.112xlarge) are now available in the AWS Asia Pacific (Thailand) region. U7i instances are part of th...",
+      "published": "Wed, 16 Dec 2026 22:00:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "dcc9666e3fe15bd862af52d0f78796fb",
+      "title": "Amazon Connect Customer now supports voicemail for contact center agents",
+      "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-voicemail-ga/",
+      "summary": "Amazon Connect Customer now offers voicemail functionality, allowing callers to leave messages for agents when they are unavailable. This feature ensu...",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "AWS Recent Announcements",
+      "category": "main"
+    },
+    {
+      "entry_id": "a279760757e11440bb287bd70f9ccf01",
+      "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜 - iimon TECH BLOG",
+      "link": "https://tech.iimon.co.jp/entry/2026/12/24",
+      "summary": "こんにちは！iimonでエンジニアをしているmarumaruoです。 本記事は iimon Advent Calendar 2026 の24日目の記事となります🎄✨ はじめに AIはソフトウェア開発の「銀の弾丸」なのか？ ソフトウェア開発とは、知識を獲得する活動である AI時代に改めて問われる「意図...",
+      "published": "2026-12-24T01:47:51Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "495b1c10b2652e8034492bf6378881cd",
+      "title": "「有償化は考えてない」はずの世界標準ソフト「CrystalDisk」作者が会社を作った理由 - レバテックLAB",
+      "link": "https://levtech.jp/media/detail_999/",
+      "summary": "CrystalMark株式会社 代表取締役／ソフトウェア開発者 hiyohiyo（宮崎 典行） 1998年、大学在学中に個人サイト「Crystal Dew World」を開設。卒業後は企業に会社員として勤める傍ら、個人開発者としてストレージ速度測定ソフト「CrystalDiskMark」（2007年...",
+      "published": "2026-12-24T01:22:33Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "d0817eb65d508a6eb45581001e00eab9",
+      "title": "ドスパラ、727万人超の個人情報流出か 銀行口座情報も",
+      "link": "https://japan.cnet.com/article/35256902/",
+      "summary": "流出した恐れがあるのは、氏名、住所、生年月日、電話番号、メールアドレス、会員番号、銀行口座情報、見積もりや購入に関する情報など。法人の場合は法人名や部署名なども含まれる。具体的な項目は利用したサービスや登録内容によって異なる。 一方、クレジットカード情報や会員のログインパスワード、本人確認書類は含....",
+      "published": "2026-12-23T22:45:05Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b64d64791466fa1491e3e18707a512a8",
+      "title": "人型ロボット400台が24時間ひたすら皿洗いする施設 米企業が公開--その目的とは",
+      "link": "https://japan.cnet.com/article/35256868/",
+      "summary": "米Figure AIは12月22日（現地時間）、400台の人型ロボットが24時間体制で皿洗いを繰り返し、互いの成功や失敗から学ぶ研究施設「The Loop」を公開した。各ロボットは流し台で食器を洗って食器洗い機に並べ、作業の記録を5分ごとに送信する。",
+      "published": "2026-12-23T08:19:35Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b717b74d2a534c23ce39ca5791c16df6",
+      "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた - kickflow Tech Blog",
+      "link": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+      "summary": "こんにちは。ワークフロー事業本部 CREの西山です。 kickflowでは、セールスやカスタマーサクセスなどお客様との接点があるビジネスチームと、サポート窓口を担当するテクニカルサポートチームが、お客様から技術的なお問い合わせや課題を受け付けることがあり、CREチームはこれらのお問い合わせや課題を解...",
+      "published": "2026-12-24T01:01:12Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9c7503a9658e71046603553451b91d81",
+      "title": "PR で動く CI の実行時間を約15分から約5分に短縮した取り組み - kickflow Tech Blog",
+      "link": "https://tech.kickflow.co.jp/entry/2026/12/23/110000",
+      "summary": "こんにちは！ kickflow でエンジニアをしている髙橋です 👋 kickflow では、チームの拡大と AI エージェントの活用によって開発が高速化した結果、CI で検証する対象が増え、CI の実行時間が増加していました。 そこで、どのワークフローの完了を待っているのかを計測したうえで、実行時間...",
+      "published": "2026-12-24T01:00:55Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c21d6d56a6f3b73a3e67715ee24811ba",
+      "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの - Speee DEVELOPER BLOG",
+      "link": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+      "summary": "※この記事は、2026 Speee Advent Calendar24日目の記事です。 昨日の記事はこちら こんにちは、Housiiでエンジニアをしている田中一城です。Speeeにエンジニアとして入社して、約2年が経ちました。 1年目は、実装やコードレビューを中心に、時には設計にも苦戦しながら、事業...",
+      "published": "2026-12-24T02:40:41Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8a2121c81e872102fbc831bc38a513b2",
+      "title": "なぜ正本という表現は好ましくないか",
+      "link": "https://zenn.dev/nuits_jp/articles/2026-12-24-why-avoid-shohon",
+      "summary": "生成AIとソフトウェア開発をしていると、AIが生成する会話やドキュメントの中に「正本」という言葉が頻繁に登場します。 最初は「AI特有の言い回しだし、人間側が慣れればいいか」と思うかもしれません。 しかし、私はソフトウェア開発の文書や会話において、「正本」という表現は安易に受け入れるべきではないと考...",
+      "published": "2026-12-24T00:27:42Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "47414054a83037173327d6e3f7eab47c",
+      "title": "「アプリもOS機能も自分でバイブコーディング」できる99ドルのスマホViolet Phoneが米国で発売 | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2026/12/24/6128.html",
+      "summary": "Immortal Protocolsは、オープンソースのスマートフォン「Violet Phone」を米国で発表しました。価格は99ドル（約1万6000円）。 Violet Phoneは、Androidや他のLinuxベースのOSではなく、seL4マイクロカーネル上で動作する独自の「VioletOS」...",
+      "published": "2026-12-23T22:33:04Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "eae426f5f040514bd6660ef936a973d1",
+      "title": "Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
+      "summary": "米Anthropicでコーディングエージェント「Claude Code」の開発を担当するボリス・チェルニー氏は12月23日（現地時間）、自身が実践する同ツールの使い方をXで紹介した。チェルニー氏は2026年1月にも自身の使い方を紹介しているが、「今の使い方は1年前とは違う」としている。 紹介された使...",
+      "published": "2026-12-24T01:09:36Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "5d9c4c9b8491a14c01684a88542545f5",
+      "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感",
+      "link": "https://japan.cnet.com/article/35256917/",
+      "summary": "米OpenAIのサム・アルトマン最高経営責任者（CEO）は12月23日（米国時間）、将来は人間の知能を基準に、AIの「賢さ」に上限を設ける必要があるとの考えを示した。Xへの投稿で、最先端のAI開発を監督する専門機関を米政府内に設けるよう提案した。 米OpenAIのサム・アルトマンCEO。2026年2...",
+      "published": "2026-12-24T00:57:11Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "12368eb4cab03390a90379012784aa51",
+      "title": "手作り感満載の「除草ロボ」に、なぜ熱視線？ きっかけは田んぼのストレス 発案者に聞いた苦悩の道のり",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004337/",
+      "summary": "炎天下の草取りに絶望 「やめたい……」 実はこのミズニゴール、もともとは自分たちの田んぼの草取りを楽にしようと仲間内で作ったものだ。発案した日吉氏は2020年、新型コロナウイルスの感染が広がる中、生まれたばかりの子どもと東京でロックダウンを迎えることに不安を感じて長野に移住した。2～3年で東京に戻る...",
+      "published": "2026-12-23T23:36:15Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "22174b04cea95d46e6225beacf57f455",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "link": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "summary": "この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。こ...",
+      "published": "2026-12-23T07:11:28Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "65869b2de6f19937b4ea27e9aae18ea9",
+      "title": "負荷試験って何やればいいの？ - freee Developers Hub",
+      "link": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
+      "summary": "この記事は freee Developers Advent Calendar 2026 の 24 日目の記事です。 はじめまして。権限管理基盤チームでエンジニアをしている sei です。クリスマスイブですが、今日は負荷試験の話をします。 「負荷試験をやることになったけど、何をやればいいの？」 初めて...",
+      "published": "2026-12-24T00:15:06Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "3fa066f5d489c398fb6d39ec893762ae",
+      "title": "「ミリシタ」開発環境に不正アクセス、最大約50万アカウントの情報漏えい 課金履歴など",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004359/",
+      "summary": "バンダイナムコエンターテインメントは12月23日、スマートフォン向けゲームアプリ「アイドルマスター ミリオンライブ！ シアターデイズ」の開発環境が不正アクセスを受け、課金履歴など一部の顧客に関する情報が漏えいしたと発表した。対象のアカウント件数は、現時点で最大約50万件。氏名、住所などの情報は含まな...",
+      "published": "2026-12-23T23:07:05Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "92f311eecb038554d5caddf94d2c63f4",
+      "title": "その処理 wasm で書く？ JS で書く？",
+      "link": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "summary": "はじめに ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すた...",
+      "published": "2026-12-23T07:46:29Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2f1bb616aac722ab327079fb9d021de3",
+      "title": "運転免許証の不適正流用は33道府県警に拡大 調査結果を公表 | NHKニュース",
+      "link": "https://news.web.nhk/newsweb/na/nd-20261224de96629",
+      "summary": "運転免許更新の業務で警察が回収した古い免許証などの個人情報が捜査などに無断で流用されていた問題で、警察庁は24日に調査の中間報告書を公表し、あわせて33の道府県の警察で不適正な個人情報の取り扱いを確認…",
+      "published": "2026-12-24T02:04:37Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "197583a8a029e7e02f978762f9bee7c9",
+      "title": "Cloudflare、AIサイバー攻撃の急増を報告 インシデント対応の依頼は12月に入り3000％増",
+      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
+      "summary": "CDNやセキュリティサービスを手掛ける米Cloudflareは12月22日（現地時間）、AIを使ったサイバー攻撃の実態と対策を公式ブログで解説した。同社のインシデント対応チーム「REACT」への対応依頼は、12月1日以降で3000％増えたという。 攻撃に使われているのは、偵察や侵入などの作業をAIエ...",
+      "published": "2026-12-24T00:38:02Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f6847520dd02cb4864fa938475867fc2",
+      "title": "GitHub - awslabs/aidlc-workflows: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules for AI coding agents",
+      "link": "https://github.com/awslabs/aidlc-workflows",
+      "summary": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You...",
+      "published": "2025-12-20T05:20:53Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "1ee86680c0809f89c4b0bd6d224554fa",
+      "title": "GPT-6.3 Astraが「文字を書く音」だけで何が書かれているのかを聞き取ることに成功",
+      "link": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "summary": "OpenAIのGPT-6.3 Astraにスマートフォンで録音した筆記音を分析させ、紙に何と書いたのかを推測させる実験の結果が2026年12月21日に公開されました。GPT-6.3 Astraは無作為に選ばれた英単語20個のうち11個を正しく言い当てたほか、過去に筆記音を聞いたことがない人物が書いた...",
+      "published": "2026-12-24T02:13:03Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "e8e7b37b1d4806f18f3192b354d21678",
+      "title": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在",
+      "link": "https://security-community.jp/articles/smbc-ios18-cutoff-coruna-iphone-takeover",
+      "summary": "三井住友銀行はなぜiOS 18未満を切ったのか ― iPhoneを乗っ取るCorunaという存在三井住友銀行はアプリのサポート対象をiOS 18以上に引き上げました。告知から実施まで2日です。古いiOSを狙う攻撃ツールCorunaの公開情報をたどり、端末が乗っ取られたとき、ログイン時の本人認証と取引...",
+      "published": "2026-12-23T21:30:56Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b039b8ac4315f2c05823ee5da935afe4",
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "link": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "summary": "どうもこんにちは、たくびーです。 ローカルでもCIでもテストは速いほうが効率が上がりますよね？ 最近はテストの実行時間を削減することに注力しています。 今回はVitestを使ったフロントエンドのテストで大幅な時間短縮が実現したので、備忘録兼紹介として記事に残そうと思います。 テストの高速化自体は数ヶ...",
+      "published": "2026-12-23T15:55:09Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "6204824ea9cdc4ace38a830f3998a055",
+      "title": "サンタは納期をずらせない 企画から実装まで一気通貫でつなぐAIワークフロー - ぐるなびをちょっと良くするエンジニアブログ",
+      "link": "https://developers.gnavi.co.jp/entry/ai-workflow-planning-to-implementation/",
+      "summary": "メリークリスマス。株式会社ぐるなびでPrincipal Tech Leadを務めている小向です。 サンタの納期は、毎年クリスマスイブの夜です。延期はできません。 私たちも今年、リリース日を先に10月1日と決めました。友達と一緒にお店を決める新機能のアップデートです。エンジニア2人で、実装は1.5ヶ月...",
+      "published": "2026-12-24T04:04:02Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bfb430716ada0790e9ce0602622e6c2",
+      "title": "エキスパート・ジェネラリスト - Martin Fowler's Bliki (ja)",
+      "link": "https://bliki-ja.github.io/ExpertGeneralist",
+      "summary": "コンピュータシステムが高度になるにつれて、深い専門性を持つスペシャリストを重んじる傾向が強まってきた。しかし私たちの見るところ、最も成果を上げる同僚たちは、多くの専門分野にまたがる力を持っている。そこで私たちは、この力を「エキスパート・ジェネラリスト」と呼び、専門分野のスキルと同格に扱うべき第一.....",
+      "published": "2026-12-24T00:56:58Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "747b3db419931c4b52e7d7a1b444a0b3",
+      "title": "AIが賢くなっても、使う人が賢くなるとは限らない――素人の「マルナゲドン」で起きる悲劇と対策",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+      "summary": "AIスタートアップ社員として、SNSを通してAIに関する情報発信で注目を集める。 同社から独立後、AIの導入活用支援、イベント・セミナー登壇、社内研修、書籍・記事の執筆を手掛ける。 支援実績はパナソニック、北海道庁、日立製作所、JR西日本など。 著書は「会社で使えるChatGPT」など4冊。 技術は...",
+      "published": "2026-12-23T03:08:34Z",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "9ada988b350746ad2ae5eb10664f71ce",
+      "title": "GitHub - golang/go: The Go programming language · GitHub",
+      "link": "https://github.com/golang/go",
+      "summary": "📦 golang / go ⭐ 138,387 (+45) 🗒 Go The Go programming language",
+      "published": "24 Dec 2026 03:17 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "01f33f54fbb117b44129a7de950dd251",
+      "title": "GitHub - gohugoio/hugo: The world’s fastest framework for building websites. · GitHub",
+      "link": "https://github.com/gohugoio/hugo",
+      "summary": "📦 gohugoio / hugo ⭐ 90,850 (+14) 🗒 Go The world’s fastest framework for building websites.",
+      "published": "24 Dec 2026 01:17 +0000",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b8ec325008507755703bb0a8a1183826",
+      "title": "ゲームの構成図で追う re:Invent 2026 と最新セキュリティ：「AWS ゲーム開発者 2026年を振り返る会」参加レポート",
+      "link": "https://dev.classmethod.jp/articles/aws-game-dev-2026-recap-updates/",
+      "summary": "2026年12月23日開催のウェビナー「AWS ゲーム開発者 2026年を振り返る会」の参加レポートです。オープニングで紹介されたゲーム業界の動き、モバイルゲームの構成図で追う re:Invent 2026 のアップデート、AI 時代のセキュリティと多層防御を、私の感想とあわせて紹介します。",
+      "published": "Thu, 24 Dec 2026 03:36:46 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "e114720b377074cacb4fbb2ff67f9b83",
+      "title": "Subversionのリポジトリ形式と圧縮方式の違いで、サイズがどう変わるかを検証してみた",
+      "link": "https://dev.classmethod.jp/articles/svn-repository-size/",
+      "summary": "Subversionのリポジトリ形式と圧縮方式（zlib・LZ4）の違いで、サイズがどう変わるかを検証しました。テキスト・画像・3Dデータ・JPEG・ZIPを同じ条件で読み込んで比べ、svnsyncとdump/loadで圧縮方式を指定する方法も確認してみました。",
+      "published": "Thu, 24 Dec 2026 02:11:28 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "3899f1fe4417384f926c45fd93a270f6",
+      "title": "svnadmin verifyの実行中に、EC2のどこに負荷がかかるのかを調べてみた",
+      "link": "https://dev.classmethod.jp/articles/svn-verify-ebs/",
+      "summary": "Subversionのリポジトリを確認するsvnadmin verifyを実行すると、EC2のどこに負荷がかかるのかを調べてみました。処理の流れをソースで確かめたうえで、gp3のスループットを3通りに変えて、EBSの読み込み量、CPU使用率、I/O待ちを測ってみました。",
+      "published": "Thu, 24 Dec 2026 01:58:51 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "52b797821c35ae3993457930defa7905",
+      "title": "svnsyncの処理の流れを確かめて、どこに負荷がかかるかをEC2で測ってみた",
+      "link": "https://dev.classmethod.jp/articles/svn-svnsync-load/",
+      "summary": "svnsyncが1リビジョンごとに行う処理の流れをSubversionのソースで確かめ、EC2で負荷のかかる場所を測ってみました。ファイル数の違いと、同期先をhttp://にしたときのBasic認証（bcrypt）と権限確認の影響を、設定を変えて切り分けてみました。",
+      "published": "Thu, 24 Dec 2026 01:47:08 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d43dbb5d9d9ccfc95d0dd3d9e5ba07e1",
+      "title": "AWS re:Invent ふりかえり勉強会「クラスメソッド re:Growth 2026 名古屋」のまとめ #AWSreInvent #regrowth_nagoya",
+      "link": "https://dev.classmethod.jp/articles/regrowth-2026-nagoya-summary/",
+      "summary": "AWS re:Invent 振り返り勉強会「クラスメソッド re:Growth 2026 名古屋」を開催しました",
+      "published": "Thu, 24 Dec 2026 01:44:36 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "0290b000249e4f2c0af12af3b391083d",
+      "title": "RDS 延長サポートの料金を計算してみる",
+      "link": "https://dev.classmethod.jp/articles/rds-extended-support-costs/",
+      "summary": "RDS 延長サポートの料金計算方法について、東京リージョンの MySQL 環境を例に詳しく説明します。 概算の算出方法をご紹介しますので、実環境での費用検討にご活用ください。",
+      "published": "Wed, 23 Dec 2026 23:00:32 GMT",
+      "fetched_at": "2026-12-24T04:20:14.554236+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2026-12-23T22:54:29.944672+00:00"
+  "updated_at": "2026-12-24T04:20:14.554236+00:00"
 }

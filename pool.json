@@ -1,4 +1,155 @@
 {
-  "articles": [],
-  "updated_at": "2026-12-30T23:09:05.303213+00:00"
+  "articles": [
+    {
+      "entry_id": "3cf6728a1104f2087d45402e3c26fa12",
+      "title": "GitHub - Azzurriii/egron: Open source firewall and network monitor for macOS. · GitHub",
+      "link": "https://github.com/Azzurriii/egron",
+      "summary": "macOS用ファイアウォール実装。アプリ単位でアクセス制御が可能。Little Snitch代替のオープンソース実装だな。",
+      "published": "31 Dec 2026 00:35 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "81901951e375541fbf097dce1cfa5d86",
+      "title": "OpenShift Virtualization - AI エージェントによる VM 管理（rh-virt）の解説【前編: 仕組みとセットアップ】- - 赤帽エンジニアブログ",
+      "link": "https://rheb.hatenablog.com/entry/2026/12/21/173308",
+      "summary": "#ばばさん通信ダイジェスト 賛否関わらず話題になった/なりそうなものを共有しています。 OpenShift Virtualization - AI エージェントによる VM 管理（rh-virt）の解説【前編: 仕組みとセットアップ】-",
+      "published": "30 Dec 2026 23:55 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "@netmarkjp - BABA Toshiaki (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "49c1761fc65471c8fdc125eb8b833db8",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "link": "https://csrc.nist.gov/projects/crypto-transitions",
+      "summary": "Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 211 # Comments: 73",
+      "published": "Wed, 30 Dec 2026 22:47:32 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bf08397c4ec1f2a9da619af4642b49b4",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum...",
+      "published": "Wed, 30 Dec 2026 22:10:02 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ac0aa46e46e527b12ee50509abd9441b",
+      "title": "Cryptography's Main-Character-Syndrome Problem",
+      "link": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+      "summary": "Article URL: https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html Comments URL: https://news.ycombinator.com/item?id=51125003 Poi...",
+      "published": "Wed, 30 Dec 2026 21:55:29 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "14ee9d5802f97c4a2618b227766c87de",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "link": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "summary": "Article URL: https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/ Comments URL: https://news.ycombinator.com/item?id=51119...",
+      "published": "Wed, 30 Dec 2026 14:28:52 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e8028158d337424f7f48f891f1c8a45c",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "link": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "summary": "https://unwall.app/www.economist.com/business/2026/12/29/sur... Comments URL: https://news.ycombinator.com/item?id=51115743 Points: 109 # Comments: 15...",
+      "published": "Wed, 30 Dec 2026 07:44:12 +0000",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "cfe6c1f6f634d4c2150de02643482b48",
+      "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた - サーバーワークスエンジニアブログ",
+      "link": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
+      "summary": "注記(2026年12月追記): 本記事で検証した「AWS DevOps Agent」は、2026年12月2日に「AWS Ops Agent」へ名称変更されました。API・AWS CLIコマンド・IAMアクション・機能自体に変更はなく、名称のみの変更です。本記事では現行名称である「AWS Ops Ag...",
+      "published": "2026-12-29T12:47:47Z",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "edb0806710dc1edab9e6e8e67a7431ef",
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "link": "https://gigazine.net/news/20261230-open-notebook/",
+      "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大...",
+      "published": "2026-12-30T14:08:33Z",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "31bcc95e480237f0cec53edc5088624a",
+      "title": "Macが使い続けるほど重くなる不具合、外観モード「自動」が原因の1つ 見えないウィンドウが20日で4104個",
+      "link": "https://joho-todai.com/mac-slows-down-appearance-auto-mode-hidden-windows-4104/",
+      "summary": "システムの音声を取り込む別のデスクトップアプリも、12月下旬に同じ対策を入れた。このアプリでの計測はなく、macrdpなどの数字を根拠にしている。画面共有や画面収録のように全ウィンドウの一覧を求めるアプリでは、同じ遅れが出る可能性がある。 ただし、このMac Studioで外観が「自動」になっていた...",
+      "published": "2026-12-30T23:50:31Z",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "df17d3c189de6a1f529ba7155d263f5a",
+      "title": "メタのAI責任者が謝罪、人間とAIの比較で侮蔑的表現用いる",
+      "link": "https://www.cnn.co.jp/business/35257154.html",
+      "summary": "9月23日、米加州メンローパークで開催されたメタのカンファレンスで登壇する同社最高AI責任者（CAO）のアレクサンドル・ワン氏/Jeff Chiu/AP （CNN） 米メタの人工知能（AI）部門トップが29日、非公開のイベントで行った発言について謝罪した。報道によると、同トップは発言の中で、AIと比...",
+      "published": "2026-12-30T09:00:34Z",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "78380c4e7a7d29c1945003ad39ab574c",
+      "title": "Claudeデスクトップアプリ、同意を得ずにシステム情報収集 批判受け削除（Impress Watch） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/383157042efe8ac8ee72865af8ff8644144e6bfa",
+      "summary": "写真：Impress Watch（株式会社インプレス）Anthropicは28日(米国時間)、「Claude Desktop」アプリにおいて、不正利用対策のためにユーザーに事前説明無くテストを行なっていたことについて経緯を説明した。テストを終了し、収集したデータは削除するとしている。 【この記事に関...",
+      "published": "2026-12-29T21:51:33Z",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "efa4f4ebd9280cf853976d7a0f53497c",
+      "title": "[アップデート] Amazon Cognito の AdminResetUserPassword に MessageAction が追加され、リセットのメッセージを送らない指定ができるようになりました",
+      "link": "https://dev.classmethod.jp/articles/cognito-adminresetuserpassword-messageaction/",
+      "summary": "システムの仕様でサイレントリセットみたいなことをしたい要件に対応できるように",
+      "published": "Thu, 31 Dec 2026 00:13:09 GMT",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "63deb0de85910c4727af366dad4d0e5b",
+      "title": "ホワイトジグソーパズルを、ピースの形だけを手がかりに、四隅から順にプログラムで解いてみました（Claude Opus 4.8 で実況）",
+      "link": "https://dev.classmethod.jp/articles/white-jigsaw-puzzle-shape-only-solver/",
+      "summary": "色情報が一切ないピースの形だけで白いパズルを解くプログラムを作てみました。輪郭の細かさとピースサイズがいかに重要かを実験を通じて検証しています。",
+      "published": "Thu, 31 Dec 2026 00:08:52 GMT",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "4bf3e927f2b99578b541e8cbd51279c2",
+      "title": "AgentCore Evaluationsのオンデマンド評価で自作エージェントの誤答を評価してみた",
+      "link": "https://dev.classmethod.jp/articles/agentcore-evaluations-on-demand-evaluation/",
+      "summary": "Amazon Bedrock AgentCore Evaluationsのオンデマンド評価で、社内規程に答えるAIエージェントの正しい回答と誤答を採点しました。正解を渡さない場合と渡す場合で点数と理由がどう変わるか、言い回しだけが違う回答を減点しないかを検証したので紹介します。",
+      "published": "Thu, 31 Dec 2026 00:00:14 GMT",
+      "fetched_at": "2026-12-31T00:46:04.602353+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    }
+  ],
+  "updated_at": "2026-12-31T00:46:04.602353+00:00"
 }

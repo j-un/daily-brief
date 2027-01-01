@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "c9b34351c5439b20efced6c28c792cd6",
-      "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
-      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "summary": "ResearchA 26-year-old glibc bug gives you root without a passwordFor 26 years, any user on most Linux systems could pick the character set su uses for...",
-      "published": "2026-12-30T10:25:46Z",
-      "fetched_at": "2026-12-31T17:38:14.889573+00:00",
-      "feed_name": "はてなブックマーク - テクノロジー",
-      "category": "main"
-    },
-    {
       "entry_id": "766e878175e5d61cb274681d7626db8b",
       "title": "AWS アカウントでセキュリティイベントが疑われる場合の対応 | Amazon Web Services ブログ",
       "link": "https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
@@ -979,7 +969,307 @@
       "fetched_at": "2027-01-01T14:15:54.286549+00:00",
       "feed_name": "ICON",
       "category": "music"
+    },
+    {
+      "entry_id": "68c6db4a0be97e6cdb933092b55ed6bd",
+      "title": "Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に － Publickey",
+      "link": "https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html",
+      "summary": "ナノ秒単位すげーな。既存のRDS/AuroraのPITRは秒単位だったはず。",
+      "published": "01 Jan 2027 15:33 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "598d588bc3f2e62c1136eac20b8e5ee6",
+      "title": "技能（サイバー）の予備自衛官になりました - セキュアスカイプラス",
+      "link": "https://securesky-plus.com/aboutus/3739/",
+      "summary": "ほう。公式サイトによると「技能に応じ53～55歳未満の方は応募可能」。",
+      "published": "01 Jan 2027 14:16 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3d08cc4c581fc8f3f56d57263bc9cbd4",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "link": "https://news.ycombinator.com/item?id=51150413",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification:Dear Customer,First, thank you for your continued support over the years....",
+      "published": "Fri, 01 Jan 2027 18:48:35 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "dba379297197ce40d3aea7155f6013a9",
+      "title": "OoOpsie: watch a CPU run code out of order",
+      "link": "https://ooopsie.dev/#program=sum-array",
+      "summary": "Article URL: https://ooopsie.dev/#program=sum-array Comments URL: https://news.ycombinator.com/item?id=51150192 Points: 269 # Comments: 3",
+      "published": "Fri, 01 Jan 2027 18:32:25 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b1b35e71c4e67e4c332f64ff436e42e6",
+      "title": "SpaceX takes ownership of all inputs to Grok",
+      "link": "https://twitter.com/Senerman/status/2138786177440219534",
+      "summary": "Article URL: https://twitter.com/Senerman/status/2138786177440219534 Comments URL: https://news.ycombinator.com/item?id=51149357 Points: 212 # Comment...",
+      "published": "Fri, 01 Jan 2027 17:37:41 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "917a1a8254a7881d42d8f272961e2641",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 500 # Comments: 159",
+      "published": "Fri, 01 Jan 2027 17:06:58 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9462b29e5b7d5ec0e048701597d9f512",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.y...",
+      "published": "Fri, 01 Jan 2027 16:38:30 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "669c764dcfef70b56834999b83b44cfd",
+      "title": "Chongqing on Cyberpunk 35mm",
+      "link": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+      "summary": "Article URL: https://shellzine.net/chongqing-on-cyberpunk-35mm/ Comments URL: https://news.ycombinator.com/item?id=51148479 Points: 169 # Comments: 43",
+      "published": "Fri, 01 Jan 2027 16:32:13 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "776438defddcd463e011aa78214cad4a",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator...",
+      "published": "Fri, 01 Jan 2027 15:43:02 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a0767c51d9c30800777de42a29ef3a3c",
+      "title": "The frustrations of Show HN in the AI age",
+      "link": "https://timjansen.id/p/feed/post/21",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 228 # Comments: 151",
+      "published": "Fri, 01 Jan 2027 15:42:20 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ad257bb239b761a52fdc785d2bbad9ad",
+      "title": "We exposed customer account details on December 30",
+      "link": "https://37signals.com/notice/2026-12-30/post-mortem",
+      "summary": "Article URL: https://37signals.com/notice/2026-12-30/post-mortem Comments URL: https://news.ycombinator.com/item?id=51147603 Points: 112 # Comments: 3...",
+      "published": "Fri, 01 Jan 2027 15:11:12 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c810805a4bf13a5fde28e17931e2c865",
+      "title": "Public Domain Day 2027 in Literature",
+      "link": "https://standardebooks.org/blog/public-domain-day-2027",
+      "summary": "Article URL: https://standardebooks.org/blog/public-domain-day-2027 Comments URL: https://news.ycombinator.com/item?id=51147592 Points: 159 # Comments...",
+      "published": "Fri, 01 Jan 2027 15:09:29 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "255fefd848da149f98e918aa1dc2b0b2",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.co...",
+      "published": "Fri, 01 Jan 2027 15:04:49 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "70a18c9514ed6efbce02866eba7ec495",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "link": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Poin...",
+      "published": "Fri, 01 Jan 2027 13:04:49 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bb85457d16d0a45e9060c162ba5b6f81",
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Po...",
+      "published": "Fri, 01 Jan 2027 12:46:10 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "571099ea02ba82714582605e157bb027",
+      "title": "How not to release historic source code (2024)",
+      "link": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "summary": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points:...",
+      "published": "Fri, 01 Jan 2027 12:23:28 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4355f85a6983ba5eda69c242d15ea5b6",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "link": "https://github.com/ianchitdas/Cadence",
+      "summary": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 104 # Comments: 30",
+      "published": "Fri, 01 Jan 2027 10:46:35 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "dcabe314b796704cea2918d00907967d",
+      "title": "Welp, my thesis problem is probably solved now",
+      "link": "https://juliptic.github.io/posts/2026/12/welp/",
+      "summary": "Article URL: https://juliptic.github.io/posts/2026/12/welp/ Comments URL: https://news.ycombinator.com/item?id=51144680 Points: 181 # Comments: 157",
+      "published": "Fri, 01 Jan 2027 09:35:36 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "5101bb2fdd904cdae130bb8666be7f76",
+      "title": "「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ",
+      "link": "https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/",
+      "summary": "Microsoftの元ゼネラルマネージャーで、WindowsやInternet Explorer、Visual Basicの開発に携わったDavid Sobeski氏が、Windowsアプリ開発のあり方について興味深い意見を示したことがわかりました。 同氏は、Microsoftが長年使われてきた「W...",
+      "published": "2027-01-01T14:48:35Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "842b75287cd0184b2b144f8b390409f8",
+      "title": "ESP32-S3を小型サーバーにするOSを個人が開発 - FabScene（ファブシーン）",
+      "link": "https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/",
+      "summary": "ESP32-S3のボードがSSH対応の小型サーバーに変わる。そのためのOS「espix」がGitHubで公開されている。作者はRoan Brand氏だ。2026年12月30日公開のバージョン0.6.0で、対応機種にPSRAMなしのESP32-S3が加わった。 espixはESP32向けのUnix風の...",
+      "published": "2027-01-01T06:03:52Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cef16f1bbb877466664300f20398010b",
+      "title": "宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ",
+      "link": "https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/",
+      "summary": "2027.01.01 宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 カテゴリ：研究関連の現状報告 そもそも理論の形式化にこれほど時間が掛かるのは何故か？ 昨年1月1日に公開したブログ記事（および新年のご挨拶）でもご報告した通り、一昨年（2025年）の後半以降、私は定理証明支援系ソフト...",
+      "published": "2027-01-01T14:16:53Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "59251acafc5caf610c7f1af2682dfe81",
+      "title": "組織観点から�IAM Identity CenterとIAMの設計を考える",
+      "link": "https://speakerdeck.com/nrinetcom/zu-zhi-guan-dian-kara-iam-identity-centertoiamnoshe-ji-wokao-eru",
+      "summary": "Sponsored · Your Podcast. Everywhere. Effortlessly. Share. Educate. Inspire. Entertain. You do you. We'll handle the rest. →",
+      "published": "2026-01-01T03:44:48Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c80bdacbb6de5353f4a378449ca2a9c8",
+      "title": "typeretの紹介 — typeret",
+      "link": "https://typeret.app/blog/introducing-typeret/",
+      "summary": "はじめまして。typeret開発者のかじひろです。 今年2026年の夏頃からIMEの開発にちまちまと取り組んできたのですが、最近の空前の自作IMEブームに影響を受けて、「こうしちゃいられねえ！」と、ようやくリリースにこぎ着けました。本記事では、typeretの機能と性能の紹介、技術的な解説、今後の展...",
+      "published": "2026-12-31T06:51:08Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "95860a1c960d3825ac60885fafaa5f19",
+      "title": "2冊目のKindleのEPUB、電子書籍が出ました！『すいすいすいようび2 今日も頑張りましょう！』TRI-CHILIAD // ver.54.772 - すいすいすいようび",
+      "link": "https://suisuisuiyoubi.hatenadiary.jp/entry/2026/12/31/075705",
+      "summary": "じゃん！2冊目のKindleのEPUB、電子書籍が出ました！✨️ すいすいすいようび2 今日も頑張りましょう！TRI-CHILIAD // ver.54.772 作者:水乃曜子 Amazon 書いた増田が3,000を超えたので1冊目に続き、 3,000本目を含んだ、2,607本目から3,000本目ま...",
+      "published": "2026-12-31T00:53:49Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "a223b2cfddea066f0fcf1b0928000095",
+      "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した - Qiita",
+      "link": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+      "summary": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? Xのタイムラインを眺めていると、セキュリテ...",
+      "published": "2027-01-01T05:06:30Z",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "cc6198cb8b49496f84889ec05d43c9d1",
+      "title": "GitHub - t8y2/motty: SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker. · GitHub",
+      "link": "https://github.com/t8y2/motty",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 t8y2 / motty ⭐ 6,548 (+271) 🗒 Go SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window —...",
+      "published": "01 Jan 2027 17:17 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "19bdab7caf129e5e0f2f972314db2668",
+      "title": "OSV - Open Source Vulnerabilities",
+      "link": "https://osv.dev",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 google / osv-scanner ⭐ 12,353 (+358) 🗒 Go Vulnerability scanner written in Go which uses the data provided by  ht...",
+      "published": "01 Jan 2027 15:17 +0000",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "448a64585b29554619daf14580d9e65e",
+      "title": "[Grafana] Ductus で、1000 台分の DynamoDB の時系列を表示して、応答時間と RCU を実測してみました",
+      "link": "https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu/",
+      "summary": "DynamoDB に溜めた1000台分のデバイスデータをGrafanaで表示する際、応答時間と消費RCUがどのように変わるかを実測しました。台数と期間を変えながら検証した結果です。",
+      "published": "Fri, 01 Jan 2027 15:39:59 GMT",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "c3b5240c739d85afb773456f2e5737a5",
+      "title": "AI時代に、なぜ登壇するのか。1年で18回登壇して感じたこと",
+      "link": "https://dev.classmethod.jp/articles/hasuto-why-i-give-talks-in-ai-era/",
+      "summary": "2026年2月の社外初登壇では、まさかりが怖くて仕方ありませんでした。それでも、気づけば1年で18回登壇していました。その中で学んだことや登壇するメリット、続けられる原動力、若手が登壇できる場「LT道場」への思いを書きました。",
+      "published": "Fri, 01 Jan 2027 14:42:15 GMT",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "de662430125d34768cccac83ee3e3a31",
+      "title": "AWS Media Servicesの2026年を振り返ってみる",
+      "link": "https://dev.classmethod.jp/articles/what-was-new-for-aws-media-services-in-2026/",
+      "summary": "2026年のAWS Media Sevices（Content Distributionカテゴリ）に関連するアップデート情報をまとめてみました。独自集計によるとWhat's New at AWSへのポストで31個のアップデートがありました。",
+      "published": "Thu, 31 Dec 2026 10:11:12 GMT",
+      "fetched_at": "2027-01-01T21:54:00.895007+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
     }
   ],
-  "updated_at": "2027-01-01T14:15:54.286549+00:00"
+  "updated_at": "2027-01-01T21:54:00.895007+00:00"
 }

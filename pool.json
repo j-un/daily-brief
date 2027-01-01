@@ -1,16 +1,6 @@
 {
   "articles": [
     {
-      "entry_id": "13277ea878c7bb3b8ea6e85619b92a95",
-      "title": "システム開発で失敗しない技術文書作成 | 技術評論社",
-      "link": "https://gihyo.jp/book/2027/978-4-297-15505-6",
-      "summary": "2027年1月7日発売",
-      "published": "31 Dec 2026 06:33 +0000",
-      "fetched_at": "2026-12-31T08:50:29.977779+00:00",
-      "feed_name": "@matsuu (Bluesky)",
-      "category": "main"
-    },
-    {
       "entry_id": "c9b34351c5439b20efced6c28c792cd6",
       "title": "glibc local root bug, CVE-2026-136270 · Wakefield",
       "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
@@ -329,7 +319,667 @@
       "fetched_at": "2027-01-01T04:48:51.831704+00:00",
       "feed_name": "DevelopersIO",
       "category": "main"
+    },
+    {
+      "entry_id": "c24ffffdb55690cb4ee52d2088f7ccc4",
+      "title": "トップページ - SEI CERTコーディングスタンダード",
+      "link": "https://jpcertcc.github.io/secure-coding-standards-ja/",
+      "summary": "ソフトウェアの脆弱性につながるコーディング上の誤りを防止するため、プログラミング言語ごとのセキュアコーディング規約(Coding Standards)の日本語訳。皆様。",
+      "published": "01 Jan 2027 14:12 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "619ae282be7e6dbded5390a2a53209fe",
+      "title": "GitHub - motoki317/kd: A human-friendly, read-only, live Kubernetes dashboard for cluster operators and application developers. · GitHub",
+      "link": "https://github.com/motoki317/kd",
+      "summary": "k8sクラスター内のリソースのつながりをArgoCDのように可視化してくれるダッシュボード実装",
+      "published": "01 Jan 2027 12:14 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1527fc9959821eed9e423c27bfd16ee3",
+      "title": "ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO",
+      "link": "https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/",
+      "summary": "ELBは細かい設定項目がたくさんあり、それをしっかり決めきるのが設計である。とりあえずデフォルト設定で作ることもできるんだけどね。ELBやCloudFrontの設計を考えるのメチャ大変よホント。",
+      "published": "01 Jan 2027 11:39 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "4bcd6d254729707086acb84eaa4a918d",
+      "title": "GitHub - the-shop/mitnc: MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating · GitHub",
+      "link": "https://github.com/the-shop/mitnc",
+      "summary": "MITNC-1.0ではNO CLAUDEだったが、MITNC-1.1ではNo Captureに変更したようだ。とはいえやはり筋は悪いと思う。",
+      "published": "01 Jan 2027 11:20 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "32db4b60c01da62e64af8c48c3d307e4",
+      "title": "Semantic Versioning is Dead - mike.daless.io",
+      "link": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "summary": "SemVerのままでも古いのをメンテしないと割り切ることはできるので、バージョニングの問題ではなく互換性を維持するかしないかの話なのでは、と思いました。",
+      "published": "01 Jan 2027 11:14 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ad8c166db86d697d30361eed8cb17c35",
+      "title": "Recommended WAF Rule Order - AWS Security Services Best Practices",
+      "link": "https://aws.github.io/aws-security-services-best-practices/guides/waf/recommended-waf-rule-order/docs/",
+      "summary": "AWS WAFにおけるWAFルールおすすめの並べ方。はい",
+      "published": "01 Jan 2027 11:08 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f8cc6f7baa4f4edb52d452c9db319d02",
+      "title": "GitHub Apps now trust Actions workflows as credentials - GitHub Changelog",
+      "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "summary": "GitHub ActionsワークフローのOIDCトークンを認証情報として直接使えるように。actions/create-github-app-tokenのv3.5.0以降。ほほう。",
+      "published": "01 Jan 2027 11:04 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3e597b784c6868a3aaf611b9921f0fb2",
+      "title": "ossperf.com — Open-Source Performance Contributions by Daniel Lockyer",
+      "link": "https://ossperf.com/",
+      "summary": "オープンソース界隈でパフォーマンス改善があったコントリビューションを列挙しているサイト。いいね。",
+      "published": "01 Jan 2027 11:02 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8776588c940fcc95778985cec4f9bb1c",
+      "title": "人に見せるREADMEをもっとリッチにしよう",
+      "link": "https://zenn.dev/9me/articles/a56f10b524878f",
+      "summary": "確かに、部分的にアニメーション要素が含まれるだけで良い感じになるな。おそらくアニメーション要素が多すぎてもダメで、これぐらいがちょうど良い塩梅と感じる。",
+      "published": "01 Jan 2027 10:33 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "2fe836ce86a7706b42921d22b472d780",
+      "title": "GitHub - yutat23/lsoff: CLI / TUI that lists listening TCP/UDP ports · GitHub",
+      "link": "https://github.com/yutat23/lsoff",
+      "summary": "TCP/UDPのポート番号から掴んでいるプロセスを手早く調査できるCLI/TUIツール。lsofのポート特化版。Linux, macOS, Windows対応。Go実装。",
+      "published": "01 Jan 2027 10:30 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "53246666b769da2013228972bf8c417d",
+      "title": "14インチノートPCで世界最軽量の「FMV Note U(UX-L3B)」実機フォトレビュー、小型軽量ACアダプタを合わせても約770g - GIGAZINE",
+      "link": "https://gigazine.net/news/20261218-fmv-note-u/",
+      "summary": "大きくて軽いのは好みなのでまずは店頭で触ってみたい。大型家電量販店いってみよ。",
+      "published": "01 Jan 2027 10:26 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d41f21b6e32c5145bc33d63ecb917f88",
+      "title": "無償・OSSで始める、イメージからライブラリまで守るコンテナ脆弱性対策 - connpass",
+      "link": "https://dockerjapan.connpass.com/event/416450/",
+      "summary": "Docker公式主催。オンライン開催",
+      "published": "01 Jan 2027 10:23 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8ce7e2772b4ce5a16b87392f91ded963",
+      "title": "AIエージェントの失敗原因を見つけて改善するツール「AutoFA」をNVIDIAが公開 - GIGAZINE",
+      "link": "https://gigazine.net/news/20261217-nvidia-autofa/",
+      "summary": "リンク先のGitHubで確認してみたが、NVIDIAの高級GPUが必要なわけではなく、フロンティア/オープンウェイト問わず任意のLLMを利用できる模様。",
+      "published": "01 Jan 2027 10:21 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "fafdfaf3bd1b7674cd4d66be6d2382dd",
+      "title": "GitHub - anton-fuji/ghatop: A terminal UI for GitHub Actions. · GitHub",
+      "link": "https://github.com/anton-fuji/ghatop",
+      "summary": "GitHub Actionsを管理するためのTUIクライアント。ログの参照やジョブの再実行が可能。ジョブが失敗した場合にAIエージェントへJSONで引き渡すこともできる。Go実装",
+      "published": "01 Jan 2027 09:49 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d2fca33db4604dc590d0e905d1a3409f",
+      "title": "GitHub - winebarrel/tfsted: Edit resource attributes in a local tfstate file, such as those left null by terraform import. · GitHub",
+      "link": "https://github.com/winebarrel/tfsted",
+      "summary": "Terfaformのtfstateを編集するためのCLIツール。Go実装",
+      "published": "01 Jan 2027 09:46 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "bba2e35e6608818230b4f2a07e992117",
+      "title": "PGPony: Real PGP encryption, in your pocket",
+      "link": "https://pgpony.app/",
+      "summary": "スマートフォンで動作するOpenPGP実装。iOS/Androidのどちらにも対応。各種ストアからインストールできる。apkダウンロードも可。",
+      "published": "01 Jan 2027 08:32 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "98459c707ed28f62ad3db8fc127cfa44",
+      "title": "GitHub - saadkamal/opensky: The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. · GitHub",
+      "link": "https://github.com/saadkamal/opensky",
+      "summary": "OpenAIがリリースしたSkydiveのオープンソース代替実装。Linux, macOS, Windowsに対応。。",
+      "published": "01 Jan 2027 08:23 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3aefb0fba7907fdb290acc98b01e3747",
+      "title": "A publicly reachable test ACME CA that signs with ML-DSA | Smallstep",
+      "link": "https://pqc.step.toys/",
+      "summary": "ML-DSAで署名された証明書をテスト発行してくれるサービス。ACMEプロトコルで発行可能だが信頼されない証明書なのであくまでテスト用途です（ルート証明書も用意されているのでtrustedにすることも可）。",
+      "published": "01 Jan 2027 08:15 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "58bc4cba929cff47279f8624821ca3e8",
+      "title": "GitHub - rfgplk/fibmalloc: an ultra low-latency, Fibonacci Forest memory allocator · GitHub",
+      "link": "https://github.com/rfgplk/fibmalloc",
+      "summary": "超低遅延を謳うfibonacci-basedなmalloc実装。ただし容量効率は他実装に分がある模様。",
+      "published": "01 Jan 2027 08:07 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1bb693924bf805e22a3d49775e630660",
+      "title": "GitHub - tenderlove/zruby: A Ruby implementation in Zig · GitHub",
+      "link": "https://github.com/tenderlove/zruby",
+      "summary": "Zigで書かれたRuby実装",
+      "published": "01 Jan 2027 07:52 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "f86602302a136f01f13f6c66f8c07b03",
+      "title": "GitHub - yeet-src/pfw: An XDP L7 firewall as a yeet service, with pfw to pull and apply pfw-C policy · GitHub",
+      "link": "https://github.com/yeet-src/pfw",
+      "summary": "eBPFベースのL7対応ファイアウォール実装。XDPを使用するのでkernel 6.1以降が必要。",
+      "published": "01 Jan 2027 07:50 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d7d04417230b8c6d3e6ffb786ceac76d",
+      "title": "QR Torture Lab · 112 scan tests in your browser | ThreeDollarQRCode",
+      "link": "https://threedollarqrcode.com/qr-print-lab/",
+      "summary": "湾曲や損傷した状態のQRコードを再現できるサイト。自動テスト機能つき。わいわい",
+      "published": "01 Jan 2027 07:46 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ede5f3c4a513cea31d595fd96cbd18bf",
+      "title": "P-384 certificates from Let's Encrypt, client by client",
+      "link": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "summary": "Let's EncryptでECDSA P-384な証明書を取得する方法。certbotであれば --key-type ecdsa --elliptic-curve secp384r1 とつければokだが、2026年12月8日にリリースされた5.11.0からはこれがデフォルト。certbotのバージ...",
+      "published": "01 Jan 2027 07:20 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "7d47863c36b030181324088763420595",
+      "title": "GitHub - ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. · GitHub",
+      "link": "https://github.com/ds-kimi/keytremor",
+      "summary": "MacBookのモーションセンサーを使ってどのキーが入力されたかを導出するPoC。これができる前提であれば、単語の組み合わせで作るパスフレーズはあまりよろしくない可能性がでてくる。",
+      "published": "01 Jan 2027 07:16 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b3a5122c13a077c527364c8a6482b863",
+      "title": "GitHub - hunvreus/clackety: Mechanical keyboard sounds for the web. Zero runtime dependencies. · GitHub",
+      "link": "https://github.com/hunvreus/clackety",
+      "summary": "キーボードのキーを叩くたびにメカニカルキーボードの音を再生するアプリ。Chrome拡張実装とmacOSアプリ実装が用意されてる。Cherry MXや東プレも選べる。",
+      "published": "01 Jan 2027 06:59 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "c4d5643228e5292d04155fc43c4bbd2a",
+      "title": "GitHub - TurkeyMan/tortilla: A portable TortoiseGit inspired git client · GitHub",
+      "link": "https://github.com/TurkeyMan/tortilla",
+      "summary": "TortoiseGitにインスパイアされたGUIなGitクライアント。TortoiseGitはWindows用だがこのtortillaはWindowsとLinuxに対応。GitHubやGitLabなどとの連携機能も含まれる。",
+      "published": "01 Jan 2027 06:51 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "1e72331a753aca5e40fcc29fc7b68627",
+      "title": "Hard Drive Simulator: How It Works, Sounds and Fails · bitrotlab",
+      "link": "https://bitrotlab.com/hdd-simulator/",
+      "summary": "ハードディスクシミュレータだ。Advancedのプルダウンから心臓に悪い選択肢がえらべるぞ。わいわい。",
+      "published": "01 Jan 2027 06:19 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "606e3f169fc9bd25fabf6794364985cc",
+      "title": "tldrTLS: TLS in plain English",
+      "link": "https://tldrtls.com/",
+      "summary": "HTTPSサイト運営者に向けにTLS関連で対応すべき事項を優先度順にまとめたサイト。今後も継続してメンテしていく模様。RSSフィードも用意されてる。",
+      "published": "01 Jan 2027 06:06 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "b36ef866022acf4b2f43b6f4f944ec77",
+      "title": "GitHub - jrm-code-project/lap: Lisp Assembly Program · GitHub",
+      "link": "https://github.com/jrm-code-project/lap",
+      "summary": "Common Lispで実装されたx86-64アセンブラ。S式でアセンブリ記述、リンカまでLisp内で完結。やべーのでてきたな。",
+      "published": "01 Jan 2027 05:35 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "90c83e7c6dbf624f8e36bdd2d1b34d02",
+      "title": "GitHub - patriceckhart/zot: Yet another coding agent harness, lightweight and written in go. · GitHub",
+      "link": "https://github.com/patriceckhart/zot",
+      "summary": "Goで実装されたAIコーディングエージェントハーネス。各種プロバイダに対応。macOSであればbrew install zotでインストール可能。",
+      "published": "01 Jan 2027 05:12 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "@matsuu (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "6279b920e8fcf537be90c334e5527ad5",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you ...",
+      "published": "Fri, 01 Jan 2027 12:02:37 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "3f92ec8cf34443d5c6c18fc46bf27a03",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 16...",
+      "published": "Fri, 01 Jan 2027 08:13:18 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "a1c0dc4d478480fd58cc90f8826bcc91",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "link": "https://github.com/openai/codex/issues/71902",
+      "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 677 # Comments: 151",
+      "published": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "8146ca9907da25b4c2e3dd13f059b5a9",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "link": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 3...",
+      "published": "Fri, 01 Jan 2027 05:54:22 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "9bc9cd2669b68b7dfc89d55891e1adf8",
+      "title": "Tell HN: Today I have some hope about programming",
+      "link": "https://news.ycombinator.com/item?id=51142125",
+      "summary": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decisi...",
+      "published": "Fri, 01 Jan 2027 02:45:08 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "aa7ae4a07a7b51161c73fd06cf614380",
+      "title": "Keeping SSH keys off my laptop",
+      "link": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "summary": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Point...",
+      "published": "Fri, 01 Jan 2027 01:13:03 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "14b855f555a55a42588d38b282bd8eeb",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "link": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "summary": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 100 # ...",
+      "published": "Fri, 01 Jan 2027 00:33:49 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "ba71eca5c5b47e101be818871275818f",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "link": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Poi...",
+      "published": "Thu, 31 Dec 2026 21:37:17 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "Hacker News (100pts+)",
+      "category": "main"
+    },
+    {
+      "entry_id": "d9230b816bc2d8d4a8f1702e7254b797",
+      "title": "Claude Codeと組み合わせるおすすめツール6選 | Docker",
+      "link": "https://www.docker.com/ja-jp/blog/best-tools-claude-code/",
+      "summary": "Claude Codeと組み合わせるのに最適なツールは、分離環境としてのDocker Sandboxes、最新のライブラリドキュメントを取得するContext7、編集のたびに型エラーを検出する公式言語サーバープラグイン、ブラウザーでの確認に使うPlaywright MCP、プルリクエスト用のGitH...",
+      "published": "2027-01-01T01:10:06Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2add3bbdc93f41fd9f5be864b1f53e0d",
+      "title": "2027年、新言語Bloodで変わるAI駆動開発",
+      "link": "https://zenn.dev/karamage/articles/49662933e2b0ae",
+      "summary": "AIが人間より速くコードを書く時代になって開発のボトルネックは完全に移りました。 2027年はもう 生成されたコードの正しさを人間の目視に頼らずどれだけ速く機械的に検証できるか が勝負の分かれ目 そこに綺羅星のごとく現れたのが、新言語Bloodです。 BloodがAI駆動開発のやり方をガラッと変えて...",
+      "published": "2027-01-01T10:16:24Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "f3851682ba96c70f763e7e76e5066e26",
+      "title": "AI時代の生存戦略ではなく、妖怪化しない戦略｜a null-sensei",
+      "link": "https://note.com/goroman/n/n6716ea83390b",
+      "summary": "生存戦略というより、妖怪化とか発狂しない戦略が大事そう。 ステータス脅威状態にならないなど(変なプライドでおかしくなる) — null-sensei (@GOROman) January 1, 2027 AIで昨日まで得意だったことが今日は誰でもできるようになる。オレも例外じゃない。得意だったはずの...",
+      "published": "2027-01-01T03:52:50Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "c2062c3bc148a28dad0574a14d094d64",
+      "title": "普段使ってる開発環境 2027 年初 - tokuhirom's blog",
+      "link": "https://blog.64p.org/entry/2027/01/01/101550",
+      "summary": "普段使ってる Mac OSX アプリのリスト 2025 年初 から2年たって、だいぶ変わった。 一番大きいのは、コードを書くのが AI になったこと。エディタや IDE の話だったのが、ターミナルの話になってしまった。 IDE とエディタ 前回「結局 Goland 使うことにしたので、また使うぞ!!...",
+      "published": "2027-01-01T03:00:45Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "609a6d67a879abfe484563ca5da2b32b",
+      "title": "目次 — AI駆動型セキュア設計・開発",
+      "link": "https://sorane.dev/books/security/toc",
+      "summary": "",
+      "published": "2027-01-01T01:44:13Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "60cab70d64c368812e82dc1e7afed9b5",
+      "title": "新しい曲を無限に無料で演奏し続ける、生成AI非使用のジャズ、フュージョン、ボサノヴァのバンドを公開。そして妻がピアノの前に座ってジャズを弾き始めた（CloseBox） | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2027/01/01/6204.html",
+      "summary": "9月の記事で、筆者が作ってきた「無限音楽機関」をまとめました。作曲家の癖や理論をアルゴリズムにして、ブラウザの中で終わらない音楽を演奏させる実験です。バッハ、モーツァルト、ヴィヴァルディ、サティ、そしてキース・エマーソン。 12月に入ってから、特定ジャンルのポピュラーミュージックを無限にバンド演奏す...",
+      "published": "2027-01-01T08:17:47Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "96c3af75a6dc0acb5c863e829a92ce8f",
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "link": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "summary": "はじめに こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやイン...",
+      "published": "2027-01-01T02:40:25Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "66d341b021e7790fde519f69103f8482",
+      "title": "無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド | テクノエッジ TechnoEdge",
+      "link": "https://www.techno-edge.net/article/2027/01/01/6201.html",
+      "summary": "二度と同じ演奏をしないチャージフリーのジャズバンドです。ピアノトリオからテナーサックス、ビブラフォン、オルガンまで幅広いジャズをカバーし、その場で演奏します。プレイは3D表示され、ソロはズーム。見て聴いて飽きないBGMとしてどうぞ。「演奏を始める」ボタンを押せば無限に演奏し続けます。 《松尾公也》",
+      "published": "2027-01-01T07:35:39Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "4efd88d6b4a2955727c85c6820d86f27",
+      "title": "目次 — AI駆動型セキュア設計・開発",
+      "link": "https://sorane.dev/books/security/ja/toc",
+      "summary": "",
+      "published": "2027-01-01T12:39:48Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "8f2ee30cc469d99ee457c033342abbf6",
+      "title": "Plaudのサイバーセキュリティインシデントについてのお知らせ | Plaud",
+      "link": "https://security.plaud.ai/notice/ja",
+      "summary": "当社におけるお客様への透明性を重視する姿勢に基づき、Plaudのユーザーの皆様に対し、一部のカスタマーワークスペースに関連する特定のファイルに影響を及ぼした可能性のあるサイバーセキュリティインシデントを最近検知したことを、直接お知らせいたしました。 何が起きましたか？ 2026年12月15日、当社の...",
+      "published": "2027-01-01T06:30:23Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "314308a91d96cb59405df11c3299a87f",
+      "title": "AWSで通知しておくべきセキュリティ設定",
+      "link": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "summary": "AWSの主要なセキュリティ対策である、Security Hub CSPM、GuardDuty、Inspectorあたりを主軸にSlack通知の設定をします🛡️ 概要 構成 Config、GuardDuty、Inspectorの3つを起点に、Security Hubに集約させ、EventBridge、...",
+      "published": "2026-12-31T07:30:03Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2f47b7fac23a349a710d4d5f6aa3412c",
+      "title": "無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)",
+      "link": "https://ascii.jp/elem/000/004/465/4465285/",
+      "summary": "本記事は週刊アスキー11月3日発売号（No.1620）からの転載です。価格などの情報はすべて当時のものとなります。 26H2でも不満なポイントを解消！ 無料で試せる定番アプリでWindows 11を強化 AIアクションエクスプローラーの提供やメモリー効率向上など改善が続いているWindows 11。...",
+      "published": "2027-01-01T07:19:40Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "727402084ca8f83e63442ef895b880a5",
+      "title": "数億台のiPhoneに攻撃リスクか、ハッカーがiOS脆弱性狙う＝専門家（ロイター） - Yahoo!ニュース",
+      "link": "https://news.yahoo.co.jp/articles/31f923edea96d123f389a8af6099dc82deaf6071",
+      "summary": "2024年10月16日、ニューヨークのアップル店舗で撮影。REUTERS/Kent J. Edwards（ロイター）AJ Vicens [３１日 ロイター] - ハッカー集団が、数億台のiPhoneのセキュリティ―を脅かす可能性のあ‌る攻撃コード（エクスプロイト）の開発⁠を急速に進めていると、専門家...",
+      "published": "2027-01-01T00:33:11Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "0d2a8505f300f7f33ffc7706b429457b",
+      "title": "株式会社Stackの2026年開発体制の振り返り｜sonatard",
+      "link": "https://sizu.me/sonatard/posts/w8wxxzo2cmm3",
+      "summary": "エンジニアは21人。 2026年は、AI開発の時代が本格化したが、大きくプロセスが変わることはなかった。今までもE2EテストやLintには注力していたので、あとはモデルの性能向上とともに生産性が上がっている。 Philでは、2026年12月現在、1人1日5PR平均でマージ。リリースは1日平均5回。 ...",
+      "published": "2027-01-01T00:10:37Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b0ca5e3ab8838d4808536eee3f2f853d",
+      "title": "ネットワーク機器・通信サービス各社に聞く「今年の注力テーマ」と「昨年のイチオシ」",
+      "link": "https://internet.watch.impress.co.jp/docs/special/2164556.html",
+      "summary": "",
+      "published": "2026-12-31T23:14:04Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "fbb0b324f737a96e774990c3476044d7",
+      "title": "The State of LLMs 2026: What Changed, What Worked, and What’s Next",
+      "link": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "summary": "I kept saying this in previous years, but this year has been a(nother) truly special one when it comes to LLM progress. As it is my yearly tradition a...",
+      "published": "2026-12-31T21:50:17Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "b2626f566701229595858fc961357f91",
+      "title": "「神の座」脅かすAI、バチカンの逆襲 宗教が巨大テックの番人に - 日本経済新聞",
+      "link": "https://www.nikkei.com/article/DGXZQOUF130GY0T11C26A2000000/",
+      "summary": "【この記事でわかること】・「AI司教」バチカンはなぜ認めている・アンソロピックが宗教界に接近する狙い・インテル前CEOが狙う巨大市場",
+      "published": "2027-01-01T00:18:17Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "55ec3d6e302319c53b9da5d77e88df33",
+      "title": "AIスロップな世界でゲームをあそぶっていうこと。 - 名馬であれば馬のうち",
+      "link": "https://proxia.hateblo.jp/entry/2027/01/01/084545",
+      "summary": "彼女には能力がなかった。人生を送る能力が。うまくやっていく力がなかった。自分のなかに自分がいないことについて、ぼんやりとしか気づいていなかった。自分の考えを述べることができたのなら、こう言っていただろう—世界はわたしの外にあるし、わたしはわたしの外にいる。 ――クラリッセ・リスペクトル『星の時』福嶋...",
+      "published": "2027-01-01T01:18:59Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "de6b28803c40b134ec0da3431192fded",
+      "title": "Introducing Bound: An agentic formal verification system that turns software artifacts into checked formal models | Datadog",
+      "link": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
+      "summary": "30; }, handleResize() { if (window.innerWidth >= 1024) { this.mobileOpen = false; this.dropdownOpen = 'none'; } }, checkAnnouncementBanner() { const a...",
+      "published": "2026-12-31T21:01:20Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "7afb9fbbaff1bc531af7cd8ce5b7eb50",
+      "title": "Vol.10 第73回NHK紅白歌合戦に見るカメラバランスシステムの運用[Ready Steadi Go!] - PRONEWS : 動画制作のあらゆる情報が集まるトータルガイド",
+      "link": "https://jp.pronews.com/column/202304251200395267.html",
+      "summary": "年末の醍醐味（筆者主観）、NHK紅白歌合戦をご覧になっただろうか。 もう季節は春、この記事を書きたいと思ってから、依頼、調整、取材としていて、あっという間に時間は過ぎてしまったが、今回は2022年の紅白歌合戦でカメラバランスシステムがどう活用されたかについて、実際に撮影に携わったお二人にお話を伺った...",
+      "published": "2026-12-31T21:45:04Z",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "はてなブックマーク - テクノロジー",
+      "category": "main"
+    },
+    {
+      "entry_id": "2648ca5648c9a0a304fb60e15d5ef54f",
+      "title": "GitHub - DavidHDev/react-bits: The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents. · GitHub",
+      "link": "https://github.com/DavidHDev/react-bits",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 DavidHDev / react-bits ⭐ 56,056 (+374) 🗒 JavaScript The largest open-source library of animated, interactive, and...",
+      "published": "01 Jan 2027 12:17 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "861d4c5ecdfff7a8b12dc9db6eab968b",
+      "title": "GitHub - huggingface/speech-to-speech: Build voice agents with open-source models · GitHub",
+      "link": "https://github.com/huggingface/speech-to-speech",
+      "summary": "🚀 Skyrocketing！ 🚀 (200+ new stars) 📦 huggingface / speech-to-speech ⭐ 14,422 (+258) 🗒 Python Build voice agents with open-source models",
+      "published": "01 Jan 2027 10:17 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "GitHub Trending (Bluesky)",
+      "category": "main"
+    },
+    {
+      "entry_id": "e08c445032e905daa7308a757b8b8039",
+      "title": "RIZINを見ながら動画生成AI「BACH」で72秒の短編アニメを作ってみた",
+      "link": "https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/",
+      "summary": "動画を一度も作ったことがない私が、年末にRIZINを見ながら、動画生成AI「BACH」で72秒の短編アニメを作りました。絵コンテから1場面ずつの生成、つなぎの手直し、Montageでの一括生成との比較まで、かかった時間と費用、実際の指示文も含めて紹介します。",
+      "published": "Fri, 01 Jan 2027 13:16:27 GMT",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "d69a476aa452fe8e185dfd2692a20d07",
+      "title": "FastAPI 標準の OpenTelemetry サポートを使って CloudWatch にトレースを送ってみた",
+      "link": "https://dev.classmethod.jp/articles/fastapi-opentelemetry-cloudwatch/",
+      "summary": "FastAPI 0.142.0 で標準サポートされた OpenTelemetry を使い、トレースを Amazon CloudWatch に送って確認してみました。`Depends` の処理時間など、API のボトルネックが可視化できます。",
+      "published": "Fri, 01 Jan 2027 12:57:39 GMT",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "27a26435b9f5d39b93aef88674fd1ff4",
+      "title": "身に覚えのないS3の料金増加の原因はDatabricks Free Editionに残した1分ごとの更新だった話",
+      "link": "https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/",
+      "summary": "検証用AWSアカウントのS3料金が急増した原因を調査しました。放置していたDatabricksのストリーミングテーブルが1分ごとに更新され、リージョン間でのアクセスが増加していたことが判明。原因の調べ方と、なぜ12月だけ料金が跳ね上がったのかをまとめます。",
+      "published": "Fri, 01 Jan 2027 09:08:08 GMT",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "281dd71184786eba373bdca6f75f5bd6",
+      "title": "既存の FastAPI に2行足すだけで MCP サーバーが作れるようになったので試してみた",
+      "link": "https://dev.classmethod.jp/articles/fastapi-official-mcp-server/",
+      "summary": "FastAPI 0.169.0で公式サポートされたMCPサーバー機能を使って、既存APIをそのままAIエージェントから活用できるようにしてみました。数行のコード追加でMCP対応が実現します。",
+      "published": "Fri, 01 Jan 2027 07:27:21 GMT",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "86e718bfe6f1a2b2e1bce65801f52d65",
+      "title": "[新機能]Databricks の Genie Agents で subagent を使って質問を複数の Agent に振り分けてみた",
+      "link": "https://dev.classmethod.jp/articles/databricks-genie-agents-subagent-routing/",
+      "summary": "Databricks の Genie Agents に 2026 年 12 月に追加された subagent 機能を検証しました。複数の Agent を束ねて質問を自動振り分けする仕組みや、権限や階層の扱い、Guidance による挙動の調整などを、実際に試した結果をまとめています。",
+      "published": "Fri, 01 Jan 2027 05:36:12 GMT",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "DevelopersIO",
+      "category": "main"
+    },
+    {
+      "entry_id": "9325bba78bc9964a893fa98cc3aae4bf",
+      "title": "’80s〜’90sの宅録サウンドが得られる500 Seriesモジュール、ZON Audio CREQ & PEBX…… Mackie CRやPortastudio、BOSS BXにインスパイア",
+      "link": "https://icon.jp/archives/29368",
+      "summary": "1980年代〜1990年代の“宅録サウンド”が得られる500 Seriesモジュールが登場しました。 ZON Audio – CREQ / PEBX イギリスのZON Audioというブランドから発売されたC […]",
+      "published": "Fri, 01 Jan 2027 10:00:00 +0000",
+      "fetched_at": "2027-01-01T14:15:54.286549+00:00",
+      "feed_name": "ICON",
+      "category": "music"
     }
   ],
-  "updated_at": "2027-01-01T04:48:51.831704+00:00"
+  "updated_at": "2027-01-01T14:15:54.286549+00:00"
 }
